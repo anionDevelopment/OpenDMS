@@ -38,6 +38,7 @@ namespace OpenDMSBackend.Core.Services
         private readonly IIdGenerator<ulong> _IdGenerator;
         private readonly IGeneralResourceLoader _GeneralResourceLoader;
         private readonly IAuditLog _AuditLog;
+        private readonly IBusinessOperationMetrics _BusinessOperationMetrics;
         /// <summary>Initializes a new instance of <see cref="BusinessLogicService"/>.</summary>
         /// <param name="persistence">The persistence service used to store and retrieve data.</param>
         /// <param name="authenticationService">The authentication service for user management.</param>
@@ -50,7 +51,8 @@ namespace OpenDMSBackend.Core.Services
         /// <param name="idGenerator">Generator for unique numeric identifiers.</param>
         /// <param name="generalResourceLoader">Loader for embedded general resources.</param>
         /// <param name="auditLog">The audit log service.</param>
-        public BusinessLogicService(IPersistence persistence, IAuthenticationService<Model.BusinessTypes.User> authenticationService, ITimeService timeService, IApplicationConstants<CodeUnitSpecificConstants> constants, IServerLog logger, IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> configuration, IOCRServiceClient oCRService, IAISummaryServiceClient aISummaryService, IIdGenerator<ulong> idGenerator, IGeneralResourceLoader generalResourceLoader, IAuditLog auditLog)
+        /// <param name="businessOperationMetrics">The metrics of the business-operations (search and OCR).</param>
+        public BusinessLogicService(IPersistence persistence, IAuthenticationService<Model.BusinessTypes.User> authenticationService, ITimeService timeService, IApplicationConstants<CodeUnitSpecificConstants> constants, IServerLog logger, IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> configuration, IOCRServiceClient oCRService, IAISummaryServiceClient aISummaryService, IIdGenerator<ulong> idGenerator, IGeneralResourceLoader generalResourceLoader, IAuditLog auditLog, IBusinessOperationMetrics businessOperationMetrics)
         {
             this._Persistence = persistence;
             this._AuthenticationService = authenticationService;
@@ -63,6 +65,7 @@ namespace OpenDMSBackend.Core.Services
             this._IdGenerator = idGenerator;
             this._GeneralResourceLoader = generalResourceLoader;
             this._AuditLog = auditLog;
+            this._BusinessOperationMetrics = businessOperationMetrics;
         }
 
         /// <summary>Creates and persists a new document in the specified container.</summary>
@@ -326,17 +329,18 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public IList<DocumentPreview> Search(string requesterUserId, string searchTerm)
         {
-            IList<string> searchResults = new List<string>();
-            if (!string.IsNullOrEmpty(searchTerm))
+            if (string.IsNullOrEmpty(searchTerm))
             {
-                searchResults = this._Persistence.Search(searchTerm.ToLower());
+                //an empty search-term is not a search, so it is not part of the search-metrics.
+                return new List<DocumentPreview>();
             }
-            return searchResults
+            //the metrics describe the search as the user experiences it, so the duration includes the permission-check and a search is counted as a search without result if the user is not allowed to view any of the found documents.
+            return this._BusinessOperationMetrics.MeasureSearch(() => this._Persistence.Search(searchTerm.ToLower())
                 .Where(documentId => this.UserIsAllowedToViewContent(requesterUserId, documentId))
                 .Select(this._Persistence.GetDocumentPreview)
                 //a deleted document (soft- or hard-deleted) and an outdated version are not part of the search-result. this filter defines the search-semantics for every persistence-implementation; the sql-based implementations additionally apply it in the query itself to avoid loading previews which would be dropped here anyway.
                 .Where(preview => preview.IsLatestVersion && !preview.IsHardDeleted && !preview.IsSoftDeleted)
-                .ToList();
+                .ToList());
         }
 
         /// <inheritdoc />
@@ -608,7 +612,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     if (toPictureWasSuccessful)
                     {
-                        document.OCRContent = this._OCRService.GetOCRContent(documentAsPicture!, document.MIMEType.Value, document.AssignedLanguages);
+                        document.OCRContent = this._BusinessOperationMetrics.MeasureOCR(() => this._OCRService.GetOCRContent(documentAsPicture!, document.MIMEType.Value, document.AssignedLanguages));
                     }
                     else
                     {

@@ -102,6 +102,62 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public InventoryStatistics GetInventoryStatistics()
+        {
+            lock (_Lock)
+            {
+                //a document is counted by its latest version and a hard-deletion takes precedence over a soft-deletion (see GetInventoryStatistics.sql of the database-persistence).
+                IList<Document> latestVersions = this._Documents.Values.Where(document => document.IsLatestVersion).ToList();
+                IList<Document> notDeletedDocuments = latestVersions.Where(document => !document.IsHardDeleted && !document.IsSoftDeleted).ToList();
+                return new InventoryStatistics()
+                {
+                    AmountOfNotDeletedDocuments = notDeletedDocuments.Count,
+                    AmountOfSoftDeletedDocuments = latestVersions.Count(document => !document.IsHardDeleted && document.IsSoftDeleted),
+                    AmountOfHardDeletedDocuments = latestVersions.Count(document => document.IsHardDeleted),
+                    AmountOfDocumentsWithoutExtractedText = notDeletedDocuments.Count(document => string.IsNullOrEmpty(document.OCRContent)),
+                    AmountOfStorageLocations = this._StorageLocations.Count,
+                    AmountOfFolders = this._Folders.Count,
+                    AmountOfTags = this._Tags.Count,
+                    AmountOfMetadataFieldDefinitions = this._MetadataFieldDefinitions.Count,
+                };
+            }
+        }
+
+        /// <inheritdoc />
+        public IEnumerable<DocumentStatisticsEntry> GetDocumentStatisticsEntries()
+        {
+            lock (_Lock)
+            {
+                ISet<string> storageLocationIdsWithMetadataFieldDefinitions = this._MetadataFieldDefinitions.Values.Select(definition => definition.StorageLocationId).ToHashSet();
+                List<DocumentStatisticsEntry> result = new List<DocumentStatisticsEntry>();
+                foreach (Document document in this._Documents.Values.Where(document => !document.IsHardDeleted))
+                {
+                    string? storageLocationId = this.GetIdOfStorageLocationContainingOrNull(document.Id);
+                    bool storageLocationHasMetadataFieldDefinitions = storageLocationId != null && storageLocationIdsWithMetadataFieldDefinitions.Contains(storageLocationId);
+                    result.Add(new DocumentStatisticsEntry(document.Id, storageLocationId, document.IsLatestVersion, document.IsSoftDeleted, document.Tags.Count != 0, document.MetadataValues.Count != 0, storageLocationHasMetadataFieldDefinitions, document.Content.Length));
+                }
+                return result;
+            }
+        }
+
+        /// <summary>Walks the containment-hierarchy upwards and returns the id of the storage-location the given containee is (transitively) contained in.</summary>
+        /// <param name="containeeId">The id of the containee.</param>
+        /// <returns>The id of the storage-location; null if the containee is not contained in any storage-location.</returns>
+        private string? GetIdOfStorageLocationContainingOrNull(string containeeId)
+        {
+            string currentId = containeeId;
+            while (this._ContaineeContainerAssignments.TryGetValue(currentId, out string? containerId))
+            {
+                if (this._StorageLocations.ContainsKey(containerId))
+                {
+                    return containerId;
+                }
+                currentId = containerId;
+            }
+            return null;
+        }
+
+        /// <inheritdoc />
         public bool UserWithNameExists(string username)
         {
             return this._TransientAuthenticationServicePersistence.UserWithNameExists(username);

@@ -12,3 +12,4 @@ Playwright;mcr.microsoft.com/playwright;v1.62.1-noble
 SCBuilder;aniondev/scbuilder;v1.2.19
 Keycloak;quay.io/keycloak/keycloak;26.7.3
 PlantUML;plantuml/plantuml;1.2026.8
+Squid;ubuntu/squid;7.2-26.04_edge

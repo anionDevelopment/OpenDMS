@@ -111,7 +111,7 @@ namespace OpenDMSBackend.Core
                             @$"^/API/Other/Maintenance/Metrics$",
                             @$"^/API/Other/Maintenance/HealthCheck$",
                         },
-                        MaximalLengthofRequestBodies = 500,
+                        MaximalLengthOfRequestBodies = 500,
                         MaximalLengthOfResponseBodies = 500,
                         RoutesWhereResponseBodyIsNotLogged = new HashSet<string>()
                         {
@@ -285,6 +285,8 @@ namespace OpenDMSBackend.Core
                         {
                             functionalInformation.WebApplicationBuilder.Services.AddSingleton<IInitializationService, NoInitializationService<CommandlineParameter>>();
                         }
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<Prometheus.IMetricFactory>(Prometheus.Metrics.DefaultFactory);
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IBusinessOperationMetrics, BusinessOperationMetrics>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMetricsService, MetricsService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IHealthCheck, HealthCheck>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IExampleDataCreator, ExampleDataCreator>();

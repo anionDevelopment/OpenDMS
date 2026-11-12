@@ -134,5 +134,18 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             this.UserCanNotReadDocumentOfAnotherUserWithoutPermission();
         }
 
+        [TestMethod(DisplayName = nameof(GetInventoryStatisticsTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.UnitTest))]
+        public override void GetInventoryStatisticsTest()
+        {
+            this.GetInventoryStatistics();
+        }
+
+        [TestMethod(DisplayName = nameof(GetDocumentStatisticsEntriesTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.UnitTest))]
+        public override void GetDocumentStatisticsEntriesTest()
+        {
+            this.GetDocumentStatisticsEntries();
+        }
     }
 }

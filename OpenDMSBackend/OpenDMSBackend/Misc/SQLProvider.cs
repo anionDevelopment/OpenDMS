@@ -508,6 +508,18 @@ namespace OpenDMSBackend.Core.Misc
         }
 
         /// <inheritdoc />
+        public string GetScriptGetInventoryStatistics()
+        {
+            return this.LoadSQLScript("GetInventoryStatistics");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetDocumentStatisticsEntries()
+        {
+            return this.LoadSQLScript("GetDocumentStatisticsEntries");
+        }
+
+        /// <inheritdoc />
         public string GetScriptRemoveChild()
         {
             return this.LoadSQLScript("RemoveChild");

@@ -74,9 +74,20 @@ namespace OpenDMSBackend.Core.Services
             GUtilities.EnsureDirectoryExists(result);
             return result;
         }
+        private string GetContentFilePath(string documentId)
+        {
+            return Path.Combine(this.GetDocumentsDataFolder(), "document_" + documentId + ".content.dat");
+        }
+
+        private long GetContentSizeInBytes(string documentId)
+        {
+            FileInfo contentFile = new FileInfo(this.GetContentFilePath(documentId));
+            return contentFile.Exists ? contentFile.Length : 0;
+        }
+
         private void SaveDocument(Document document)
         {
-            string dataFilePath = Path.Combine(this.GetDocumentsDataFolder(), "document_" + document.Id + ".content.dat");
+            string dataFilePath = this.GetContentFilePath(document.Id);
             GUtilities.EnsureFileExists(dataFilePath);
             File.WriteAllBytes(dataFilePath, document.Content);
 
@@ -95,7 +106,7 @@ namespace OpenDMSBackend.Core.Services
 
         private byte[] LoadDocument(string id)
         {
-            string dataFilePath = Path.Combine(this.GetDocumentsDataFolder(), "document_" + id + ".content.dat");
+            string dataFilePath = this.GetContentFilePath(id);
             GUtilities.AssertCondition(File.Exists(dataFilePath), $"Document with id {id} could not be loaded.");
             byte[] result = File.ReadAllBytes(dataFilePath);
             return result;
@@ -558,6 +569,50 @@ namespace OpenDMSBackend.Core.Services
 
 
         /// <inheritdoc />
+        public InventoryStatistics GetInventoryStatistics()
+        {
+            return GUtilities.GetValue(this.RunTransaction(nameof(GetInventoryStatistics), true, (cmd) =>
+            {
+                cmd.CommandText = this._SQLProvider.GetScriptGetInventoryStatistics();
+                using DbDataReader reader = cmd.ExecuteReader();
+                reader.Read();
+                return new InventoryStatistics()
+                {
+                    AmountOfNotDeletedDocuments = Convert.ToInt64(reader.GetValue(0)),
+                    AmountOfSoftDeletedDocuments = Convert.ToInt64(reader.GetValue(1)),
+                    AmountOfHardDeletedDocuments = Convert.ToInt64(reader.GetValue(2)),
+                    AmountOfDocumentsWithoutExtractedText = Convert.ToInt64(reader.GetValue(3)),
+                    AmountOfStorageLocations = Convert.ToInt64(reader.GetValue(4)),
+                    AmountOfFolders = Convert.ToInt64(reader.GetValue(5)),
+                    AmountOfTags = Convert.ToInt64(reader.GetValue(6)),
+                    AmountOfMetadataFieldDefinitions = Convert.ToInt64(reader.GetValue(7)),
+                };
+            })[0]);
+        }
+
+        /// <inheritdoc />
+        public IEnumerable<DocumentStatisticsEntry> GetDocumentStatisticsEntries()
+        {
+            List<DocumentStatisticsEntry> result = GUtilities.GetValue(this.RunTransaction(nameof(GetDocumentStatisticsEntries), true, (cmd) =>
+            {
+                List<DocumentStatisticsEntry> entries = new List<DocumentStatisticsEntry>();
+                cmd.CommandText = this._SQLProvider.GetScriptGetDocumentStatisticsEntries();
+                using DbDataReader reader = cmd.ExecuteReader();
+                while (reader.Read())
+                {
+                    //the content-size is determined afterwards (outside of the database-transaction), because it is read from the file-system.
+                    entries.Add(new DocumentStatisticsEntry(reader.GetString(0), DBUtilities.GetNullableValue<string>(reader, 1), reader.GetBoolean(2), reader.GetBoolean(3), Convert.ToInt64(reader.GetValue(4)) != 0, Convert.ToInt64(reader.GetValue(5)) != 0, Convert.ToInt64(reader.GetValue(6)) != 0, 0));
+                }
+                return entries;
+            })[0]);
+            foreach (DocumentStatisticsEntry entry in result)
+            {
+                entry.ContentSizeInBytes = this.GetContentSizeInBytes(entry.ContentId);
+            }
+            return result;
+        }
+
+        /// <inheritdoc />
         public (bool, Exception?) IsAvailable()
         {
             lock (_Lock)
@@ -977,7 +1032,7 @@ namespace OpenDMSBackend.Core.Services
 
         private void DeleteDocumentFiles(string documentId)
         {
-            string contentFilePath = Path.Combine(this.GetDocumentsDataFolder(), "document_" + documentId + ".content.dat");
+            string contentFilePath = this.GetContentFilePath(documentId);
             string previewFilePath = Path.Combine(this.GetDocumentsDataFolder(), "document_" + documentId + ".preview.dat");
             if (File.Exists(contentFilePath))
             {
