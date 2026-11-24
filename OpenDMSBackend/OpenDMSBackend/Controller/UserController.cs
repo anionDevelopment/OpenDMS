@@ -49,6 +49,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpPut]
         [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(AccessToken))]
         [Route(nameof(Login))]
+        [PreventRequestBodyLog]
+        [PreventResponseBodyLog]
         public IActionResult Login([FromHeader] string user, [FromHeader] string password)
         {
             return this.Ok(this._AuthenticationService.Login(user, password));
