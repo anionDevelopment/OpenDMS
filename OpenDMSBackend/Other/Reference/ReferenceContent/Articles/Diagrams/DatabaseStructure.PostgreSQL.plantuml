@@ -1,0 +1,111 @@
+@startuml
+title OpenDMSBackend - Database structure (PostgreSQL)
+hide circle
+skinparam linetype ortho
+
+entity "AccessToken" {
+  * Value : character varying <<PK>>
+  --
+  ExpiredMoment : timestamp without time zone <<NOT NULL>>
+  UserId : character varying <<NOT NULL>>
+}
+
+entity "Container_Containee" {
+  * ContainerId : character varying <<PK>>
+  * ContaineeId : character varying <<PK>>
+}
+
+entity "Document_Tag" {
+  * DocumentId : character varying <<PK>>
+  * TagId : character varying <<PK>>
+}
+
+entity "Documents" {
+  * Id : character varying <<PK>>
+  --
+  Title : character varying <<NOT NULL>>
+  Filename : character varying <<NOT NULL>>
+  OriginalFilename : character varying <<NOT NULL>>
+  ImportDate : timestamp without time zone <<NOT NULL>>
+  LastEditDate : timestamp without time zone
+  ReadableId : bigint <<NOT NULL>>
+  MIMEType : character varying <<NOT NULL>>
+  OCRContent : text <<NOT NULL>>
+  IsSoftDeleted : boolean <<NOT NULL>>
+  DeleteIsNotAllowedBefore : timestamp without time zone
+  MustBeHardDeletedAfter : timestamp without time zone
+  GroupOfBusinessOwner : character varying <<NOT NULL>>
+  Version : character varying <<NOT NULL>>
+  AssignedLanguages : character varying
+  AddedByUserId : character varying
+}
+
+entity "Folders" {
+  * Id : character varying <<PK>>
+  --
+  Name : character varying <<NOT NULL>>
+}
+
+entity "RefreshToken" {
+  * Value : character varying <<PK>>
+  --
+  ExpiredMoment : timestamp without time zone <<NOT NULL>>
+  UserId : character varying <<NOT NULL>>
+}
+
+entity "Role_InheritedRoles" {
+  * RoleId : character varying <<PK>>
+  * InheritedRoleId : character varying <<PK>>
+}
+
+entity "Roles" {
+  * Id : character varying <<PK>>
+  --
+  Name : character varying <<NOT NULL>>
+}
+
+entity "StorageLocations" {
+  * Id : character varying <<PK>>
+  --
+  Name : character varying <<NOT NULL>>
+}
+
+entity "StorageLocations_User" {
+  * StorageLocationId : character varying <<PK>>
+  * UserId : character varying <<PK>>
+}
+
+entity "Tags" {
+  * Id : character varying <<PK>>
+  --
+  Name : character varying <<NOT NULL>>
+  Color : integer <<NOT NULL>>
+}
+
+entity "User_Roles" {
+  * UserId : character varying <<PK>>
+  * RoleId : character varying <<PK>>
+}
+
+entity "Users" {
+  * Id : character varying <<PK>>
+  --
+  Name : character varying <<NOT NULL>>
+  PasswordHash : character varying
+  EMailAddress : character varying
+  UserIsActivated : boolean <<NOT NULL>>
+  UserIsLocked : boolean <<NOT NULL>>
+  RegistrationMoment : timestamp without time zone <<NOT NULL>>
+  TOTPActivated : boolean
+  TOTPSecretKey : character varying
+}
+
+"AccessToken" }o--|| "Users" : UserId
+"RefreshToken" }o--|| "Users" : UserId
+"Role_InheritedRoles" }o--|| "Roles" : InheritedRoleId
+"Role_InheritedRoles" }o--|| "Roles" : RoleId
+"StorageLocations_User" }o--|| "StorageLocations" : StorageLocationId
+"StorageLocations_User" }o--|| "Users" : UserId
+"User_Roles" }o--|| "Roles" : RoleId
+"User_Roles" }o--|| "Users" : UserId
+@enduml
