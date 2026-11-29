@@ -1,13 +1,12 @@
+using OpenDMSBackend.Core.Misc;
+using OpenDMSBackend.Core.Services;
+using OpenDMSBackend.Tests.TestUtilities;
 using GRYLibrary.Core.APIServer.Services.Database;
-using GRYLibrary.Core.APIServer.Services.Interfaces;
 using GRYLibrary.Core.APIServer.Services.Logger;
 using GRYLibrary.Core.APIServer.Services.OtherServices;
 using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.Misc.Migration;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
-using OpenDMSBackend.Core.Misc;
-using OpenDMSBackend.Core.Services;
-using OpenDMSBackend.Tests.TestUtilities;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -15,60 +14,57 @@ using System.Linq;
 namespace OpenDMSBackend.Tests.Testcases.Services
 {
     /// <summary>
-    /// Generates <c>Other/Reference/ReferenceContent/Articles/Diagrams/DatabaseStructure.MariaDB.plantuml</c> from the
-    /// actual MariaDB schema (tables, columns and foreign keys) after running all migrations on a real database.
-    /// This is deliberately not based on static code-analysis of the migration-scripts: reading the schema back
-    /// from the database itself is what guarantees the diagram matches what the migrations actually produce.
-    /// A separate diagram is generated per database-type (see <c>DatabaseStructureTestsForPostgreSQL</c>) because
-    /// MariaDB and PostgreSQL differ in the details of their column-types.
+    /// Runs all migrations against a real, freshly-reset MariaDB test-database and generates the MariaDB entity-relationship diagram of the resulting
+    /// schema (read back from <c>information_schema</c>, not from the migration-SQL) as a <c>.plantuml</c> file for the reference-documentation.
     /// </summary>
     [TestClass]
     public class DatabaseStructureTestsForMariaDB
     {
-        private DatabaseTestFrameworkForMariaDB? _DatabaseFramework;
+        private DatabaseTestFrameworkForMariaDB? _DatabaseTestFramework;
 
         [TestInitialize]
         public void TestInitialize()
         {
-            this._DatabaseFramework = OpenDMSBackend.Tests.TestUtilities.Utilities.GetDatabaseTestFrameworkForMariaDB();
+            this._DatabaseTestFramework = OpenDMSBackend.Tests.TestUtilities.Utilities.GetDatabaseTestFrameworkForMariaDB();
         }
 
         [TestCleanup]
         public void TestCleanup()
         {
-            this._DatabaseFramework?.Dispose();
-            this._DatabaseFramework = null;
+            this._DatabaseTestFramework?.Dispose();
+            this._DatabaseTestFramework = null;
         }
 
-        [TestMethod]
+        [TestMethod(DisplayName = nameof(GenerateDatabaseStructureDiagram))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public void GenerateDatabaseStructureDiagram()
         {
             lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
             {
-                // arrange: run all migrations against a real, freshly reset MariaDB database
-                DatabaseTestFrameworkTemplate databaseTestFramework = this._DatabaseFramework!;
+                DatabaseTestFrameworkForMariaDB databaseTestFramework = this._DatabaseTestFramework!;
+
+                //arrange
                 databaseTestFramework.ResetDatabase();
                 IGenericDatabaseInteractor databaseInteractor = databaseTestFramework.GenericDatabaseInteractor();
-                IOpenDMSDatabaseInteractor openDMSDatabaseInteractor = databaseInteractor.Accept(new GetOpenDMSDatabaseInteractorVisitor());
-                ITimeService timeService = new TimeService();
-                IList<MigrationInstance> migrations = openDMSDatabaseInteractor.GetAllMigrations();
-                GRYMigrator migrator = new GRYMigrator(timeService, migrations.ToList(), databaseInteractor);
+                IOpenDMSDatabaseInteractor codeunitSpecificDatabaseInteractor = databaseInteractor.Accept(new GetOpenDMSDatabaseInteractorVisitor());
+                IList<MigrationInstance> migrations = codeunitSpecificDatabaseInteractor.GetAllMigrations();
+                GRYMigrator migrator = new GRYMigrator(new TimeService(), migrations.ToList(), databaseInteractor);
                 migrator.InitializeDatabaseAndMigrateIfRequired();
 
                 string targetFile = Path.Combine(OpenDMSBackend.Tests.TestUtilities.Constants.GeneralConstants.CodeUnitFolder, "Other", "Reference", "ReferenceContent", "Articles", "Diagrams", "DatabaseStructure.MariaDB.plantuml");
 
-                // act: read the resulting schema back from the database itself (not from the migration-scripts) and write the diagram
-                string plantUml = DatabaseStructureDiagramGenerator.Generate(openDMSDatabaseInteractor, ServerLog.GetTransientLog().Logger, "OpenDMSBackend - Database structure (MariaDB)", targetFile);
+                //act
+                string plantUml = DatabaseStructureDiagramGenerator.Generate(codeunitSpecificDatabaseInteractor, ServerLog.GetTransientLog().Logger, "OpenDMSBackend - Database structure (MariaDB)", targetFile);
 
-                // assert: the diagram was written and reflects the actually-migrated schema
+                //assert
                 Assert.IsTrue(plantUml.Contains("@startuml"));
                 Assert.IsTrue(plantUml.Contains("@enduml"));
-                foreach (string expectedTable in new[] { "Users", "StorageLocations", "Folders", "Documents", "Tags", "Document_Tag", "Container_Containee", "AccessToken", "RefreshToken", "Roles", "User_Roles", "Role_InheritedRoles", "StorageLocations_User" })
+                foreach (string expectedTable in new[] { "Users", "StorageLocations", "Folders", "Documents", "Settings", "DocumentVersion", "Tags", "Document_Tag", "Container_Containee", "AccessToken", "RefreshToken", "Roles", "User_Roles", "Role_InheritedRoles", "StorageLocations_User", "StorageLocation_UserPermission", "MetadataFieldDefinitions", "Document_MetadataValue", "UserSettings" })
                 {
-                    Assert.IsTrue(plantUml.Contains($"entity \"{expectedTable}\""), $"Expected table '{expectedTable}' to exist in the migrated database schema.");
+                    Assert.IsTrue(plantUml.Contains($"entity \"{expectedTable}\""));
                 }
-                Assert.IsFalse(plantUml.Contains("GRYMigrationInformation"), "The migration-bookkeeping table must not appear in the domain-schema diagram.");
-                Assert.IsTrue(plantUml.Contains("}o--||"), "Expected at least one foreign key relationship in the migrated schema.");
+                Assert.IsFalse(plantUml.Contains("GRYMigrationInformation"));
+                Assert.IsTrue(plantUml.Contains("}o--||"));
             }
         }
     }

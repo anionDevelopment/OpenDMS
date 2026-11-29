@@ -1,4 +1,6 @@
-﻿using System.Text.RegularExpressions;
+using System;
+using System.Collections.Generic;
+using System.Text.RegularExpressions;
 
 namespace OpenDMSBackend.Core.Constants
 {
@@ -9,8 +11,48 @@ namespace OpenDMSBackend.Core.Constants
         internal const string RolenameAdmins = "Administrators";
         internal const string ActionAccessLoginArea = "AccessLoginArea";
 
+        /// <summary>Key of the setting which controls whether an AI-summary is generated automatically whenever a document is added or changed.</summary>
+        internal const string SettingKeyAutoGenerateAISummary = "AutoGenerateAISummary";
+
+        /// <summary>Key of the user-setting which holds the color-scheme the user chose.</summary>
+        internal const string UserSettingKeyTheme = "Theme";
+
+        /// <summary>The color-scheme of a user who did not choose one. It follows the setting of the operating-system of that user.</summary>
+        internal const string ThemeSystem = "system";
+
+        /// <summary>The color-scheme which is always light, regardless of the setting of the operating-system.</summary>
+        internal const string ThemeLight = "light";
+
+        /// <summary>The color-scheme which is always dark, regardless of the setting of the operating-system.</summary>
+        internal const string ThemeDark = "dark";
+
+        /// <summary>All values which are accepted as color-scheme of a user.</summary>
+        internal static readonly ISet<string> Themes = new HashSet<string>() { ThemeSystem, ThemeLight, ThemeDark };
+
+        //the names of the business-metrics follow the naming-conventions of prometheus: snake-case, the unit as suffix and "_total" as suffix of a counter.
         internal const string BusinessMetricsPrefix = $"{GeneralConstants.CodeUnitName}_business_";
-        internal const string MetricsNameAmountOfDocuments = $"{BusinessMetricsPrefix}_AmountOfDocuments";
+        internal const string MetricsNameAmountOfNotDeletedDocuments = $"{BusinessMetricsPrefix}documents_not_deleted";
+        internal const string MetricsNameAmountOfSoftDeletedDocuments = $"{BusinessMetricsPrefix}documents_soft_deleted";
+        internal const string MetricsNameAmountOfHardDeletedDocuments = $"{BusinessMetricsPrefix}documents_hard_deleted";
+        internal const string MetricsNameAmountOfDocumentsWithoutExtractedText = $"{BusinessMetricsPrefix}documents_without_extracted_text";
+        internal const string MetricsNameAmountOfDocumentsWithoutTags = $"{BusinessMetricsPrefix}documents_without_tags";
+        internal const string MetricsNameAmountOfDocumentsWithoutMetadataValues = $"{BusinessMetricsPrefix}documents_without_metadata_values";
+        internal const string MetricsNameAmountOfStorageLocations = $"{BusinessMetricsPrefix}storage_locations";
+        internal const string MetricsNameAmountOfFolders = $"{BusinessMetricsPrefix}folders";
+        internal const string MetricsNameAmountOfTags = $"{BusinessMetricsPrefix}tags";
+        internal const string MetricsNameAmountOfMetadataFieldDefinitions = $"{BusinessMetricsPrefix}metadata_field_definitions";
+        internal const string MetricsNameUsedStorage = $"{BusinessMetricsPrefix}used_storage_bytes";
+        internal const string MetricsNameUsedStorageByStorageLocation = $"{BusinessMetricsPrefix}used_storage_by_storage_location_bytes";
+        internal const string MetricsNameUsedStorageOfOlderVersions = $"{BusinessMetricsPrefix}used_storage_of_older_versions_bytes";
+        internal const string MetricsNameSearchDuration = $"{BusinessMetricsPrefix}search_duration_seconds";
+        internal const string MetricsNameSearchesWithoutResults = $"{BusinessMetricsPrefix}searches_without_results_total";
+        internal const string MetricsNameOCRRequestsInProgress = $"{BusinessMetricsPrefix}ocr_requests_in_progress";
+        internal const string MetricsNameOCRDuration = $"{BusinessMetricsPrefix}ocr_duration_seconds";
+        internal const string MetricsNameOCRFailures = $"{BusinessMetricsPrefix}ocr_failures_total";
+        internal const string MetricsLabelStorageLocationId = "storage_location_id";
+
+        /// <summary>The interval in which the expensive metrics (storage and data-quality) are calculated. The cheap metrics are calculated in every iteration of the metrics-service.</summary>
+        internal static readonly TimeSpan IntervalOfExpensiveMetricsCalculation = TimeSpan.FromMinutes(5);
 
         [GeneratedRegex("^[a-zA-Z][a-zA-Z0-9]*$")]
         public static partial Regex UserNameRegex();

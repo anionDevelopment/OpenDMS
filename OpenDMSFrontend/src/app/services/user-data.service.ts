@@ -1,15 +1,16 @@
 import { Injectable } from '@angular/core';
 import { StorageService } from './storage.service';
-import { Observable, first, map, mergeMap, of, switchMap, tap } from 'rxjs';
+import { Observable, first, map, of, switchMap, tap } from 'rxjs';
 import { UserInformationDTO, UserService } from '../generated/open-dms-backend';
+import { ThemeService } from './theme.service';
 
 @Injectable({
   providedIn: 'root'
 })
 export class UserDataService {
-  private loaded: boolean = false;
+  private loaded = false;
 
-  constructor(private userService: UserService, private storageService: StorageService) {
+  constructor(private userService: UserService, private storageService: StorageService, private themeService: ThemeService) {
   }
 
   loadUserData(): Observable<void> {
@@ -21,6 +22,7 @@ export class UserDataService {
     this.storageService.setUserId(null);
     this.storageService.setAccessToken(null);
     this.storageService.setUserIsAdmin(false);
+    this.themeService.unloadModeOfUser();
     this.loaded = false;
   }
 
@@ -38,7 +40,7 @@ export class UserDataService {
 
   userIsLoggedIn(): Observable<boolean> {
     if (this.storageService.hasAccessToken()) {
-      return this.userService.aPIV3UserControllerTokenIsValidGet(this.storageService.getAccessToken());
+      return this.userService.aPIV4UserControllerTokenIsValidGet(this.storageService.getAccessToken());
     } else {
       return of(false);
     }
@@ -59,7 +61,7 @@ export class UserDataService {
     if (this.loaded) {
       pipe = of(void 0);//nothing to do
     } else {
-      pipe = this.userService.aPIV3UserControllerGetUserInformationGet(this.storageService.getAccessToken()).pipe(
+      pipe = this.userService.aPIV4UserControllerGetUserInformationGet(this.storageService.getAccessToken()).pipe(
         tap((value: UserInformationDTO) => {
           this.storageService.setUserName(value.name);
           this.storageService.setUserId(value.id);

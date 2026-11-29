@@ -16,4 +16,5 @@ It is possible to enable/disable the maintenance-endpoints using commandline-swi
 
 ## Technical debts
 
-Currently there are no technical debts.
+The known defects and the findings of the code-reviews and of the security-analysis are listed, together with their current
+state, in the [findings of the product reference](../Reference.md#findings).

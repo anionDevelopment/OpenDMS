@@ -1,4 +1,4 @@
-﻿using GRYLibrary.Core.APIServer.CommonDBTypes;
+using GRYLibrary.Core.APIServer.CommonDBTypes;
 using GRYLibrary.Core.APIServer.ConcreteEnvironments;
 using OpenDMSBackend.Core.Constants;
 using OpenDMSBackend.Core.Model.DTOs;
@@ -26,7 +26,7 @@ namespace OpenDMSBackend.Core.Misc
 #elif Productive
             return Productive.Instance;
 #else
-            throw new System.Collections.Generic.KeyNotFoundException("Unknown environmenttargettype.");
+            throw new System.Collections.Generic.KeyNotFoundException("Unknown environment-target-type.");
 #endif
         }
 

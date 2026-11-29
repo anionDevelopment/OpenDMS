@@ -1,23 +1,79 @@
 /* You can add global styles to this file, and also import other style files */
 @use '@angular/material' as mat;
+@use './styles/theme-colors' as theme-colors;
 
-body {
-  font-family: Roboto, "Helvetica Neue", sans-serif;
-  margin: 0;
-  //padding: 30px;
-  height: 100%;
-
-  @include mat.theme((
-    color: (
-      theme-type: light,
-      primary: mat.$azure-palette,
-      tertiary: mat.$blue-palette,
-    ),
-    typography: Roboto,
-    density: 0,
-  ));
+/*
+ * The font-packages which deliver "Material Icons" only contain the font itself and not this class, which the
+ * stylesheet of the external font-provider used to contain. The class is required because Angular Material adds
+ * it to every "mat-icon"-element but does not define which font such an element uses; without it an icon would
+ * be displayed as the name of the icon instead of as the icon.
+ */
+.material-icons {
+  font-family: 'Material Icons';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
 }
 
 html {
   height: 100%;
+
+  /*
+   * There are two palettes - one for light-mode and one for dark-mode - and they are the single source of truth
+   * for every color (see "styles/_theme-colors.scss"). Each is applied through its own Material M3 theme, so every
+   * Material component and every page follows it. The light theme is the default; the dark one is layered on top
+   * whenever dark-mode is active (see the color-scheme-toggle below). To change the colors of the application,
+   * edit the palettes in "_theme-colors.scss" instead of overwriting single tokens here.
+   */
+  @include mat.theme((color: (theme-type: light,
+        primary: theme-colors.$light-primary-palette,
+        tertiary: theme-colors.$light-tertiary-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    ));
+  color-scheme: light;
+
+  /*
+   * The color-scheme-toggle-button sets the attribute "data-theme" on this element to "light" or "dark" and removes
+   * it again for "system". Without the attribute the operating-system's setting decides (the "prefers-color-scheme"
+   * media-query below), and the application reacts to a change of that setting while it runs. Only the color of the
+   * theme is re-applied for dark-mode; the typography and density set above stay in effect.
+   */
+  @mixin _dark-theme {
+    @include mat.theme((color: (theme-type: dark,
+          primary: theme-colors.$dark-primary-palette,
+          tertiary: theme-colors.$dark-tertiary-palette,
+        )));
+    color-scheme: dark;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:not([data-theme='light']) {
+      @include _dark-theme;
+    }
+  }
+
+  &[data-theme='dark'] {
+    @include _dark-theme;
+  }
+}
+
+body {
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  margin: 0;
+  height: 100%;
+
+  /* Both are system-tokens of the theme above, so the page follows the color-scheme instead of staying white. */
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
 }

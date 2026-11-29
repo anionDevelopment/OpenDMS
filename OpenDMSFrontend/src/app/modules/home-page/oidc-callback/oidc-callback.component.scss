@@ -1,0 +1,11 @@
+.oidc-callback-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.error-message {
+  /* Read from the palette (through the Material theme) instead of naming a color-value here. */
+  color: var(--mat-sys-error);
+}
