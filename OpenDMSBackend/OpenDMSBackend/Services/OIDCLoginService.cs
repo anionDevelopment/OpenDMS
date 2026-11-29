@@ -143,6 +143,7 @@ namespace OpenDMSBackend.Core.Services
                 DisplayName = entry.DisplayName,
                 Authority = entry.Authority,
                 ClientId = entry.ClientId,
+                ClientSecret = entry.ClientSecret,
                 RedirectUri = entry.RedirectUri,
             };
         }

@@ -13,6 +13,7 @@ using OpenDMSBackend.Core.Misc;
 using OpenDMSBackend.Core.Model.DTOs;
 using OpenDMSBackend.Core.Services;
 using System.Linq;
+using System.Net;
 using IAuthenticationService = GRYLibrary.Core.APIServer.Services.Interfaces.IAuthenticationService;
 
 namespace OpenDMSBackend.Core.Controller
@@ -53,7 +54,7 @@ namespace OpenDMSBackend.Core.Controller
         [PreventResponseBodyLog]
         public IActionResult Login([FromHeader] string user, [FromHeader] string password)
         {
-            return this.Ok(this._AuthenticationService.Login(user, password));
+            return this.Ok(this._AuthenticationService.Login(user, password, (IPAddress?)this.HttpContext.Items["ClientIPAddress"]));
         }
 
         /// <summary>Registers a new user account. Requires administrator privileges.</summary>

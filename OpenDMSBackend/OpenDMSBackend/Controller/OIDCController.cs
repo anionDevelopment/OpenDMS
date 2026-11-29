@@ -1,4 +1,5 @@
 using GRYLibrary.Core.APIServer.CommonAuthenticationTypes;
+using GRYLibrary.Core.APIServer.Services.Logger;
 using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.Logging.GeneralPurposeLogger;
 using Microsoft.AspNetCore.Http;
@@ -20,9 +21,9 @@ namespace OpenDMSBackend.Core.Controller
         private readonly IGeneralLogger _Logger;
         private readonly IOIDCLoginService _OIDCLoginService;
 
-        public OIDCController(IGeneralLogger logger, IOIDCLoginService oidcLoginService)
+        public OIDCController(IServerLog logger, IOIDCLoginService oidcLoginService)
         {
-            this._Logger = logger;
+            this._Logger = logger.Logger;
             this._OIDCLoginService = oidcLoginService;
         }
 

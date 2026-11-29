@@ -20,6 +20,7 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using System.Net;
 using System.Text;
 
 namespace OpenDMSBackend.Core.Services
@@ -1300,9 +1301,9 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public AccessToken Login(string username, string password)
+        public AccessToken Login(string username, string password, IPAddress? clientIPAddress)
         {
-            return this._AuthenticationService.Login(username, password);
+            return this._AuthenticationService.Login(username, password, clientIPAddress);
         }
 
     }

@@ -12,6 +12,7 @@ using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
+using System.Net;
 using System.Security.Claims;
 using GUtilities = GRYLibrary.Core.Misc.Utilities;
 
@@ -153,7 +154,7 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public AccessToken Login(string userName, string password)
+        public AccessToken Login(string userName, string password, IPAddress? clientIPAddress)
         {
             if (!this._AuthentificationPersistence.UserWithNameExists(userName))
             {

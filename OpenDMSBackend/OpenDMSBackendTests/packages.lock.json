@@ -27,9 +27,9 @@
       },
       "GRYLibrary": {
         "type": "Direct",
-        "requested": "[2.1.9, 2.1.9]",
-        "resolved": "2.1.9",
-        "contentHash": "neqbbHM5NfLnt55gvKyseIAWY0ZAWHiunFnOLdXyRtnl1/usTdK+/z8GAHeryI7I8Q9/7emCudyS+lPcHv8q/g=="
+        "requested": "[2.1.13, 2.1.13]",
+        "resolved": "2.1.13",
+        "contentHash": "4jx4HL2++zrM7YAfkCgfg98mKdc54qB+uD7L3JcgDHV+gkO6/dGEHGwnTKaAiCIaWx0Rg5uUS7P935jhX/Z5rg=="
       },
       "Microsoft.AspNetCore.Http": {
         "type": "Direct",
@@ -168,6 +168,16 @@
           "MSTest.Analyzers": "4.1.0"
         }
       },
+      "MySqlConnector": {
+        "type": "Direct",
+        "requested": "[2.6.2, 2.6.2]",
+        "resolved": "2.6.2",
+        "contentHash": "dlTc/tsBa42szdvpj4nrHvQVUb0gsMwR9HT6J0Zz2OSqfP0CdYlGw+qQPqCpbnO97idfvclSjKYtM6y5QaBQaQ==",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.2"
+        }
+      },
       "NJsonSchema": {
         "type": "Direct",
         "requested": "[11.5.2, 11.5.2]",
@@ -213,16 +223,6 @@
           "NSwag.Generation.AspNetCore": "14.6.3",
           "Namotion.Reflection": "3.4.3",
           "Newtonsoft.Json": "13.0.3"
-        }
-      },
-      "Pomelo.EntityFrameworkCore.MySql": {
-        "type": "Direct",
-        "requested": "[9.0.0, 9.0.0]",
-        "resolved": "9.0.0",
-        "contentHash": "cl7S4s6CbJno0LjNxrBHNc2xxmCliR5i40ATPZk/eTywVaAbHCbdc9vbGc3QThvwGjHqrDHT8vY9m1VF/47o0g==",
-        "dependencies": {
-          "Microsoft.EntityFrameworkCore.Relational": "[9.0.0, 9.0.999]",
-          "MySqlConnector": "2.4.0"
         }
       },
       "SimpleOCRLibrary": {
@@ -550,15 +550,6 @@
         "resolved": "4.1.0",
         "contentHash": "4ElL/aqomiUInr090VN4udqz46AuszXLrifHkLrgj0zb7na8eAoyUQt3BwDLTcGd1bSkmk3SfD02rZtKU+ZiqQ=="
       },
-      "MySqlConnector": {
-        "type": "Transitive",
-        "resolved": "2.4.0",
-        "contentHash": "78M+gVOjbdZEDIyXQqcA7EYlCGS3tpbUELHvn6638A2w0pkPI625ixnzsa5staAd3N9/xFmPJtkKDYwsXpFi/w==",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
-          "Microsoft.Extensions.Logging.Abstractions": "8.0.2"
-        }
-      },
       "Namotion.Reflection": {
         "type": "Transitive",
         "resolved": "3.4.3",
@@ -720,7 +711,7 @@
         "dependencies": {
           "CommandLineParser": "[2.9.1, 2.9.1]",
           "ExtendedXmlSerializer": "[3.10.0, 3.10.0]",
-          "GRYLibrary": "[2.1.9, 2.1.9]",
+          "GRYLibrary": "[2.1.13, 2.1.13]",
           "HtmlAgilityPack": "[1.12.4, 1.12.4]",
           "Microsoft.AspNetCore.Http": "[2.3.9, 2.3.9]",
           "Microsoft.CSharp": "[4.7.0, 4.7.0]",
@@ -736,11 +727,11 @@
           "Microsoft.Extensions.Logging.EventLog": "[10.0.3, 10.0.3]",
           "Microsoft.Extensions.Options": "[10.0.3, 10.0.3]",
           "Microsoft.Win32.Registry": "[5.0.0, 5.0.0]",
+          "MySqlConnector": "[2.6.2, 2.6.2]",
           "NJsonSchema": "[11.5.2, 11.5.2]",
           "NSwag.AspNetCore": "[14.6.3, 14.6.3]",
           "Npgsql": "[10.0.1, 10.0.1]",
           "Npgsql.EntityFrameworkCore.PostgreSQL": "[10.0.0, 10.0.0]",
-          "Pomelo.EntityFrameworkCore.MySql": "[9.0.0, 9.0.0]",
           "SimpleOCRLibrary": "[1.5.0, 1.5.0]",
           "SixLabors.ImageSharp": "[3.1.12, 3.1.12]",
           "SkiaSharp": "[3.119.2, 3.119.2]",
