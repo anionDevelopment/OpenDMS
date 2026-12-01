@@ -20,6 +20,7 @@ using OpenDMSBackend.Core.Constants;
 using OpenDMSBackend.Core.Model.BusinessTypes;
 using OpenDMSBackend.Core.Model.DTOs;
 using OpenDMSBackend.Core.Services;
+using OpenDMSBackend.Tests.TestUtilities;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -32,22 +33,9 @@ namespace OpenDMSBackend.Tests.Testcases.Services
         private void InitializeServices(bool registrationIsEnabled, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence)
         {
             ITimeService timeService = new TimeService();
-            IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> persistedAPIServerConfiguration = new PersistedAPIServerConfiguration<CodeUnitSpecificConfiguration>();
-            persistedAPIServerConfiguration.ApplicationSpecificConfiguration = new CodeUnitSpecificConfiguration();
-            persistedAPIServerConfiguration.ApplicationSpecificConfiguration.RegistrationIsEnabled = registrationIsEnabled;
-            ApplicationConstants<CodeUnitSpecificConstants> constants = new ApplicationConstants<CodeUnitSpecificConstants>(GeneralConstants.CodeUnitName, GeneralConstants.CodeUnitVersion, Version3.Parse(GeneralConstants.CodeUnitVersion), TestRun.Instance, OpenDMSBackend.Core.Misc.Utilities.GetEnvironmentTargetType(), new CodeUnitSpecificConstants());
-            constants.BaseFolder = APIServer<CodeUnitSpecificConstants, PersistedAPIServerConfiguration<CodeUnitSpecificConfiguration>, CommandlineParameter>.GetDefaultBaseFolder(constants, true);
-            IServerLog logger = new ServerLog(new GRYLogConfiguration(true), constants.GetLogFolder());
-            IAuditLog auditLog = new AuditLog(new GRYLogConfiguration(true), constants.GetLogFolder());
-            IIdGenerator<ulong> idGenerator = new OpenDMSBackend.Core.Services.IdGenerator();
             (TransientPersistence, ISet<IDisposable>) databasePersistenceD = OpenDMSBackend.Tests.TestUtilities.Utilities.GetTransientPersistence(timeService);
             persistence = databasePersistenceD.Item1;
-            IAuthenticationService<User> authenticationService = new PersistentAuthenticationService(timeService, persistence, logger, constants);
-            IGeneralResourceLoader generalResourceLoader = new OpenDMSBackend.Core.Services.GeneralResourceLoader();
-            Mock<IOCRServiceClient> ocrServiceClientMock = new Mock<IOCRServiceClient>(MockBehavior.Strict);
-            businessLogicService = new BusinessLogicService(persistence, authenticationService, timeService, constants, logger, persistedAPIServerConfiguration, ocrServiceClientMock.Object, new OpenDMSBackend.Core.Services.AISummaryServiceClientMock(), idGenerator, generalResourceLoader, auditLog);
-            IExampleDataCreator exampleDataCreator = new ExampleDataCreator(businessLogicService, authenticationService);
-            initializationService = new InitializationService(authenticationService, businessLogicService, logger, constants, exampleDataCreator, persistence, idGenerator);
+            ServicesForTests.CreateServices(persistence, timeService, registrationIsEnabled, out businessLogicService, out initializationService);
         }
 
         [TestMethod(DisplayName = nameof(DatabaseInitializationTest))]
@@ -968,6 +956,46 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             string storageLocationId = persistence.AddStoragLocation(name);
             persistence.SetOwnerOfStorageLocation(storageLocationId, userId);
             return storageLocationId;
+        }
+
+        [TestMethod(DisplayName = nameof(LastAdministratorRoleCanNotBeRemovedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void LastAdministratorRoleCanNotBeRemovedTest()
+        {
+            //arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+            string administratorUserId = GetAdministratorUserId(persistence);
+            Assert.IsTrue(businessLogicService.UserIsAdministrator(administratorUserId));
+
+            //act & assert: the only administrator must not be able to remove their own administrator-role, because that would leave the installation without any administrator (see finding SEC-24).
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetRolesOfUser(administratorUserId, administratorUserId, new HashSet<string>() { CodeUnitSpecificConstants.RolenameUsers }));
+            Assert.IsTrue(businessLogicService.UserIsAdministrator(administratorUserId), "The rejected role-change must not have been applied.");
+
+            //with a second administrator present, dropping the administrator-role of the first one is allowed.
+            string secondUserId = businessLogicService.Register($"second-admin-{Guid.NewGuid()}", "password");
+            businessLogicService.SetRolesOfUser(administratorUserId, secondUserId, new HashSet<string>() { CodeUnitSpecificConstants.RolenameAdmins });
+            businessLogicService.SetRolesOfUser(administratorUserId, administratorUserId, new HashSet<string>() { CodeUnitSpecificConstants.RolenameUsers });
+            Assert.IsFalse(businessLogicService.UserIsAdministrator(administratorUserId), "With another administrator present, the role-change must be applied.");
+        }
+
+        [TestMethod(DisplayName = nameof(MovingAContainerIntoItsOwnDescendantIsRefusedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void MovingAContainerIntoItsOwnDescendantIsRefusedTest()
+        {
+            //arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+            string userId = "move-user-" + Guid.NewGuid();
+            persistence.AddUser(new User() { Id = userId, });
+            string storageLocationId = persistence.AddStoragLocation("move-storageLocation");
+            persistence.SetOwnerOfStorageLocation(storageLocationId, userId);
+            string outerFolderId = businessLogicService.AddFolder(userId, "outer", storageLocationId);
+            string innerFolderId = businessLogicService.AddFolder(userId, "inner", outerFolderId);
+
+            //act & assert: moving a folder into one of its own descendants - or into itself - would create a cycle in the containment-hierarchy and must be refused (see finding SEC-35).
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.Move(userId, outerFolderId, innerFolderId));
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.Move(userId, outerFolderId, outerFolderId));
         }
 
         [TestMethod(DisplayName = nameof(CreateGlobalTagRequiresAdministratorTest))]

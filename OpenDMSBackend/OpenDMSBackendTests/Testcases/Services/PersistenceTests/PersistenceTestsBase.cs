@@ -1,11 +1,16 @@
+using GRYLibrary.Core.APIServer.Services.Init;
 using GRYLibrary.Core.APIServer.Services.Interfaces;
 using GRYLibrary.Core.APIServer.Services.OtherServices;
+using GRYLibrary.Core.APIServer.Utilities.InitializationStates;
+using GRYLibrary.Core.Exceptions;
 using GRYLibrary.Core.Misc;
 using GRYLibrary.Core.Misc.Strings;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using OpenDMSBackend.Core.Configuration;
 using OpenDMSBackend.Core.Constants;
 using OpenDMSBackend.Core.Model.BusinessTypes;
 using OpenDMSBackend.Core.Model.DTOs;
+using OpenDMSBackend.Core.Services;
 using OpenDMSBackend.Tests.TestUtilities;
 using System;
 using System.Collections.Generic;
@@ -319,5 +324,148 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             }
         }
 
+        public abstract void UserCanNotDoAdministratorOnlyActionTest();
+        public void UserCanNotDoAdministratorOnlyAction()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                Assert.IsFalse(businessLogicService.UserIsAdministrator(userId));
+
+                //act & assert: a user who is not an administrator must not be able to grant themselves the administrator-role.
+                Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.SetRolesOfUser(userId, userId, new HashSet<string>() { CodeUnitSpecificConstants.RolenameAdmins }));
+                Assert.IsFalse(businessLogicService.UserIsAdministrator(userId), "The rejected role-change must not have been applied.");
+            }
+        }
+
+        public abstract void UserCanNotReadDocumentOfAnotherUserWithoutPermissionTest();
+        public void UserCanNotReadDocumentOfAnotherUserWithoutPermission()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string ownerUserId = businessLogicService.Register($"owner-{Guid.NewGuid()}", "password");
+                string otherUserId = businessLogicService.Register($"other-{Guid.NewGuid()}", "password");
+                string storageLocationId = persistenceD.Persistence.AddStoragLocation($"sl-{Guid.NewGuid()}");
+                persistenceD.Persistence.SetOwnerOfStorageLocation(storageLocationId, ownerUserId);
+                Document document = new Document(Guid.NewGuid().ToString(), OneLineString.From("title"), OneLineString.From("Filename.pdf"), OneLineString.From($"Originalfilename_{Guid.NewGuid()}.pdf"), new DateTimeOffset(2025, 08, 06, 20, 00, 06, TimeSpan.Zero), 1, new HashSet<Tag>(), OneLineString.From("application/pdf"), new byte[] { 1, 2, 3, 4 }, string.Empty, new byte[] { 1, 2 }, false, default, default, CodeUnitSpecificConstants.RolenameUsers, new HashSet<string>(), ownerUserId);
+                persistenceD.Persistence.CreateDocument(document);
+                persistenceD.Persistence.SetParentOfContainee(document, storageLocationId);
+                //the owner can read the document, so a refusal for the other user is caused by the missing permission and not by a broken setup.
+                Assert.AreEqual(document.Id, businessLogicService.GetDocument(ownerUserId, document.Id).Id);
+
+                //act & assert
+                Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.GetDocument(otherUserId, document.Id));
+                Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.GetDocumentPreview(otherUserId, document.Id));
+            }
+        }
+
+        public abstract void GetInventoryStatisticsTest();
+        public void GetInventoryStatistics()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                //the database of the persistence-tests can contain data of other testcases, so the expected amounts are verified as difference to the amounts before the act-step.
+                InventoryStatistics statisticsBefore = persistenceD.Persistence.GetInventoryStatistics();
+                Document notDeletedDocumentWithText = CreateTestDocument("extracted text");
+                Document notDeletedDocumentWithoutText = CreateTestDocument(string.Empty);
+                Document softDeletedDocument = CreateTestDocument("extracted text");
+                Document hardDeletedDocument = CreateTestDocument("extracted text");
+
+                //act
+                string storageLocationId = persistenceD.Persistence.AddStoragLocation($"sl-{Guid.NewGuid()}");
+                persistenceD.Persistence.AddFolder($"folder-{Guid.NewGuid()}");
+                persistenceD.Persistence.CreateTag(new Tag(Guid.NewGuid().ToString(), $"tag-{Guid.NewGuid()}", new ExtendedColor(0xFF0000), null));
+                persistenceD.Persistence.CreateMetadataFieldDefinition(new MetadataFieldDefinition(Guid.NewGuid().ToString(), storageLocationId, $"field-{Guid.NewGuid()}", MetadataFieldType.String));
+                foreach (Document document in new[] { notDeletedDocumentWithText, notDeletedDocumentWithoutText, softDeletedDocument, hardDeletedDocument })
+                {
+                    persistenceD.Persistence.CreateDocument(document);
+                }
+                persistenceD.Persistence.SoftDelete(softDeletedDocument.Id);
+                persistenceD.Persistence.HardDelete(hardDeletedDocument.Id);
+                InventoryStatistics statisticsAfter = persistenceD.Persistence.GetInventoryStatistics();
+
+                //assert
+                Assert.AreEqual(2, statisticsAfter.AmountOfNotDeletedDocuments - statisticsBefore.AmountOfNotDeletedDocuments);
+                Assert.AreEqual(1, statisticsAfter.AmountOfSoftDeletedDocuments - statisticsBefore.AmountOfSoftDeletedDocuments);
+                Assert.AreEqual(1, statisticsAfter.AmountOfHardDeletedDocuments - statisticsBefore.AmountOfHardDeletedDocuments);
+                Assert.AreEqual(1, statisticsAfter.AmountOfDocumentsWithoutExtractedText - statisticsBefore.AmountOfDocumentsWithoutExtractedText);
+                Assert.AreEqual(1, statisticsAfter.AmountOfStorageLocations - statisticsBefore.AmountOfStorageLocations);
+                Assert.AreEqual(1, statisticsAfter.AmountOfFolders - statisticsBefore.AmountOfFolders);
+                Assert.AreEqual(1, statisticsAfter.AmountOfTags - statisticsBefore.AmountOfTags);
+                Assert.AreEqual(1, statisticsAfter.AmountOfMetadataFieldDefinitions - statisticsBefore.AmountOfMetadataFieldDefinitions);
+            }
+        }
+
+        public abstract void GetDocumentStatisticsEntriesTest();
+        public void GetDocumentStatisticsEntries()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                string storageLocationId = persistenceD.Persistence.AddStoragLocation($"sl-{Guid.NewGuid()}");
+                string folderId = persistenceD.Persistence.AddFolder($"folder-{Guid.NewGuid()}");
+                persistenceD.Persistence.SetParentOfContainee(persistenceD.Persistence.GetFolder(folderId), storageLocationId);
+                string fieldDefinitionId = Guid.NewGuid().ToString();
+                persistenceD.Persistence.CreateMetadataFieldDefinition(new MetadataFieldDefinition(fieldDefinitionId, storageLocationId, $"field-{Guid.NewGuid()}", MetadataFieldType.String));
+                string tagId = Guid.NewGuid().ToString();
+                persistenceD.Persistence.CreateTag(new Tag(tagId, $"tag-{Guid.NewGuid()}", new ExtendedColor(0xFF0000), null));
+                //the document is contained in a folder of the storage-location to verify that the storage-location is resolved transitively.
+                Document documentInFolder = CreateTestDocument("extracted text");
+                persistenceD.Persistence.CreateDocument(documentInFolder);
+                persistenceD.Persistence.SetParentOfContainee(documentInFolder, folderId);
+                Document documentWithTagAndMetadataValue = CreateTestDocument("extracted text");
+                persistenceD.Persistence.CreateDocument(documentWithTagAndMetadataValue);
+                persistenceD.Persistence.SetParentOfContainee(documentWithTagAndMetadataValue, storageLocationId);
+                persistenceD.Persistence.AssignTag(documentWithTagAndMetadataValue.Id, tagId);
+                persistenceD.Persistence.SetDocumentMetadataValue(documentWithTagAndMetadataValue.Id, fieldDefinitionId, "value");
+                Document hardDeletedDocument = CreateTestDocument("extracted text");
+                persistenceD.Persistence.CreateDocument(hardDeletedDocument);
+                persistenceD.Persistence.HardDelete(hardDeletedDocument.Id);
+
+                //act
+                IDictionary<string, DocumentStatisticsEntry> entries = persistenceD.Persistence.GetDocumentStatisticsEntries().ToDictionary(entry => entry.ContentId);
+
+                //assert
+                DocumentStatisticsEntry entryOfDocumentInFolder = entries[documentInFolder.Id];
+                Assert.AreEqual(storageLocationId, entryOfDocumentInFolder.StorageLocationId);
+                Assert.IsTrue(entryOfDocumentInFolder.IsLatestVersion);
+                Assert.IsFalse(entryOfDocumentInFolder.IsSoftDeleted);
+                Assert.IsFalse(entryOfDocumentInFolder.HasTags);
+                Assert.IsFalse(entryOfDocumentInFolder.HasMetadataValues);
+                Assert.IsTrue(entryOfDocumentInFolder.StorageLocationHasMetadataFieldDefinitions);
+                Assert.AreEqual(documentInFolder.Content.Length, entryOfDocumentInFolder.ContentSizeInBytes);
+                DocumentStatisticsEntry entryOfDocumentWithTagAndMetadataValue = entries[documentWithTagAndMetadataValue.Id];
+                Assert.IsTrue(entryOfDocumentWithTagAndMetadataValue.HasTags);
+                Assert.IsTrue(entryOfDocumentWithTagAndMetadataValue.HasMetadataValues);
+                Assert.IsFalse(entries.ContainsKey(hardDeletedDocument.Id), "A hard-deleted version has no content anymore, so it must not be part of the entries.");
+            }
+        }
+
+        private static Document CreateTestDocument(string ocrContent)
+        {
+            return new Document(Guid.NewGuid().ToString(), OneLineString.From("title"), OneLineString.From("Filename.pdf"), OneLineString.From($"Originalfilename_{Guid.NewGuid()}.pdf"), new DateTimeOffset(2025, 08, 06, 20, 00, 07, TimeSpan.Zero), 1, new HashSet<Tag>(), OneLineString.From("application/pdf"), new byte[] { 1, 2, 3, 4, 5 }, ocrContent, new byte[] { 1, 2 }, false, default, default, CodeUnitSpecificConstants.RolenameUsers, new HashSet<string>(), "added-by-user-id");
+        }
+
+        /// <summary>Builds the business-logic on top of the given persistence and initializes it (roles and the administrator), so that permission-checks can be verified for every persistence.</summary>
+        private static IBusinessLogicService InitializeBusinessLogic(IPersistence persistence, ITimeService timeService)
+        {
+            ServicesForTests.CreateServices(persistence, timeService, true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService);
+            initializationService.Initialize(new CommandlineParameter());
+            Assert.IsInstanceOfType<Initialized>(initializationService.GetInitializationState());
+            return businessLogicService;
+        }
     }
 }

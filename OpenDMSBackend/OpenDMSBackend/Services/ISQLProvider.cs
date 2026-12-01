@@ -95,5 +95,7 @@ namespace OpenDMSBackend.Core.Services
         string GetScriptSetDocumentMetadataValue();
         string GetScriptRemoveDocumentMetadataValue();
         string GetScriptGetMetadataValuesOfDocument();
+        string GetScriptGetInventoryStatistics();
+        string GetScriptGetDocumentStatisticsEntries();
     }
 }

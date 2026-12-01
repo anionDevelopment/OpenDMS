@@ -49,7 +49,7 @@ namespace OpenDMSBackend.Core.Services
         public IReadOnlyList<OIDCProviderDTO> GetProviders()
         {
             return this._Configuration.ApplicationSpecificConfiguration.OIDCProviders
-                .Select(p => new OIDCProviderDTO { Id = p.Id, DisplayName = p.DisplayName })
+                .Select(p => new OIDCProviderDTO(p.Id, p.DisplayName))
                 .ToList();
         }
 
@@ -62,11 +62,7 @@ namespace OpenDMSBackend.Core.Services
             this.CleanupExpiredLogins();
             this._PendingLogins[request.State] = new PendingOIDCLogin(providerId, request.CodeVerifier, this._TimeService.GetCurrentLocalTimeAsDateTimeOffset());
 
-            return new OIDCInitiationDTO
-            {
-                AuthorizationUrl = request.AuthorizationUrl,
-                State = request.State,
-            };
+            return new OIDCInitiationDTO(request.AuthorizationUrl, request.State);
         }
 
         /// <inheritdoc/>
@@ -138,7 +134,8 @@ namespace OpenDMSBackend.Core.Services
                 .FirstOrDefault(p => p.Id == providerId);
             if (entry == null)
             {
-                throw new KeyNotFoundException($"No OIDC provider configured with id '{providerId}'.");
+                //an unknown provider-id is a bad request which maps to 404, not an internal error; the exception-middleware turns a BadRequestException into its http-status-code (see finding BUG-3).
+                throw new BadRequestException(404, $"No OIDC provider configured with id '{providerId}'.");
             }
             return new OIDCProviderConfiguration
             {
@@ -146,6 +143,7 @@ namespace OpenDMSBackend.Core.Services
                 DisplayName = entry.DisplayName,
                 Authority = entry.Authority,
                 ClientId = entry.ClientId,
+                ClientSecret = entry.ClientSecret,
                 RedirectUri = entry.RedirectUri,
             };
         }

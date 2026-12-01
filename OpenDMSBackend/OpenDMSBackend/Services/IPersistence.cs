@@ -26,6 +26,14 @@ namespace OpenDMSBackend.Core.Services
         /// <returns>The count of stored documents as an unsigned integer.</returns>
         public uint GetAmountOfDocuments();
 
+        /// <summary>Returns the amounts of the objects (documents by deletion-state, storage-locations, folders, tags, metadata-field-definitions) which currently exist. This is a read-only operation.</summary>
+        /// <returns>A snapshot of the current amounts.</returns>
+        public InventoryStatistics GetInventoryStatistics();
+
+        /// <summary>Returns one entry per version which is not hard-deleted, containing the information which is required to calculate the storage- and data-quality-metrics. This is a read-only operation, but it is more expensive than <see cref="GetInventoryStatistics"/> because it has to determine the content-size of every version.</summary>
+        /// <returns>The entries of all versions which are not hard-deleted.</returns>
+        public IEnumerable<DocumentStatisticsEntry> GetDocumentStatisticsEntries();
+
         /// <summary>Returns the document with the specified id.</summary>
         /// <param name="id">The id of the document to retrieve.</param>
         /// <returns>The <see cref="Document"/> matching the given id.</returns>

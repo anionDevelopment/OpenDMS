@@ -12,6 +12,7 @@ using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
+using System.Net;
 using System.Security.Claims;
 using GUtilities = GRYLibrary.Core.Misc.Utilities;
 
@@ -153,10 +154,12 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public AccessToken Login(string userName, string password)
+        public AccessToken Login(string userName, string password, IPAddress? clientIPAddress)
         {
             if (!this._AuthentificationPersistence.UserWithNameExists(userName))
             {
+                //compute a hash anyway so that the response for an unknown user-name takes about the same time as the response for a wrong password; otherwise user-names could be enumerated by timing (see finding SEC-28).
+                this.Hash(password);
                 return this.ThrowInvalidCredentialsException();
             }
 

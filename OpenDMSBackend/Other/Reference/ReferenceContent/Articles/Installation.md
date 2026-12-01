@@ -10,6 +10,7 @@ ports it offers and the reverse-proxy it expects in front of it, and
 On its first start the backend generates its configuration-file. The values which it is seeded with can be passed as
 commandline-parameter, which the container takes as environment-variables of the same name; they are listed in
 [the commandline-parameter-article](./CommandlineParameter.md). Which databases are supported is described in
-[the supported-databases-article](./SupportedDatabases.md).
+[the supported-databases-article](./SupportedDatabases.md). How to enable the login via an OIDC-provider (for example
+Keycloak) is described in [the OIDC-article](./OIDC.md).
 
 To run the backend alone on a development-machine, see the [hints](../Hints.md).

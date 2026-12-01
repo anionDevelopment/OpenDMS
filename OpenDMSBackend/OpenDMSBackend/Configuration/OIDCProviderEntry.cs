@@ -25,6 +25,13 @@ namespace OpenDMSBackend.Core.Configuration
         public string ClientId { get; set; }
 
         /// <summary>
+        /// The client_secret of a confidential client (in Keycloak: "Client authentication" is on, the secret is shown in the "Credentials"-tab of the client).
+        /// It is sent to the token-endpoint when the authorization-code is exchanged, additionally to the PKCE-code-verifier.
+        /// Leave <see langword="null"/> or empty only for a public client.
+        /// </summary>
+        public string? ClientSecret { get; set; }
+
+        /// <summary>
         /// Redirect URI that receives the authorization code after the user logs in.
         /// Must match what is configured in the OIDC provider client settings.
         /// Should be the OpenDMS frontend callback URL, e.g. "https://opendms.example.com/oidc-callback".

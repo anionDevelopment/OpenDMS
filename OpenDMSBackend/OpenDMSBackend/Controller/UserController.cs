@@ -13,6 +13,7 @@ using OpenDMSBackend.Core.Misc;
 using OpenDMSBackend.Core.Model.DTOs;
 using OpenDMSBackend.Core.Services;
 using System.Linq;
+using System.Net;
 using IAuthenticationService = GRYLibrary.Core.APIServer.Services.Interfaces.IAuthenticationService;
 
 namespace OpenDMSBackend.Core.Controller
@@ -49,9 +50,11 @@ namespace OpenDMSBackend.Core.Controller
         [HttpPut]
         [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(AccessToken))]
         [Route(nameof(Login))]
+        [PreventRequestBodyLog]
+        [PreventResponseBodyLog]
         public IActionResult Login([FromHeader] string user, [FromHeader] string password)
         {
-            return this.Ok(this._AuthenticationService.Login(user, password));
+            return this.Ok(this._AuthenticationService.Login(user, password, (IPAddress?)this.HttpContext.Items["ClientIPAddress"]));
         }
 
         /// <summary>Registers a new user account. Requires administrator privileges.</summary>
@@ -128,7 +131,7 @@ namespace OpenDMSBackend.Core.Controller
         [Route(nameof(GetTheme))]
         public IActionResult GetTheme()
         {
-            return this.Ok(new StringValueDTO() { Value = this._BusinessLogicService.GetThemeOfUser(this.GetUser().Id) });
+            return this.Ok(new StringValueDTO(this._BusinessLogicService.GetThemeOfUser(this.GetUser().Id)));
         }
 
         /// <summary>Sets the color-scheme of the currently authenticated user, so that the choice is available again on another device and after a new login.</summary>

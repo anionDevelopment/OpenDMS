@@ -3,6 +3,7 @@ using GRYLibrary.Core.Misc;
 using OpenDMSBackend.Core.Model.BusinessTypes;
 using OpenDMSBackend.Core.Model.DTOs;
 using System.Collections.Generic;
+using System.Net;
 
 namespace OpenDMSBackend.Core.Services
 {
@@ -17,10 +18,10 @@ namespace OpenDMSBackend.Core.Services
         public System.Collections.Generic.IEnumerable<string> GetAllRoleNames(string requesterUserId);
         public void SetRolesOfUser(string requesterUserId, string targetUserId, System.Collections.Generic.ISet<string> roleNames);
         public User GetUser(string userId);
-        public AccessToken Login(string username, string password);
+        public AccessToken Login(string username, string password, IPAddress? clientIPAddress);
         #endregion
 
-        public void Housekeeping();//TODO call this function regulary
+        public void Housekeeping();//TODO call this function regularly
 
         #region BusinessLogic
 

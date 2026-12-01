@@ -13,6 +13,7 @@ using GRYLibrary.Core.APIServer.Services.Database;
 using GRYLibrary.Core.APIServer.Services.Init;
 using GRYLibrary.Core.APIServer.Services.Interfaces;
 using GRYLibrary.Core.APIServer.Services.Logger;
+using GRYLibrary.Core.APIServer.Services.LoginThrottling;
 using GRYLibrary.Core.APIServer.Services.OIDC;
 using GRYLibrary.Core.APIServer.Services.OtherServices;
 using GRYLibrary.Core.APIServer.Services.Res;
@@ -111,12 +112,8 @@ namespace OpenDMSBackend.Core
                             @$"^/API/Other/Maintenance/Metrics$",
                             @$"^/API/Other/Maintenance/HealthCheck$",
                         },
-                        MaximalLengthofRequestBodies = 500,
+                        MaximalLengthOfRequestBodies = 500,
                         MaximalLengthOfResponseBodies = 500,
-                        RoutesWhereResponseBodyIsNotLogged = new HashSet<string>()
-                        {
-                            @$"^/API/v{GeneralConstants.CodeUnitMajorVersion}/UserController/Login$",
-                        },
                     };
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.ConfigurationForExceptionManagerMiddleware = new ExceptionManagerConfiguration();
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.MaintenanceRoutesInformation = new MaintenanceRoutesInformation()
@@ -261,6 +258,8 @@ namespace OpenDMSBackend.Core
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IBusinessLogicService, BusinessLogicService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IOIDCService, OIDCService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IOIDCLoginService, OIDCLoginService>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<ILoginThrottlingConfiguration>(new LoginThrottlingConfiguration());
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<ILoginThrottlingService, LoginThrottlingService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IAuthenticationService>(sp => sp.GetRequiredService<IAuthenticationService<Model.BusinessTypes.User>>());
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IRoleBasedAuthorizationService, StaticRoleBasedUserAuthorizationService<Model.BusinessTypes.User>>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IUserAuthorizationService>(sp => sp.GetRequiredService<IRoleBasedAuthorizationService>());
@@ -285,6 +284,8 @@ namespace OpenDMSBackend.Core
                         {
                             functionalInformation.WebApplicationBuilder.Services.AddSingleton<IInitializationService, NoInitializationService<CommandlineParameter>>();
                         }
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<Prometheus.IMetricFactory>(Prometheus.Metrics.DefaultFactory);
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IBusinessOperationMetrics, BusinessOperationMetrics>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMetricsService, MetricsService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IHealthCheck, HealthCheck>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IExampleDataCreator, ExampleDataCreator>();

@@ -171,7 +171,7 @@ namespace OpenDMSBackend.Tests.TestUtilities
             HttpClient result = new HttpClient();
             if (user != null)
             {
-                result.DefaultRequestHeaders.Add("X-Accesstoken", this._BusinessLogicService.Login(user.Name, this._UserPasswords[user]).Value);
+                result.DefaultRequestHeaders.Add("X-Accesstoken", this._BusinessLogicService.Login(user.Name, this._UserPasswords[user], null).Value);
             }
             return result;
         }
