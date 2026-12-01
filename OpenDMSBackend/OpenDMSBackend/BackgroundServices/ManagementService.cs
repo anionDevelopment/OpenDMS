@@ -61,7 +61,7 @@ namespace OpenDMSBackend.Core.BackgroundServices
             }
             catch (System.Exception exception)
             {
-                //a failing scheduled task is logged instead of being swallowed silently, so that a permanently failing housekeeping or import becomes visible (see finding OWASP-33).
+                //a failing scheduled task is logged instead of being swallowed silently, so that a permanently failing housekeeping or import becomes visible (see finding SEC-33).
                 this._Logger.Log($"The scheduled management-task '{actionName}' failed.", exception);
             }
         }
@@ -107,7 +107,7 @@ namespace OpenDMSBackend.Core.BackgroundServices
                             }
                             catch (System.Exception exception)
                             {
-                                //the document is kept with its default metadata on purpose so that the import is not retried endlessly for a broken script. The exception is logged instead of being swallowed silently (see finding OWASP-33).
+                                //the document is kept with its default metadata on purpose so that the import is not retried endlessly for a broken script. The exception is logged instead of being swallowed silently (see finding SEC-33).
                                 this._Logger.Log($"The adapt-script of an import-definition could not be applied to the imported document '{documentId}'. The document is kept with its default metadata.", exception);
                             }
                             //remove the file from the import-source so that it is not imported again on the next iteration.
@@ -115,14 +115,14 @@ namespace OpenDMSBackend.Core.BackgroundServices
                         }
                         catch (System.Exception exception)
                         {
-                            //a single file which can not be imported is logged and skipped so that it does not stop the import of the other files (see finding OWASP-33).
+                            //a single file which can not be imported is logged and skipped so that it does not stop the import of the other files (see finding SEC-33).
                             this._Logger.Log($"The file '{externalFile.SourcePath}' could not be imported.", exception);
                         }
                     }
                 }
                 catch (System.Exception exception)
                 {
-                    //a failing import-definition is logged and skipped so that it does not stop the import of the other import-definitions (see finding OWASP-33).
+                    //a failing import-definition is logged and skipped so that it does not stop the import of the other import-definitions (see finding SEC-33).
                     this._Logger.Log($"The documents of the import-definition with target-folder '{importDefinition.TargetFolderId}' could not be imported.", exception);
                 }
             }
@@ -219,7 +219,7 @@ namespace OpenDMSBackend.Core.BackgroundServices
             }
             catch (FormatException)
             {
-                //a date which the adapt-script produced in an invalid format is a bad input, not an internal error (see finding OWASP-38); it is reported with a clear message instead of letting the raw FormatException escape.
+                //a date which the adapt-script produced in an invalid format is a bad input, not an internal error (see finding BUG-3); it is reported with a clear message instead of letting the raw FormatException escape.
                 throw new GRYLibrary.Core.Exceptions.BadRequestException($"The adapt-script returned '{stringValue}' as a date, which is not valid. A date must be given in the iso-8601-format, for example '2026-01-31T12:00:00+01:00'.");
             }
         }

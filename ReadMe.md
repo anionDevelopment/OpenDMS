@@ -52,7 +52,7 @@ decided from the code is marked as such instead of being claimed.
 | Component | Exposure | Entry-points |
 | --- | --- | --- |
 | `OpenDMSFrontend` (angular-web-application, served by nginx) | internet-exposed | every page of the web-UI; it holds the access-token of the user |
-| `OpenDMSBackend` HTTP-API (`/API/v3/...`), proxied by nginx | internet-exposed | document-upload and -download, search, tag- and metadata-operations, permission-management, login (`UserController/Login`), token-check (`UserController/TokenIsValid`), the whole OIDC-login-flow (`OIDCController/*`) |
+| `OpenDMSBackend` HTTP-API (`/API/v4/...`), proxied by nginx | internet-exposed | document-upload and -download, search, tag- and metadata-operations, permission-management, login (`UserController/Login`), token-check (`UserController/TokenIsValid`), the whole OIDC-login-flow (`OIDCController/*`) |
 | Maintenance-routes (`/API/Other/Maintenance/HealthCheck`, `.../Metrics`) and the api-specification | internet-exposed, unauthenticated | health-check and api-specification are reachable without authentication; metrics are disabled by default |
 | nginx (`OpenDMS/OpenDMS/nginx.conf`) | internet-exposed | terminates the built-in port 443 and port 8080, proxies `/API/` to the backend on loopback |
 | Import-directory of an import-definition (`ManagementService.ImportNewDocuments`) | internal-only | every file in the configured source-folder is imported, and the optional adapt-script of that import-definition is executed server-side in a V8-engine |
@@ -130,8 +130,8 @@ but it enlarges the window of SEC-1 and should be reconsidered together with it.
 ### A08:2025 Software or Data Integrity Failures
 
 This is the category in which the product itself already names most of the gaps: the feature-list names the tamper-proof
-audit-log (issue 6), the immutability of an archived document (issue 4), the integrity-protection of the stored content
-(issue 22) and the gap-free numbering (issue 8) as not implemented. They are repeated here because they are security-findings and not only
+audit-log (issue 6), the immutability of an archived document (issue 4) and the integrity-protection of the stored content
+(issue 22) as not implemented. They are repeated here because they are security-findings and not only
 gobd-findings.
 
 The findings of this category (SEC-29, SEC-30 and SEC-31) and their current state are listed in the [findings of the product reference](./Other/Reference/Reference.md#findings).
@@ -148,7 +148,7 @@ The findings of this category (SEC-32, SEC-33 and SEC-34) and their current stat
 
 The findings of this category (SEC-35, BUG-1, BUG-2 and BUG-3) and their current state are listed in the [findings of the product reference](./Other/Reference/Reference.md#findings).
 
-Two further points of this category concern the behaviour of `GRYLibrary` and were verified there afterwards (version 2.1.3; the
+Two further points of this category concern the behavior of `GRYLibrary` and were verified there afterwards (version 2.1.3; the
 result is recorded in the readme of that repository). The first one is harmless: `DefaultExceptionHandlerMiddleware` answers with
 an empty body in every environment, so no stack-trace and no exception-message reaches the client. The second one is not:
 authentication is required only for a route whose action carries `[Authenticate]` or `[Authorize]`, so the authentication-
@@ -159,12 +159,11 @@ exception-middleware, so the 401 and the 403 of this product depend on that midd
 
 ### Validation and test-coverage
 
-The backend has 175 testcases, and sixteen of them assert that an operation is refused for a user who lacks the permission - the
+The backend has 156 testcases, and sixteen of them assert that an operation is refused for a user who lacks the permission - the
 access-control is therefore the one security-property which is really tested. No test exists for any of the following, all of
 which are the high-risk paths of this analysis: the login (`PersistentAuthenticationService.Login`), the password-hashing, the
-validity and the expiry of an access-token, the behaviour of an upload with an unexpected type or an excessive size, the
-rendering-path of a document in the frontend, the sandbox of an adapt-script, and the permission-check against a cyclic
-containment-hierarchy. Adding a test for each of them is the cheapest way to keep the findings of this section from coming back.
+validity and the expiry of an access-token, the behavior of an upload with an unexpected type or an excessive size, the
+rendering-path of a document in the frontend, and the sandbox of an adapt-script. Adding a test for each of them is the cheapest way to keep the findings of this section from coming back.
 
 Useful secure defaults which are already in place and which should be kept: the default-deny-permission-model with inheritance,
 the api-key- and token-transport in headers instead of in cookies (which removes cross-site-request-forgery structurally), the
@@ -181,13 +180,13 @@ pipeline-images for the secret-scan and for the bill-of-materials.
 3. Build a productive image without the development-certificate and let it run as a non-root user (SEC-3, SEC-4).
 4. Add a rate-limit and a lockout to the login and log every failed attempt (SEC-26, SEC-32).
 5. Add the missing password-management (change and administrative reset) and make a token revocable (SEC-20, SEC-1).
-6. Replace every swallowed exception of the background-service by a logged one, and exclude the authentication-routes from the
-   request-logging so that no access-token is written to a log-file (SEC-33, SEC-34).
+6. Exclude the remaining authentication-routes (`OIDCController/ExchangeOIDCCode`) from the request-logging so that no
+   access-token is written to a log-file (SEC-34).
 7. Harden the deployment-surface: secrets through the environment instead of the commandline, a slimmer runtime-image, and an
    example-deployment which publishes nothing unnecessary (SEC-6, SEC-7, SEC-8, SEC-17).
 8. Make the data trustworthy: hash-chain the audit-log and store a checksum per document (SEC-29, SEC-30), which are the
    issues 6 and 22 of the feature-list.
-9. Work off the robustness-findings (SEC-21, SEC-22, SEC-23, SEC-35, BUG-1, BUG-2) and the remaining
+9. Work off the robustness-findings (SEC-21, SEC-22, SEC-23, BUG-1, BUG-2) and the remaining
    supply-chain- and crypto-findings (SEC-10, SEC-11, SEC-12, SEC-14, SEC-15, SEC-31).
 10. Add the missing security-tests listed above, and verify the two open assumptions against `GRYLibrary`.
 

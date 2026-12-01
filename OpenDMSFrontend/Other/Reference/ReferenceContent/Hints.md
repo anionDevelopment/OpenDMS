@@ -140,4 +140,4 @@ Keep in mind that these tests therefore verify the user-interface only and not t
 
 ## Known defects which require a larger change
 
-The defects of this codeunit which were found by a code-review and which require a bigger change than a local correction are listed as `Frontend-01` to `Frontend-03` in the [findings of the product reference](https://github.com/anionDev/OpenDMS/blob/main/Other/Reference/Reference.md#findings), together with their current state.
+The defects of this codeunit which were found by a code-review and which require a bigger change than a local correction are listed as `BUG-5`, `PER-1` and `BUG-6` in the [findings of the product reference](https://github.com/anionDev/OpenDMS/blob/main/Other/Reference/Reference.md#findings), together with their current state.

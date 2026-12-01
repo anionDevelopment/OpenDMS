@@ -4,7 +4,7 @@ import { respondWith } from './SimulatedBackend';
 /*
  * A one-pixel png in a fixed color. It is used as preview-image of the simulated documents.
  * The image is scaled up by the user-interface, but because it consists of exactly one pixel the
- * result is a plain area of that color and therefore contains no scaling-artefacts which could
+ * result is a plain area of that color and therefore contains no scaling-artifacts which could
  * differ between the browsers.
  */
 const previewImageAsBase64 = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR42mOYt+IIAAPyAgtr2afYAAAAAElFTkSuQmCC';

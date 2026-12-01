@@ -21,9 +21,9 @@
       },
       "GRYLibrary": {
         "type": "Direct",
-        "requested": "[2.1.13, 2.1.13]",
-        "resolved": "2.1.13",
-        "contentHash": "4jx4HL2++zrM7YAfkCgfg98mKdc54qB+uD7L3JcgDHV+gkO6/dGEHGwnTKaAiCIaWx0Rg5uUS7P935jhX/Z5rg=="
+        "requested": "[2.1.14, 2.1.14]",
+        "resolved": "2.1.14",
+        "contentHash": "Hu8OZrJ37YxQNGA6Cd5E9QHI+deLhaRGllfqkKTq/TJA9SY6CmqCweHPJKREouWuVRKN/5KKaJxb8junPBCn+g=="
       },
       "HtmlAgilityPack": {
         "type": "Direct",
