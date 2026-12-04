@@ -25,7 +25,7 @@ This configuration-file is located in `<repository-root>\OpenDMSBackend\Other\Wo
 This configuration-file will always be used if available when running the backend locally.
 If a debugger is attached (which is typically the case when developing and starting the backend in the IDE) when the configuration-file is generated then an internal transient database-storage will be used instead of a persistent database.
 So to develop/debug the backend you do not have to run a local database, but you can if you want.
-If you want to use a real database when debugging then you have to configure it in `Configuration.xml`. by adjusting the `DatabasePersistenceConfiguration`-section accordingly:
+If you want to use a real database when debugging then you have to configure it in `Configuration.xml` by adjusting the `DatabasePersistenceConfiguration`-section accordingly:
 In this `DatabasePersistenceConfiguration`-section you can edit the `DatabaseType`-value and the `DatabaseConnectionString`-value.
 For running transient set `DatabaseType` to `Transient`.
 (In this case `DatabasePersistenceConfiguration` is not used obviously.)
@@ -68,4 +68,4 @@ Both are part of the search: `Search` finds a document by the name of a tag whic
 
 ## Known defects which require a larger change
 
-The defects of this codeunit which were found by a code-review and which require a bigger change than a local correction are listed as `Backend-01` to `Backend-05` in the [findings of the product reference](https://github.com/anionDev/OpenDMS/blob/main/Other/Reference/Reference.md#findings), together with their current state.
+The defects of this codeunit which were found by a code-review and which require a bigger change than a local correction are listed as `BUS-1`, `BUS-2`, `BUS-3`, `BUS-4` and `BUG-4` in the [findings of the product reference](https://github.com/anionDev/OpenDMS/blob/main/Other/Reference/Reference.md#findings), together with their current state.

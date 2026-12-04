@@ -968,7 +968,7 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             string administratorUserId = GetAdministratorUserId(persistence);
             Assert.IsTrue(businessLogicService.UserIsAdministrator(administratorUserId));
 
-            //act & assert: the only administrator must not be able to remove their own administrator-role, because that would leave the installation without any administrator (see finding OWASP-24).
+            //act & assert: the only administrator must not be able to remove their own administrator-role, because that would leave the installation without any administrator (see finding SEC-24).
             Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetRolesOfUser(administratorUserId, administratorUserId, new HashSet<string>() { CodeUnitSpecificConstants.RolenameUsers }));
             Assert.IsTrue(businessLogicService.UserIsAdministrator(administratorUserId), "The rejected role-change must not have been applied.");
 
@@ -993,7 +993,7 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             string outerFolderId = businessLogicService.AddFolder(userId, "outer", storageLocationId);
             string innerFolderId = businessLogicService.AddFolder(userId, "inner", outerFolderId);
 
-            //act & assert: moving a folder into one of its own descendants - or into itself - would create a cycle in the containment-hierarchy and must be refused (see finding OWASP-35).
+            //act & assert: moving a folder into one of its own descendants - or into itself - would create a cycle in the containment-hierarchy and must be refused (see finding SEC-35).
             Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.Move(userId, outerFolderId, innerFolderId));
             Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.Move(userId, outerFolderId, outerFolderId));
         }
