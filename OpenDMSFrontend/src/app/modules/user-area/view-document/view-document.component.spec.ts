@@ -34,6 +34,7 @@ import { DocumentMetadataComponent } from '../document-metadata/document-metadat
 import { DocumentRetentionComponent } from '../document-retention/document-retention.component';
 import { StorageService } from '../../../services/storage.service';
 import { UserIconComponent } from '../user-icon/user-icon.component';
+import { UserDisplayNameComponent } from '../user-display-name/user-display-name.component';
 import { TimestampPipe } from '../../../pipes/timestamp.pipe';
 
 describe('ViewDocumentComponent', () => {
@@ -68,6 +69,7 @@ describe('ViewDocumentComponent', () => {
       declarations: [
         TimestampPipe,
         UserIconComponent,
+        UserDisplayNameComponent,
         EditDocumentMenuComponent,
         DocumentPreviewComponent,
         DocumentTagsComponent,
@@ -107,6 +109,7 @@ describe('ViewDocumentComponent', () => {
             userIsAdmin: () => of(true),
             getUserId: () => of('1'),
             getUserName: () => of('admin'),
+            getNamesOfUser: () => of({ name: 'admin' }),
           },
         },
         {

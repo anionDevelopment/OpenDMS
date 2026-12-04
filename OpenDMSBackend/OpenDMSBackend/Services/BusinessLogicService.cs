@@ -228,6 +228,23 @@ namespace OpenDMSBackend.Core.Services
             }
         }
 
+        /// <summary>Stores the given name and the family name of the person the given user belongs to.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="givenName">The given name. A name without a printable character is treated as not given.</param>
+        /// <param name="familyName">The family name. A name without a printable character is treated as not given.</param>
+        public void SetNameOfPersonOfUser(string userId, string? givenName, string? familyName)
+        {
+            lock (_LockObject)
+            {
+                this._Persistence.SetNameOfPersonOfUser(userId, NormalizeNameOfPerson(givenName), NormalizeNameOfPerson(familyName));
+            }
+        }
+
+        private static string? NormalizeNameOfPerson(string? name)
+        {
+            return string.IsNullOrWhiteSpace(name) ? null : name.Trim();
+        }
+
         /// <summary>Adds a new user-account with the role for regular users. Every way of creating an account has to use this function, so that the same rules apply to all of them.</summary>
         private void AddNewUser(Model.BusinessTypes.User newUser)
         {
@@ -988,7 +1005,7 @@ namespace OpenDMSBackend.Core.Services
             foreach (Model.BusinessTypes.User user in this._Persistence.GetAllUsers().Values)
             {
                 ISet<string> roleNames = allRoles.Where(role => this._Persistence.UserHasRole(user.Id, role.Id)).Select(role => role.Name).ToHashSet();
-                result.Add(new UserOverviewDTO(user.Id, user.Name, roleNames));
+                result.Add(new UserOverviewDTO(user.Id, user.Name, user.GivenName, user.FamilyName, roleNames));
             }
             return result;
         }

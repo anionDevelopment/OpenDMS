@@ -6,6 +6,7 @@ using OpenDMSBackend.Core.Model.DTOs;
 using OpenDMSBackend.Core.Services;
 using System.Collections.Generic;
 using System.Linq;
+using User = OpenDMSBackend.Core.Model.BusinessTypes.User;
 using Utilities = OpenDMSBackend.Core.Misc.Utilities;
 
 namespace OpenDMSBackend.Tests.Testcases.Miscellaneous
@@ -192,6 +193,21 @@ namespace OpenDMSBackend.Tests.Testcases.Miscellaneous
             Assert.AreEqual("user-1", actual.Id);
             Assert.AreEqual("alice", actual.Name);
             Assert.IsTrue(actual.IsAdmin);
+        }
+
+        [TestMethod(DisplayName = nameof(GetUserInformationContainsTheNameOfThePerson))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.UnitTest))]
+        public void GetUserInformationContainsTheNameOfThePerson()
+        {
+            //arrange
+            User user = new User() { Id = "user-4", Name = "dave", GivenName = "Dave", FamilyName = "Example" };
+
+            //act
+            UserInformationDTO actual = Utilities.GetUserInformation(user);
+
+            //assert
+            Assert.AreEqual("Dave", actual.GivenName);
+            Assert.AreEqual("Example", actual.FamilyName);
         }
 
         [TestMethod(DisplayName = nameof(GetUserInformationDoesNotMarkAUserWithoutTheAdminsRoleAsAdmin))]

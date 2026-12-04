@@ -46,6 +46,7 @@ import { DocumentMetadataComponent } from './document-metadata/document-metadata
 import { DocumentTagsComponent } from './document-tags/document-tags.component';
 import { DocumentRetentionComponent } from './document-retention/document-retention.component';
 import { TagManagementComponent } from './tag-management/tag-management.component';
+import { UserDisplayNameComponent } from './user-display-name/user-display-name.component';
 
 @NgModule({
   declarations: [
@@ -69,6 +70,7 @@ import { TagManagementComponent } from './tag-management/tag-management.componen
     UserIconComponent,
     UserAreaContainerComponent,
     UserDashboardComponent,
+    UserDisplayNameComponent,
     UserSettingsComponent,
     SearchComponent,
     TagManagementComponent,
@@ -77,6 +79,8 @@ import { TagManagementComponent } from './tag-management/tag-management.componen
   exports: [
     //the admin-area uses the tag-management to manage the global tags.
     TagManagementComponent,
+    //the admin-area shows users as well, and a user is shown the same way everywhere.
+    UserDisplayNameComponent,
   ],
   imports: [
     CommonModule,

@@ -120,7 +120,7 @@ namespace OpenDMSBackend.Core.Controller
         [Route(nameof(GetUserInformation))]
         public IActionResult GetUserInformation()
         {
-            return this.Ok(Utilities.GetUserInformation(this.GetUser()));
+            return this.Ok(Utilities.GetUserInformation(this._BusinessLogicService.GetUser(this.GetUser().Id)));
         }
 
         /// <summary>Returns the color-scheme which the currently authenticated user chose.</summary>

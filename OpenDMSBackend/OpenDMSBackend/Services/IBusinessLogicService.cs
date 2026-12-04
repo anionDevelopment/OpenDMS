@@ -14,6 +14,8 @@ namespace OpenDMSBackend.Core.Services
         public string Register(string username, string password);
         /// <summary>Creates the account of a user who logged in through an external login-provider for the first time.</summary>
         public User RegisterExternalUser(string username, string providerId, string subject, string? emailAddress);
+        /// <summary>Stores the given name and the family name of the person the given user belongs to. A name without a printable character is treated as not given.</summary>
+        public void SetNameOfPersonOfUser(string userId, string? givenName, string? familyName);
         public bool UserWithNameExists(string username);
         public bool UserIsAdministrator(string userId);
         public System.Collections.Generic.IEnumerable<UserOverviewDTO> GetAllUsersWithRoles(string requesterUserId);

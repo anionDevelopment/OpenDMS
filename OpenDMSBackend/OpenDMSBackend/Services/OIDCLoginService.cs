@@ -26,6 +26,9 @@ namespace OpenDMSBackend.Core.Services
         private readonly IBusinessLogicService _BusinessLogicService;
         private readonly ITimeService _TimeService;
 
+        private const string ClaimGivenName = "given_name";
+        private const string ClaimFamilyName = "family_name";
+
         private readonly ConcurrentDictionary<string /*state*/, PendingOIDCLogin> _PendingLogins = new();
 
         private record PendingOIDCLogin(string ProviderId, string CodeVerifier, DateTimeOffset CreatedAt);
@@ -81,6 +84,8 @@ namespace OpenDMSBackend.Core.Services
             OIDCTokenResult tokenResult = await this._OIDCService.ExchangeCodeAsync(providerConfig, code, pending.CodeVerifier);
 
             Model.BusinessTypes.User user = this.FindOrCreateUser(providerId, tokenResult);
+            //the name of the person is taken over on every login, so that a change in the identity-provider arrives here.
+            this._BusinessLogicService.SetNameOfPersonOfUser(user.Id, GetClaim(tokenResult, ClaimGivenName), GetClaim(tokenResult, ClaimFamilyName));
 
             AccessToken accessToken = new AccessToken
             {
@@ -104,6 +109,11 @@ namespace OpenDMSBackend.Core.Services
 
             //the user-name is taken over unchanged. If it is not usable (for example because it is already taken), the business-logic refuses to create the user and the login fails.
             return this._BusinessLogicService.RegisterExternalUser(GetUsername(tokenResult), providerId, tokenResult.Subject, tokenResult.Email);
+        }
+
+        private static string? GetClaim(OIDCTokenResult tokenResult, string claimName)
+        {
+            return tokenResult.Claims.TryGetValue(claimName, out string? value) ? value : null;
         }
 
         private static string GetUsername(OIDCTokenResult tokenResult)

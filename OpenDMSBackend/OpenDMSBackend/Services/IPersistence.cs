@@ -305,6 +305,9 @@ namespace OpenDMSBackend.Core.Services
         /// </summary>
         public Model.BusinessTypes.User? GetUserByExternalLogin(string providerId, string subject);
 
+        /// <summary>Stores the given name and the family name of the person the given user belongs to. A value which is <see langword="null"/> removes the stored one.</summary>
+        public void SetNameOfPersonOfUser(string userId, string? givenName, string? familyName);
+
         /// <summary>Returns whether a user with the given external login exists.</summary>
         public bool UserWithExternalLoginExists(string providerId, string subject);
 

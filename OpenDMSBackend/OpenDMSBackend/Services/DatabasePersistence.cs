@@ -199,6 +199,8 @@ namespace OpenDMSBackend.Core.Services
                     user.UserIsActivated = reader.GetBoolean(4);
                     user.UserIsLocked = reader.GetBoolean(5);
                     user.RegistrationMoment = reader.GetDateTime(6);
+                    user.GivenName = DBUtilities.GetNullableValue<string>(reader, 7);
+                    user.FamilyName = DBUtilities.GetNullableValue<string>(reader, 8);
                     result.Add(user);
                 }
                 reader.Close();
@@ -343,6 +345,8 @@ namespace OpenDMSBackend.Core.Services
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("TOTPSecretKey", user.TOTP?.SecretKey, typeof(string)));
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("ExternalLoginProvider", user.ExternalLoginProvider, typeof(string)));
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("ExternalLoginSubject", user.ExternalLoginSubject, typeof(string)));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("GivenName", user.GivenName, typeof(string)));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("FamilyName", user.FamilyName, typeof(string)));
 
                 command.ExecuteNonQuery();
             });
@@ -393,6 +397,8 @@ namespace OpenDMSBackend.Core.Services
                     user.RegistrationMoment = reader.GetDateTime(6);
                     user.ExternalLoginProvider = DBUtilities.GetNullableValue<string>(reader, 9);
                     user.ExternalLoginSubject = DBUtilities.GetNullableValue<string>(reader, 10);
+                    user.GivenName = DBUtilities.GetNullableValue<string>(reader, 11);
+                    user.FamilyName = DBUtilities.GetNullableValue<string>(reader, 12);
                     return user;
                 }
                 else
@@ -440,6 +446,8 @@ namespace OpenDMSBackend.Core.Services
                         user.RegistrationMoment = reader.GetDateTime(6);
                         user.ExternalLoginProvider = DBUtilities.GetNullableValue<string>(reader, 9);
                         user.ExternalLoginSubject = DBUtilities.GetNullableValue<string>(reader, 10);
+                        user.GivenName = DBUtilities.GetNullableValue<string>(reader, 11);
+                        user.FamilyName = DBUtilities.GetNullableValue<string>(reader, 12);
                         return user;
                     }
                     else
@@ -1765,6 +1773,19 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void SetNameOfPersonOfUser(string userId, string? givenName, string? familyName)
+        {
+            this.RunTransaction(nameof(SetNameOfPersonOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptSetNameOfPersonOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("GivenName", givenName, typeof(string)));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("FamilyName", familyName, typeof(string)));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
         public Model.BusinessTypes.User? GetUserByExternalLogin(string providerId, string subject)
         {
             User? result = this.RunTransaction(nameof(GetUserByExternalLogin), true, (cmd) =>
@@ -1786,6 +1807,8 @@ namespace OpenDMSBackend.Core.Services
                     user.RegistrationMoment = reader.GetDateTime(6);
                     user.ExternalLoginProvider = DBUtilities.GetNullableValue<string>(reader, 9);
                     user.ExternalLoginSubject = DBUtilities.GetNullableValue<string>(reader, 10);
+                    user.GivenName = DBUtilities.GetNullableValue<string>(reader, 11);
+                    user.FamilyName = DBUtilities.GetNullableValue<string>(reader, 12);
                     return user;
                 }
                 return null;

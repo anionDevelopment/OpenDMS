@@ -7,6 +7,8 @@ export class StorageService {
 
   public static readonly keyAccessToken: string = 'accessToken';
   public static readonly keyUserName: string = 'userName';
+  public static readonly keyUserGivenName: string = 'userGivenName';
+  public static readonly keyUserFamilyName: string = 'userFamilyName';
   public static readonly keyUserId: string = 'userId';
   public static readonly keyUserIsAdmin: string = 'userIsAdmin';
 
@@ -56,6 +58,32 @@ export class StorageService {
     }
     else {
       throw Error("UserName is not available.");
+    }
+  }
+
+  public setUserGivenName(value: string | null | undefined): void {
+    this.setOptionalValue(StorageService.keyUserGivenName, value);
+  }
+
+  /** Returns the given name of the person the user belongs to, or null when the user has none. */
+  public getUserGivenName(): string | null {
+    return sessionStorage.getItem(StorageService.keyUserGivenName);
+  }
+
+  public setUserFamilyName(value: string | null | undefined): void {
+    this.setOptionalValue(StorageService.keyUserFamilyName, value);
+  }
+
+  /** Returns the family name of the person the user belongs to, or null when the user has none. */
+  public getUserFamilyName(): string | null {
+    return sessionStorage.getItem(StorageService.keyUserFamilyName);
+  }
+
+  private setOptionalValue(key: string, value: string | null | undefined): void {
+    if (value) {
+      sessionStorage.setItem(key, value);
+    } else {
+      sessionStorage.removeItem(key);
     }
   }
 

@@ -16,11 +16,15 @@ interface StorageServiceMock {
   getAccessToken: Mock;
   hasAccessToken: Mock;
   setUserName: Mock;
+  setUserGivenName: Mock;
+  setUserFamilyName: Mock;
   setUserId: Mock;
   setUserIsAdmin: Mock;
   setAccessToken: Mock;
   getUserId: Mock;
   getUserName: Mock;
+  getUserGivenName: Mock;
+  getUserFamilyName: Mock;
   getUserIsAdmin: Mock;
 }
 
@@ -29,7 +33,7 @@ describe('UserDataService', () => {
   let userServiceSpy: UserServiceMock;
   let storageServiceSpy: StorageServiceMock;
   let themeServiceSpy: { unloadModeOfUser: Mock };
-  const userInformation: UserInformationDTO = { id: 'user1', name: 'Alice', isAdmin: true };
+  const userInformation: UserInformationDTO = { id: 'user1', name: 'Alice', givenName: 'Alice', familyName: 'Example', isAdmin: true };
 
   beforeEach(() => {
     userServiceSpy = {
@@ -40,11 +44,15 @@ describe('UserDataService', () => {
       getAccessToken: vi.fn().mockReturnValue('accesstoken1'),
       hasAccessToken: vi.fn().mockReturnValue(true),
       setUserName: vi.fn(),
+      setUserGivenName: vi.fn(),
+      setUserFamilyName: vi.fn(),
       setUserId: vi.fn(),
       setUserIsAdmin: vi.fn(),
       setAccessToken: vi.fn(),
       getUserId: vi.fn().mockReturnValue('user1'),
       getUserName: vi.fn().mockReturnValue('Alice'),
+      getUserGivenName: vi.fn().mockReturnValue('Alice'),
+      getUserFamilyName: vi.fn().mockReturnValue(null),
       getUserIsAdmin: vi.fn().mockReturnValue(true),
     };
     themeServiceSpy = {
@@ -76,6 +84,8 @@ describe('UserDataService', () => {
     service.getUserId().subscribe();
 
     expect(storageServiceSpy.setUserName).toHaveBeenCalledWith(userInformation.name);
+    expect(storageServiceSpy.setUserGivenName).toHaveBeenCalledWith(userInformation.givenName);
+    expect(storageServiceSpy.setUserFamilyName).toHaveBeenCalledWith(userInformation.familyName);
     expect(storageServiceSpy.setUserId).toHaveBeenCalledWith(userInformation.id);
     expect(storageServiceSpy.setUserIsAdmin).toHaveBeenCalledWith(userInformation.isAdmin);
   });
@@ -89,6 +99,12 @@ describe('UserDataService', () => {
   it('should resolve getUserName with the name returned from the storage-service', () => {
     service.getUserName().subscribe((name) => {
       expect(name).toBe('Alice');
+    });
+  });
+
+  it('should resolve getNamesOfUser with the names returned from the storage-service', () => {
+    service.getNamesOfUser().subscribe((namesOfUser) => {
+      expect(namesOfUser).toEqual({ name: 'Alice', givenName: 'Alice', familyName: null });
     });
   });
 
@@ -133,6 +149,8 @@ describe('UserDataService', () => {
     service.unloadUserData();
 
     expect(storageServiceSpy.setUserName).toHaveBeenCalledWith(null);
+    expect(storageServiceSpy.setUserGivenName).toHaveBeenCalledWith(null);
+    expect(storageServiceSpy.setUserFamilyName).toHaveBeenCalledWith(null);
     expect(storageServiceSpy.setUserId).toHaveBeenCalledWith(null);
     expect(storageServiceSpy.setAccessToken).toHaveBeenCalledWith(null);
     expect(storageServiceSpy.setUserIsAdmin).toHaveBeenCalledWith(false);

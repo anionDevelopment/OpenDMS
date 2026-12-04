@@ -81,13 +81,14 @@ namespace OpenDMSBackend.Tests.Testcases.Services
         {
             //arrange
             OIDCProviderEntry entry = CreateProviderEntry();
-            OIDCTokenResult tokenResult = new OIDCTokenResult { Subject = "examplesubject", PreferredUsername = "exampleuser", Email = "exampleuser@example.com" };
+            OIDCTokenResult tokenResult = new OIDCTokenResult { Subject = "examplesubject", PreferredUsername = "exampleuser", Email = "exampleuser@example.com", Claims = new Dictionary<string, string> { { "given_name", "Example" }, { "family_name", "User" } } };
             User createdUser = new User { Id = "exampleuserid", Name = "exampleuser" };
             Mock<IPersistence> persistenceMock = new Mock<IPersistence>(MockBehavior.Strict);
             persistenceMock.Setup(persistence => persistence.GetUserByExternalLogin(entry.Id, tokenResult.Subject)).Returns((User?)null);
             persistenceMock.Setup(persistence => persistence.AddAccessToken(It.IsAny<AccessToken>()));
             Mock<IBusinessLogicService> businessLogicServiceMock = new Mock<IBusinessLogicService>(MockBehavior.Strict);
             businessLogicServiceMock.Setup(service => service.RegisterExternalUser("exampleuser", entry.Id, tokenResult.Subject, tokenResult.Email)).Returns(createdUser);
+            businessLogicServiceMock.Setup(service => service.SetNameOfPersonOfUser(createdUser.Id, "Example", "User"));
             OIDCLoginService oidcLoginService = CreateOIDCLoginService(entry, CreateOIDCServiceWhichReturns(tokenResult), persistenceMock.Object, businessLogicServiceMock.Object);
             OIDCInitiationDTO initiation = await oidcLoginService.InitiateLoginAsync(entry.Id);
 
@@ -97,6 +98,7 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             //assert
             Assert.AreEqual(createdUser.Id, accessToken.OwnerUserId);
             businessLogicServiceMock.Verify(service => service.RegisterExternalUser("exampleuser", entry.Id, tokenResult.Subject, tokenResult.Email), Times.Once);
+            businessLogicServiceMock.Verify(service => service.SetNameOfPersonOfUser(createdUser.Id, "Example", "User"), Times.Once);
         }
 
         [TestMethod(DisplayName = nameof(FirstLoginFailsWithoutAccessTokenWhenTheUserCanNotBeCreated))]
@@ -118,18 +120,20 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             persistenceMock.Verify(persistence => persistence.AddAccessToken(It.IsAny<AccessToken>()), Times.Never);
         }
 
-        [TestMethod(DisplayName = nameof(LoginOfAnExistingUserDoesNotCreateAUser))]
+        [TestMethod(DisplayName = nameof(LoginOfAnExistingUserDoesNotCreateAUserButUpdatesTheNameOfThePerson))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.UnitTest))]
-        public async Task LoginOfAnExistingUserDoesNotCreateAUser()
+        public async Task LoginOfAnExistingUserDoesNotCreateAUserButUpdatesTheNameOfThePerson()
         {
             //arrange
             OIDCProviderEntry entry = CreateProviderEntry();
-            OIDCTokenResult tokenResult = new OIDCTokenResult { Subject = "examplesubject", PreferredUsername = "exampleuser" };
+            OIDCTokenResult tokenResult = new OIDCTokenResult { Subject = "examplesubject", PreferredUsername = "exampleuser", Claims = new Dictionary<string, string> { { "given_name", "Example" } } };
             User existingUser = new User { Id = "exampleuserid", Name = "exampleuser@keycloak" };
             Mock<IPersistence> persistenceMock = new Mock<IPersistence>(MockBehavior.Strict);
             persistenceMock.Setup(persistence => persistence.GetUserByExternalLogin(entry.Id, tokenResult.Subject)).Returns(existingUser);
             persistenceMock.Setup(persistence => persistence.AddAccessToken(It.IsAny<AccessToken>()));
-            OIDCLoginService oidcLoginService = CreateOIDCLoginService(entry, CreateOIDCServiceWhichReturns(tokenResult), persistenceMock.Object, new Mock<IBusinessLogicService>(MockBehavior.Strict).Object);
+            Mock<IBusinessLogicService> businessLogicServiceMock = new Mock<IBusinessLogicService>(MockBehavior.Strict);
+            businessLogicServiceMock.Setup(service => service.SetNameOfPersonOfUser(existingUser.Id, "Example", null));
+            OIDCLoginService oidcLoginService = CreateOIDCLoginService(entry, CreateOIDCServiceWhichReturns(tokenResult), persistenceMock.Object, businessLogicServiceMock.Object);
             OIDCInitiationDTO initiation = await oidcLoginService.InitiateLoginAsync(entry.Id);
 
             //act
@@ -137,6 +141,7 @@ namespace OpenDMSBackend.Tests.Testcases.Services
 
             //assert
             Assert.AreEqual(existingUser.Id, accessToken.OwnerUserId);
+            businessLogicServiceMock.Verify(service => service.SetNameOfPersonOfUser(existingUser.Id, "Example", null), Times.Once);
         }
 
         private static OIDCProviderEntry CreateProviderEntry()

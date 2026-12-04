@@ -54,10 +54,10 @@ namespace OpenDMSBackend.Core.Misc
             return "true".Equals(Environment.GetEnvironmentVariable("ISRUNNINGINCONTAINER"));
         }
 
-        internal static UserInformationDTO GetUserInformation(User user)
+        internal static UserInformationDTO GetUserInformation(Model.BusinessTypes.User user)
         {
             bool isAdmin = user.GetAllRoles().Where(r => r.Name == CodeUnitSpecificConstants.RolenameAdmins).Any();
-            return new UserInformationDTO(user.Id, user.Name, isAdmin);
+            return new UserInformationDTO(user.Id, user.Name, user.GivenName, user.FamilyName, isAdmin);
         }
 
         public static string ToBase64(byte[] content)

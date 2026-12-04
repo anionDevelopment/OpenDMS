@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.4",
   "info": {
-    "title": "OpenDMSBackend v4.0.4 API documentation",
+    "title": "OpenDMSBackend v4.0.5 API documentation",
     "description": "OpenDMSBackend is the backend of OpenDMS.",
-    "version": "v4.0.4"
+    "version": "v4.0.5"
   },
   "paths": {
     "/API/Other/Maintenance/AvailabilityCheck": {
@@ -3436,6 +3436,16 @@
             "type": "string",
             "nullable": true
           },
+          "givenName": {
+            "type": "string",
+            "description": "The given name of the person the user belongs to. Only available for a user of an external login-provider which reported one.",
+            "nullable": true
+          },
+          "familyName": {
+            "type": "string",
+            "description": "The family name of the person the user belongs to. Only available for a user of an external login-provider which reported one.",
+            "nullable": true
+          },
           "isAdmin": {
             "type": "boolean"
           }
@@ -3451,6 +3461,16 @@
           },
           "name": {
             "type": "string",
+            "nullable": true
+          },
+          "givenName": {
+            "type": "string",
+            "description": "The given name of the person the user belongs to. Only available for a user of an external login-provider which reported one.",
+            "nullable": true
+          },
+          "familyName": {
+            "type": "string",
+            "description": "The family name of the person the user belongs to. Only available for a user of an external login-provider which reported one.",
             "nullable": true
           },
           "roles": {

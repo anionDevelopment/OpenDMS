@@ -71,6 +71,23 @@ describe('StorageService', () => {
     expect(() => service.getUserName()).toThrowError('UserName is not available.');
   });
 
+  it('should return the given name and the family name of the user which were set before', () => {
+    service.setUserGivenName('Alice');
+    service.setUserFamilyName('Example');
+
+    expect(service.getUserGivenName()).toBe('Alice');
+    expect(service.getUserFamilyName()).toBe('Example');
+  });
+
+  it('should return null for the given name and the family name of the user when they were never set or removed', () => {
+    expect(service.getUserGivenName()).toBeNull();
+    service.setUserFamilyName('Example');
+
+    service.setUserFamilyName(null);
+
+    expect(service.getUserFamilyName()).toBeNull();
+  });
+
   it('should return the user-id which was set before', () => {
     service.setUserId('user1');
 

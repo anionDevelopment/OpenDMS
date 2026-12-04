@@ -139,6 +139,8 @@ entity "Users" {
   EMailAddress : character varying
   ExternalLoginProvider : character varying
   ExternalLoginSubject : character varying
+  FamilyName : character varying
+  GivenName : character varying
   Name : character varying <<NOT NULL>>
   PasswordHash : character varying
   RegistrationMoment : timestamp without time zone <<NOT NULL>>

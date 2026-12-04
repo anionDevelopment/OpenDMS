@@ -396,6 +396,16 @@ components:
     UserInformationDTO:
       additionalProperties: false
       properties:
+        familyName:
+          description: The family name of the person the user belongs to. Only available
+            for a user of an external login-provider which reported one.
+          nullable: true
+          type: string
+        givenName:
+          description: The given name of the person the user belongs to. Only available
+            for a user of an external login-provider which reported one.
+          nullable: true
+          type: string
         id:
           nullable: true
           type: string
@@ -410,6 +420,16 @@ components:
       description: Represents a user together with the names of the roles currently
         assigned to it. Used for the administrative user-overview.
       properties:
+        familyName:
+          description: The family name of the person the user belongs to. Only available
+            for a user of an external login-provider which reported one.
+          nullable: true
+          type: string
+        givenName:
+          description: The given name of the person the user belongs to. Only available
+            for a user of an external login-provider which reported one.
+          nullable: true
+          type: string
         id:
           nullable: true
           type: string
@@ -425,8 +445,8 @@ components:
       type: object
 info:
   description: OpenDMSBackend is the backend of OpenDMS.
-  title: OpenDMSBackend v4.0.4 API documentation
-  version: v4.0.4
+  title: OpenDMSBackend v4.0.5 API documentation
+  version: v4.0.5
 openapi: 3.0.4
 paths:
   /API/Other/Maintenance/AvailabilityCheck:
