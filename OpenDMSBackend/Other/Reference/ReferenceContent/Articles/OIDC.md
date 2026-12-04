@@ -21,7 +21,7 @@ One entry per provider has the following properties:
 
 | Property     | Meaning                                                                                              | Example                                                      |
 | ------------ | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| Id           | Unique id of the provider within OpenDMS. It is part of the user-names of the users of this provider. | `keycloak`                                                   |
+| Id           | Unique id of the provider within OpenDMS. The users of this provider are assigned to it by this id.   | `keycloak`                                                   |
 | DisplayName  | Label of the provider in the login-form.                                                             | `Keycloak`                                                   |
 | Authority    | Issuer-url of the provider. Must be an https-url.                                                    | `https://identitymanagement.example.com/realms/example`      |
 | ClientId     | Client-id of the client in the provider.                                                             | `opendms`                                                    |
@@ -30,5 +30,8 @@ One entry per provider has the following properties:
 
 The configuration-file contains the client-secret, so it must not be readable for others.
 
-On the first login of an external account, OpenDMS creates a user named `<preferred_username>@<Id>` with the role for regular users.
-The user-name of that user has to meet the same rules as the user-name of a registered user: it has to begin and to end with a printable character, and it must not be taken already. Otherwise the login is refused and no user is created.
+On the first login of an external account, OpenDMS creates a user with the role for regular users, whose name is the value of the claim `preferred_username`.
+The user is recognized by the id of the provider and the claim `sub` afterwards, so its name in OpenDMS does not change when the name is changed in the identity-provider.
+The id of the provider must not be changed after its first user logged in, because the existing users would not be recognized anymore.
+A user who was created by a former version keeps its name `<preferred_username>@<Id>`.
+The user-name of that user has to meet the same rules as the user-name of a registered user: it has to begin and to end with a printable character, and it must not be taken already (neither by a local user nor by a user of another provider). Otherwise the login is refused and no user is created.

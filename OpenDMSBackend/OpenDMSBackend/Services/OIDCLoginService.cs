@@ -102,21 +102,13 @@ namespace OpenDMSBackend.Core.Services
                 return existingUser;
             }
 
-            string username = this.DeriveUsername(providerId, tokenResult);
-            return this._BusinessLogicService.RegisterExternalUser(username, providerId, tokenResult.Subject, tokenResult.Email);
+            //the user-name is taken over unchanged. If it is not usable (for example because it is already taken), the business-logic refuses to create the user and the login fails.
+            return this._BusinessLogicService.RegisterExternalUser(GetUsername(tokenResult), providerId, tokenResult.Subject, tokenResult.Email);
         }
 
-        private string DeriveUsername(string providerId, OIDCTokenResult tokenResult)
+        private static string GetUsername(OIDCTokenResult tokenResult)
         {
-            string baseName = tokenResult.PreferredUsername ?? tokenResult.Email ?? tokenResult.Subject;
-            string candidate = $"{baseName}@{providerId}";
-
-            if (!this._Persistence.UserWithNameExists(candidate))
-            {
-                return candidate;
-            }
-
-            return $"{tokenResult.Subject}@{providerId}";
+            return tokenResult.PreferredUsername ?? tokenResult.Email ?? tokenResult.Subject;
         }
 
         private OIDCProviderConfiguration GetProviderConfig(string providerId)
