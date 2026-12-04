@@ -203,22 +203,53 @@ namespace OpenDMSBackend.Core.Services
                 {
                     throw new NotAuthorizedException();
                 }
-                // Reject a name which is already taken. The database enforces this as well (the unique-constraint
-                // on Users.Name), but only the check here can answer with a usable error instead of letting a
-                // constraint-violation surface as an internal error. It also covers the transient persistence,
-                // which has no constraint at all.
-                if (this._Persistence.UserWithNameExists(username))
-                {
-                    throw new BadRequestException($"The username '{username}' is already taken.");
-                }
                 Model.BusinessTypes.User newUser = Model.BusinessTypes.User.Create(username, password == null ? null : this._AuthenticationService.Hash(password), this._TimeService);
-                this._AuthenticationService.AddUserTyped(newUser);
-
-                Role userRole = this._AuthenticationService.GetRoleByName(CodeUnitSpecificConstants.RolenameUsers);
-                this._AuthenticationService.EnsureUserHasRole(newUser.Id, userRole.Id);
-
+                this.AddNewUser(newUser);
                 this._AuditLog.Logger.Log($"User with id {newUser.Id} registered.", Microsoft.Extensions.Logging.LogLevel.Information);
                 return newUser.Id;
+            }
+        }
+
+        /// <summary>Creates the account of a user who logged in through an external login-provider for the first time.</summary>
+        /// <param name="username">The desired username.</param>
+        /// <param name="providerId">The id of the configured external login-provider the user belongs to.</param>
+        /// <param name="subject">The identifier of the user at the external login-provider.</param>
+        /// <param name="emailAddress">The email-address of the user, if the external login-provider provided one.</param>
+        /// <returns>The newly created user.</returns>
+        public Model.BusinessTypes.User RegisterExternalUser(string username, string providerId, string subject, string? emailAddress)
+        {
+            lock (_LockObject)
+            {
+                Model.BusinessTypes.User newUser = Model.BusinessTypes.User.CreateExternalUser(username, providerId, subject, this._TimeService);
+                newUser.EMailAddress = emailAddress;
+                this.AddNewUser(newUser);
+                this._AuditLog.Logger.Log($"User with id {newUser.Id} created on the first login through the external login-provider '{providerId}'.", Microsoft.Extensions.Logging.LogLevel.Information);
+                return newUser;
+            }
+        }
+
+        /// <summary>Adds a new user-account with the role for regular users. Every way of creating an account has to use this function, so that the same rules apply to all of them.</summary>
+        private void AddNewUser(Model.BusinessTypes.User newUser)
+        {
+            this.EnsureUsernameIsUsableForNewUser(newUser.Name);
+            this._AuthenticationService.AddUserTyped(newUser);
+            Role userRole = this._AuthenticationService.GetRoleByName(CodeUnitSpecificConstants.RolenameUsers);
+            this._AuthenticationService.EnsureUserHasRole(newUser.Id, userRole.Id);
+        }
+
+        private void EnsureUsernameIsUsableForNewUser(string username)
+        {
+            if (username == null || !CodeUnitSpecificConstants.UserNameRegex().IsMatch(username))
+            {
+                throw new BadRequestException("The username is not valid: it must begin and end with a printable character.");
+            }
+            // Reject a name which is already taken. The database enforces this as well (the unique-constraint
+            // on Users.Name), but only the check here can answer with a usable error instead of letting a
+            // constraint-violation surface as an internal error. It also covers the transient persistence,
+            // which has no constraint at all.
+            if (this._Persistence.UserWithNameExists(username))
+            {
+                throw new BadRequestException($"The username '{username}' is already taken.");
             }
         }
 

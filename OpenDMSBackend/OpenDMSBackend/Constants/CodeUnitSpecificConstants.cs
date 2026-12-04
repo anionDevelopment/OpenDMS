@@ -54,7 +54,8 @@ namespace OpenDMSBackend.Core.Constants
         /// <summary>The interval in which the expensive metrics (storage and data-quality) are calculated. The cheap metrics are calculated in every iteration of the metrics-service.</summary>
         internal static readonly TimeSpan IntervalOfExpensiveMetricsCalculation = TimeSpan.FromMinutes(5);
 
-        [GeneratedRegex("^[a-zA-Z][a-zA-Z0-9]*$")]
+        /// <summary>A username has to begin and to end with a printable character, which means neither with a whitespace nor with a control- or format-character. The characters in between are not restricted.</summary>
+        [GeneratedRegex(@"\A[^\s\p{Cc}\p{Cf}]([\s\S]*[^\s\p{Cc}\p{Cf}])?\z")]
         public static partial Regex UserNameRegex();
     }
 }

@@ -80,7 +80,7 @@ namespace OpenDMSBackend.Tests.Testcases.Services
                 configuration,
                 oidcService,
                 new Mock<IPersistence>(MockBehavior.Strict).Object,
-                new Mock<IAuthenticationService<OpenDMSBackend.Core.Model.BusinessTypes.User>>(MockBehavior.Strict).Object,
+                new Mock<IBusinessLogicService>(MockBehavior.Strict).Object,
                 new TimeService());
         }
     }

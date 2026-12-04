@@ -31,3 +31,4 @@ One entry per provider has the following properties:
 The configuration-file contains the client-secret, so it must not be readable for others.
 
 On the first login of an external account, OpenDMS creates a user named `<preferred_username>@<Id>` with the role for regular users.
+The user-name of that user has to meet the same rules as the user-name of a registered user: it has to begin and to end with a printable character, and it must not be taken already. Otherwise the login is refused and no user is created.

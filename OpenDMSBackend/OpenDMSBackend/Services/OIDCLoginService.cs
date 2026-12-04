@@ -5,7 +5,6 @@ using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.Exceptions;
 using GRYLibrary.Core.APIServer.Services.OIDC;
 using OpenDMSBackend.Core.Configuration;
-using OpenDMSBackend.Core.Constants;
 using OpenDMSBackend.Core.Model.DTOs;
 using System;
 using System.Collections.Concurrent;
@@ -24,7 +23,7 @@ namespace OpenDMSBackend.Core.Services
         private readonly IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> _Configuration;
         private readonly IOIDCService _OIDCService;
         private readonly IPersistence _Persistence;
-        private readonly IAuthenticationService<Model.BusinessTypes.User> _AuthenticationService;
+        private readonly IBusinessLogicService _BusinessLogicService;
         private readonly ITimeService _TimeService;
 
         private readonly ConcurrentDictionary<string /*state*/, PendingOIDCLogin> _PendingLogins = new();
@@ -35,13 +34,13 @@ namespace OpenDMSBackend.Core.Services
             IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> configuration,
             IOIDCService oidcService,
             IPersistence persistence,
-            IAuthenticationService<Model.BusinessTypes.User> authenticationService,
+            IBusinessLogicService businessLogicService,
             ITimeService timeService)
         {
             this._Configuration = configuration;
             this._OIDCService = oidcService;
             this._Persistence = persistence;
-            this._AuthenticationService = authenticationService;
+            this._BusinessLogicService = businessLogicService;
             this._TimeService = timeService;
         }
 
@@ -104,15 +103,7 @@ namespace OpenDMSBackend.Core.Services
             }
 
             string username = this.DeriveUsername(providerId, tokenResult);
-            Model.BusinessTypes.User newUser = Model.BusinessTypes.User.CreateExternalUser(username, providerId, tokenResult.Subject, this._TimeService);
-            newUser.EMailAddress = tokenResult.Email;
-
-            this._AuthenticationService.AddUserTyped(newUser);
-
-            GRYLibrary.Core.APIServer.CommonDBTypes.Role userRole = this._AuthenticationService.GetRoleByName(CodeUnitSpecificConstants.RolenameUsers);
-            this._AuthenticationService.EnsureUserHasRole(newUser.Id, userRole.Id);
-
-            return newUser;
+            return this._BusinessLogicService.RegisterExternalUser(username, providerId, tokenResult.Subject, tokenResult.Email);
         }
 
         private string DeriveUsername(string providerId, OIDCTokenResult tokenResult)
