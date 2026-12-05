@@ -26,6 +26,13 @@ export default defineConfig({
     snapshotPathTemplate: './Other/Resources/VisualRegressionBaselines/{projectName}/{platform}/{arg}{ext}',
     fullyParallel: true,
     retries: 0,
+    /*
+     * The time one testcase is allowed to take. All browsers run in parallel and share the processors of the
+     * build-machine, so the duration of a testcase depends on the load and not on the page: the same testcase
+     * which takes 8 seconds in chromium takes up to 31 seconds in firefox. The default of playwright (30 seconds)
+     * is therefore in the range of the usual duration and lets a testcase fail without any difference of the page.
+     */
+    timeout: 120000,
     reporter: [
         ['list'],
         ['html', { outputFolder: './Other/Artifacts/VisualRegressionTestReport', open: 'never' }]
