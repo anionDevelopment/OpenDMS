@@ -130,6 +130,13 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             this.UserCanNotDoAdministratorOnlyAction();
         }
 
+        [TestMethod(DisplayName = nameof(LoginOfLocalUserCreatesAccessTokenOfThatUserTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void LoginOfLocalUserCreatesAccessTokenOfThatUserTest()
+        {
+            this.LoginOfLocalUserCreatesAccessTokenOfThatUser();
+        }
+
         [TestMethod(DisplayName = nameof(NameOfPersonOfExternalUserIsStoredTrimmedAndLoadedTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public override void NameOfPersonOfExternalUserIsStoredTrimmedAndLoadedTest()

@@ -177,6 +177,8 @@ namespace OpenDMSBackend.Core.Services
             AccessToken accessToken = new AccessToken();
             accessToken.Value = Guid.NewGuid().ToString();
             accessToken.ExpiredMoment = this._TimeService.GetCurrentLocalTimeAsDateTimeOffset().AddDays(1.0);
+            //the persistence stores the access-token for its owner, so the owner has to be set before the access-token is added.
+            accessToken.OwnerUserId = userByNameTyped.Id;
             userByNameTyped.AccessToken.Add(accessToken);
             this._AuthentificationPersistence.AddAccessToken(accessToken);
             return accessToken;

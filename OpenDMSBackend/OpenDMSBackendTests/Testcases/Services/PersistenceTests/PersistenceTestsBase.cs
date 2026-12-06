@@ -342,6 +342,26 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             }
         }
 
+        public abstract void LoginOfLocalUserCreatesAccessTokenOfThatUserTest();
+        public void LoginOfLocalUserCreatesAccessTokenOfThatUser()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userName = $"user-{Guid.NewGuid()}";
+                string userId = businessLogicService.Register(userName, "password");
+
+                //act
+                string accessToken = businessLogicService.Login(userName, "password", null).Value;
+
+                //assert: the access-token is stored and belongs to the user who logged in.
+                Assert.AreEqual(userId, persistenceD.Persistence.GetUserByAccessToken(accessToken).Id);
+            }
+        }
+
         public abstract void NameOfPersonOfExternalUserIsStoredTrimmedAndLoadedTest();
         public void NameOfPersonOfExternalUserIsStoredTrimmedAndLoaded()
         {

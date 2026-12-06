@@ -1,6 +1,6 @@
 {
   "name": "open-dms",
-  "version": "4.0.5",
+  "version": "4.0.6",
   "scripts": {
     "build": "npm run build-QualityCheck",
     "build-Development": "ng build --configuration Development",
