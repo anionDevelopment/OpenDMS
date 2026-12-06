@@ -2,7 +2,7 @@ services:
   opendms:
     container_name: opendms
     env_file: Variables.env
-    image: opendms:4.0.5
+    image: opendms:4.0.6
     ports:
     - 443:443
     volumes:
