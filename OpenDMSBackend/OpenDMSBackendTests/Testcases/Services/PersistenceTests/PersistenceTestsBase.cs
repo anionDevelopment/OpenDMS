@@ -342,6 +342,37 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             }
         }
 
+        public abstract void NameOfPersonOfExternalUserIsStoredTrimmedAndLoadedTest();
+        public void NameOfPersonOfExternalUserIsStoredTrimmedAndLoaded()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string subject = Guid.NewGuid().ToString();
+                User user = businessLogicService.RegisterExternalUser($"external-{Guid.NewGuid()}", "exampleprovider", subject, null);
+                Assert.IsNull(persistenceD.Persistence.GetUserById(user.Id).GivenName);
+                Assert.IsNull(persistenceD.Persistence.GetUserById(user.Id).FamilyName);
+
+                //act: a name without a printable character is treated as not given.
+                businessLogicService.SetNameOfPersonOfUser(user.Id, " Example ", "   ");
+
+                //assert: every way of loading a user returns the stored name.
+                foreach (User loadedUser in new User[] { persistenceD.Persistence.GetUserById(user.Id), persistenceD.Persistence.GetUserByName(user.Name), persistenceD.Persistence.GetUserByExternalLogin("exampleprovider", subject)!, persistenceD.Persistence.GetAllUsers()[user.Id] })
+                {
+                    Assert.AreEqual("Example", loadedUser.GivenName);
+                    Assert.IsNull(loadedUser.FamilyName);
+                }
+
+                //act & assert: a later login replaces the stored name.
+                businessLogicService.SetNameOfPersonOfUser(user.Id, null, "User");
+                Assert.IsNull(persistenceD.Persistence.GetUserById(user.Id).GivenName);
+                Assert.AreEqual("User", persistenceD.Persistence.GetUserById(user.Id).FamilyName);
+            }
+        }
+
         public abstract void UserCanNotReadDocumentOfAnotherUserWithoutPermissionTest();
         public void UserCanNotReadDocumentOfAnotherUserWithoutPermission()
         {

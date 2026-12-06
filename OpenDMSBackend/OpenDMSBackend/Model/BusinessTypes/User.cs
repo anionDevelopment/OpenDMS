@@ -20,6 +20,18 @@ namespace OpenDMSBackend.Core.Model.BusinessTypes
         /// </summary>
         public string? ExternalLoginSubject { get; set; } = null;
 
+        /// <summary>
+        /// The given name of the person this user belongs to, as the OIDC provider reported it on the last login.
+        /// Null for native OpenDMS accounts and when the OIDC provider did not report one.
+        /// </summary>
+        public string? GivenName { get; set; } = null;
+
+        /// <summary>
+        /// The family name of the person this user belongs to, as the OIDC provider reported it on the last login.
+        /// Null for native OpenDMS accounts and when the OIDC provider did not report one.
+        /// </summary>
+        public string? FamilyName { get; set; } = null;
+
         internal static User Create(string username, string passwordHash, ITimeService timeService)
         {
             User user = CreateNewUser(new User(), username, passwordHash, timeService);

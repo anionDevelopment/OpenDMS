@@ -418,6 +418,12 @@ namespace OpenDMSBackend.Core.Misc
         }
 
         /// <inheritdoc />
+        public string GetScriptSetNameOfPersonOfUser()
+        {
+            return this.LoadSQLScript("SetNameOfPersonOfUser");
+        }
+
+        /// <inheritdoc />
         public string GetScriptIsUserOwnerOfStorageLocation()
         {
             return this.LoadSQLScript("IsUserOwnerOfStorageLocation");

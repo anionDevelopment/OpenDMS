@@ -1,10 +1,10 @@
-<button mat-icon-button matTooltip="{{this.userName}}" [matMenuTriggerFor]="menu">
+<button mat-icon-button [matTooltip]="this.userDisplayName" [matMenuTriggerFor]="menu">
   <mat-icon>account_circle</mat-icon>
 </button>
 <mat-menu #menu="matMenu">
   <span>
     <span i18n="@@hello_user">Hello</span>
-    {{this.userName}}
+    <app-user-display-name [user]="this.namesOfUser"></app-user-display-name>
   </span>
   <button mat-menu-item (click)="logout()" i18n="@@logout">Logout</button>
 </mat-menu>

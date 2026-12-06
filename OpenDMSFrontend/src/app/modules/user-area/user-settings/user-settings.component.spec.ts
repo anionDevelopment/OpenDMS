@@ -14,6 +14,7 @@ import { Router } from '@angular/router';
 import { StorageService } from '../../../services/storage.service';
 import { of } from 'rxjs';
 import { UserIconComponent } from '../user-icon/user-icon.component';
+import { UserDisplayNameComponent } from '../user-display-name/user-display-name.component';
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { NgxDarkmodeToggleButtonComponent } from '@aniondev/ngx-darkmode-toggle-button';
 import { NgxCultureSelectorComponent } from '@aniondev/ngx-culture-selector';
@@ -56,6 +57,7 @@ describe('UserSettingsComponent', () => {
       ],
       declarations: [
         UserIconComponent,
+        UserDisplayNameComponent,
         MockUserAreaContainerComponent,
         MockTagManagementComponent,
         UserSettingsComponent,

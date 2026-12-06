@@ -2,7 +2,7 @@
   <app-user-area-container>
     <span>
       <span i18n="@@hello_user">Hello</span>
-      {{this.userName}}
+      <app-user-display-name [user]="this.namesOfUser"></app-user-display-name>
     </span>
   </app-user-area-container>
 </app-frame-work>

@@ -70,6 +70,7 @@ namespace OpenDMSBackend.Core.Services
         string GetScriptRenameFolder();
         string GetScriptRenameStorageLocation();
         string GetScriptGetAllUsers();
+        string GetScriptSetNameOfPersonOfUser();
         string GetScriptIsUserOwnerOfStorageLocation();
         string GetScriptGetOwnersOfStorageLocation();
         string GetScriptRemoveOwnerOfStorageLocation();

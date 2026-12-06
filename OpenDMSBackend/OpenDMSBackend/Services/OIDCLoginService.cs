@@ -5,7 +5,6 @@ using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.Exceptions;
 using GRYLibrary.Core.APIServer.Services.OIDC;
 using OpenDMSBackend.Core.Configuration;
-using OpenDMSBackend.Core.Constants;
 using OpenDMSBackend.Core.Model.DTOs;
 using System;
 using System.Collections.Concurrent;
@@ -24,8 +23,11 @@ namespace OpenDMSBackend.Core.Services
         private readonly IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> _Configuration;
         private readonly IOIDCService _OIDCService;
         private readonly IPersistence _Persistence;
-        private readonly IAuthenticationService<Model.BusinessTypes.User> _AuthenticationService;
+        private readonly IBusinessLogicService _BusinessLogicService;
         private readonly ITimeService _TimeService;
+
+        private const string ClaimGivenName = "given_name";
+        private const string ClaimFamilyName = "family_name";
 
         private readonly ConcurrentDictionary<string /*state*/, PendingOIDCLogin> _PendingLogins = new();
 
@@ -35,13 +37,13 @@ namespace OpenDMSBackend.Core.Services
             IPersistedAPIServerConfiguration<CodeUnitSpecificConfiguration> configuration,
             IOIDCService oidcService,
             IPersistence persistence,
-            IAuthenticationService<Model.BusinessTypes.User> authenticationService,
+            IBusinessLogicService businessLogicService,
             ITimeService timeService)
         {
             this._Configuration = configuration;
             this._OIDCService = oidcService;
             this._Persistence = persistence;
-            this._AuthenticationService = authenticationService;
+            this._BusinessLogicService = businessLogicService;
             this._TimeService = timeService;
         }
 
@@ -82,6 +84,8 @@ namespace OpenDMSBackend.Core.Services
             OIDCTokenResult tokenResult = await this._OIDCService.ExchangeCodeAsync(providerConfig, code, pending.CodeVerifier);
 
             Model.BusinessTypes.User user = this.FindOrCreateUser(providerId, tokenResult);
+            //the name of the person is taken over on every login, so that a change in the identity-provider arrives here.
+            this._BusinessLogicService.SetNameOfPersonOfUser(user.Id, GetClaim(tokenResult, ClaimGivenName), GetClaim(tokenResult, ClaimFamilyName));
 
             AccessToken accessToken = new AccessToken
             {
@@ -103,29 +107,18 @@ namespace OpenDMSBackend.Core.Services
                 return existingUser;
             }
 
-            string username = this.DeriveUsername(providerId, tokenResult);
-            Model.BusinessTypes.User newUser = Model.BusinessTypes.User.CreateExternalUser(username, providerId, tokenResult.Subject, this._TimeService);
-            newUser.EMailAddress = tokenResult.Email;
-
-            this._AuthenticationService.AddUserTyped(newUser);
-
-            GRYLibrary.Core.APIServer.CommonDBTypes.Role userRole = this._AuthenticationService.GetRoleByName(CodeUnitSpecificConstants.RolenameUsers);
-            this._AuthenticationService.EnsureUserHasRole(newUser.Id, userRole.Id);
-
-            return newUser;
+            //the user-name is taken over unchanged. If it is not usable (for example because it is already taken), the business-logic refuses to create the user and the login fails.
+            return this._BusinessLogicService.RegisterExternalUser(GetUsername(tokenResult), providerId, tokenResult.Subject, tokenResult.Email);
         }
 
-        private string DeriveUsername(string providerId, OIDCTokenResult tokenResult)
+        private static string? GetClaim(OIDCTokenResult tokenResult, string claimName)
         {
-            string baseName = tokenResult.PreferredUsername ?? tokenResult.Email ?? tokenResult.Subject;
-            string candidate = $"{baseName}@{providerId}";
+            return tokenResult.Claims.TryGetValue(claimName, out string? value) ? value : null;
+        }
 
-            if (!this._Persistence.UserWithNameExists(candidate))
-            {
-                return candidate;
-            }
-
-            return $"{tokenResult.Subject}@{providerId}";
+        private static string GetUsername(OIDCTokenResult tokenResult)
+        {
+            return tokenResult.PreferredUsername ?? tokenResult.Email ?? tokenResult.Subject;
         }
 
         private OIDCProviderConfiguration GetProviderConfig(string providerId)

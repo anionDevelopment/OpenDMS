@@ -139,6 +139,8 @@ entity "Users" {
   EMailAddress : varchar
   ExternalLoginProvider : varchar
   ExternalLoginSubject : varchar
+  FamilyName : varchar
+  GivenName : varchar
   Name : varchar <<NOT NULL>>
   PasswordHash : varchar
   RegistrationMoment : datetime <<NOT NULL>>

@@ -96,6 +96,85 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             Assert.IsTrue(persistence.UserWithIdExists(userId));
         }
 
+        [TestMethod(DisplayName = nameof(RegisterWithUsernameWhichDoesNotBeginAndEndWithAPrintableCharacterIsRejectedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        [DataRow("")]
+        [DataRow(" ")]
+        [DataRow(" someuser")]
+        [DataRow("someuser ")]
+        [DataRow("\tsomeuser")]
+        [DataRow("someuser\n")]
+        [DataRow("​someuser")]
+        public void RegisterWithUsernameWhichDoesNotBeginAndEndWithAPrintableCharacterIsRejectedTest(string username)
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+
+            // act & assert
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.Register(username, "somepassword"));
+            Assert.IsFalse(persistence.UserWithNameExists(username));
+        }
+
+        [TestMethod(DisplayName = nameof(RegisterWithUsernameWhichBeginsAndEndsWithAPrintableCharacterIsAcceptedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        [DataRow("a")]
+        [DataRow("some user")]
+        [DataRow("some.user-1")]
+        [DataRow("someuser@example.com")]
+        public void RegisterWithUsernameWhichBeginsAndEndsWithAPrintableCharacterIsAcceptedTest(string username)
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence _);
+            initializationService.Initialize(new CommandlineParameter());
+
+            // act
+            businessLogicService.Register(username, "somepassword");
+
+            // assert
+            Assert.IsTrue(businessLogicService.UserWithNameExists(username));
+        }
+
+        [TestMethod(DisplayName = nameof(RegisterExternalUserCreatesAnAccountWithoutPasswordTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void RegisterExternalUserCreatesAnAccountWithoutPasswordTest()
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+
+            // act
+            User user = businessLogicService.RegisterExternalUser("externaluser", "exampleprovider", "examplesubject", "externaluser@example.com");
+
+            // assert
+            Assert.IsTrue(persistence.UserWithIdExists(user.Id));
+            User? storedUser = persistence.GetUserByExternalLogin("exampleprovider", "examplesubject");
+            Assert.IsNotNull(storedUser);
+            Assert.AreEqual(user.Id, storedUser.Id);
+            Assert.AreEqual("externaluser", storedUser.Name);
+            Assert.IsNull(storedUser.PasswordHash);
+        }
+
+        /// <remarks>
+        /// The rules for a username are the same for every way of creating an account, so an account which is
+        /// created by a login through an external login-provider is refused for the same reasons as a registration.
+        /// </remarks>
+        [TestMethod(DisplayName = nameof(RegisterExternalUserAppliesTheSameUsernameRulesAsRegisterTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void RegisterExternalUserAppliesTheSameUsernameRulesAsRegisterTest()
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+            businessLogicService.Register("someuser", "somepassword");
+
+            // act & assert
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.RegisterExternalUser("someuser", "exampleprovider", "subject1", null));
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.RegisterExternalUser(" externaluser", "exampleprovider", "subject2", null));
+            Assert.IsNull(persistence.GetUserByExternalLogin("exampleprovider", "subject1"));
+            Assert.IsNull(persistence.GetUserByExternalLogin("exampleprovider", "subject2"));
+        }
+
         [TestMethod(DisplayName = nameof(GetLatestDocumentsTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public void GetLatestDocumentsTest()

@@ -1,5 +1,5 @@
 /**
- * OpenDMSBackend v4.0.4 API documentation
+ * OpenDMSBackend v4.0.5 API documentation
  *
  * 
  *
@@ -12,6 +12,14 @@
 export interface UserInformationDTO { 
     id?: string | null;
     name?: string | null;
+    /**
+     * The given name of the person the user belongs to. Only available for a user of an external login-provider which reported one.
+     */
+    givenName?: string | null;
+    /**
+     * The family name of the person the user belongs to. Only available for a user of an external login-provider which reported one.
+     */
+    familyName?: string | null;
     isAdmin?: boolean;
 }
 

@@ -845,6 +845,17 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void SetNameOfPersonOfUser(string userId, string? givenName, string? familyName)
+        {
+            lock (_Lock)
+            {
+                Model.BusinessTypes.User user = this._TransientAuthenticationServicePersistence.GetAllUsers()[userId];
+                user.GivenName = givenName;
+                user.FamilyName = familyName;
+            }
+        }
+
+        /// <inheritdoc />
         public Model.BusinessTypes.User? GetUserByExternalLogin(string providerId, string subject)
         {
             lock (_Lock)

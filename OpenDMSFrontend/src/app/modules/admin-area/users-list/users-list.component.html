@@ -13,7 +13,9 @@
       <tbody>
         @for (user of users; track user) {
         <tr>
-          <td>{{user.name}}</td>
+          <td>
+            <app-user-display-name [user]="user"></app-user-display-name>
+          </td>
           @for (role of allRoles; track role) {
           <td class="role-cell">
             <input type="checkbox" [checked]="userHasRole(user, role)" (change)="onRoleToggled(user, role, $any($event.target).checked)">
