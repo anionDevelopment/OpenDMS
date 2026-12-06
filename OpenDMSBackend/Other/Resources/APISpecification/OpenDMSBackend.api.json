@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.4",
   "info": {
-    "title": "OpenDMSBackend v4.0.6 API documentation",
+    "title": "OpenDMSBackend v4.0.7 API documentation",
     "description": "OpenDMSBackend is the backend of OpenDMS.",
-    "version": "v4.0.6"
+    "version": "v4.0.7"
   },
   "paths": {
     "/API/Other/Maintenance/AvailabilityCheck": {

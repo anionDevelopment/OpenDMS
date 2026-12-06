@@ -4,6 +4,7 @@
 <mat-menu #menu="matMenu">
   <span>
     <span i18n="@@hello_user">Hello</span>
+    &ngsp;
     <app-user-display-name [user]="this.namesOfUser"></app-user-display-name>
   </span>
   <button mat-menu-item (click)="logout()" i18n="@@logout">Logout</button>

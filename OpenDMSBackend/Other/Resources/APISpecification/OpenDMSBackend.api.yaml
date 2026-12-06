@@ -445,8 +445,8 @@ components:
       type: object
 info:
   description: OpenDMSBackend is the backend of OpenDMS.
-  title: OpenDMSBackend v4.0.6 API documentation
-  version: v4.0.6
+  title: OpenDMSBackend v4.0.7 API documentation
+  version: v4.0.7
 openapi: 3.0.4
 paths:
   /API/Other/Maintenance/AvailabilityCheck:
