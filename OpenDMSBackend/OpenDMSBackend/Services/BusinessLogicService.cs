@@ -199,7 +199,7 @@ namespace OpenDMSBackend.Core.Services
         {
             lock (_LockObject)
             {
-                if (!this._Configuration.ApplicationSpecificConfiguration.RegistrationIsEnabled)
+                if (!this.GetSelfRegistrationIsEnabled())
                 {
                     throw new NotAuthorizedException();
                 }
@@ -592,11 +592,35 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public bool GetSelfRegistrationIsEnabled()
+        {
+            // As long as no administrator decided about it, the value which the installation was configured with applies,
+            // so that an installation behaves after an update like it did before the setting existed.
+            string? value = this._Persistence.GetSetting(CodeUnitSpecificConstants.SettingKeySelfRegistrationIsEnabled);
+            if (value == null)
+            {
+                return this._Configuration.ApplicationSpecificConfiguration.RegistrationIsEnabled;
+            }
+            return bool.Parse(value);
+        }
+
+        /// <inheritdoc />
+        public void SetSelfRegistrationIsEnabled(string requesterUserId, bool enabled)
+        {
+            if (!this.UserIsAdministrator(requesterUserId))
+            {
+                throw new NotAuthorizedException("Only administrators are allowed to change general settings.");
+            }
+            this._Persistence.SetSetting(CodeUnitSpecificConstants.SettingKeySelfRegistrationIsEnabled, enabled.ToString());
+            this._AuditLog.Logger.Log($"Setting '{CodeUnitSpecificConstants.SettingKeySelfRegistrationIsEnabled}' set to '{enabled}' by user '{requesterUserId}'.", Microsoft.Extensions.Logging.LogLevel.Information);
+        }
+
+        /// <inheritdoc />
         public string GetThemeOfUser(string userId)
         {
             // A value which is not stored (or which is not valid anymore because the set of the accepted values
             // changed) is treated as the default, so that the user-interface never has to deal with an unknown value.
-            string? value = this._Persistence.GetUserSetting(userId, CodeUnitSpecificConstants.UserSettingKeyTheme);
+            string? value = this._Persistence.GetThemeOfUser(userId);
             if (value == null || !CodeUnitSpecificConstants.Themes.Contains(value))
             {
                 return CodeUnitSpecificConstants.ThemeSystem;
@@ -611,7 +635,58 @@ namespace OpenDMSBackend.Core.Services
             {
                 throw new BadRequestException($"'{theme}' is not a valid color-scheme. Valid are: {string.Join(", ", CodeUnitSpecificConstants.Themes)}.");
             }
-            this._Persistence.SetUserSetting(userId, CodeUnitSpecificConstants.UserSettingKeyTheme, theme);
+            this._Persistence.SetThemeOfUser(userId, theme);
+        }
+
+        /// <inheritdoc />
+        public TimeFormat GetTimeFormatOfUser(string userId)
+        {
+            return this._Persistence.GetTimeFormatOfUser(userId) ?? TimeFormat.Iso8601;
+        }
+
+        /// <inheritdoc />
+        public void SetTimeFormatOfUser(string userId, string timeFormat)
+        {
+            //the check for a defined name is required additionally, because the name of a number (for example "7") would be parsed too.
+            if (!Enum.TryParse(timeFormat, false, out TimeFormat parsedTimeFormat) || !Enum.IsDefined(parsedTimeFormat) || parsedTimeFormat.ToString() != timeFormat)
+            {
+                throw new BadRequestException($"'{timeFormat}' is not a valid time-format. Valid are: {string.Join(", ", Enum.GetNames<TimeFormat>())}.");
+            }
+            this._Persistence.SetTimeFormatOfUser(userId, parsedTimeFormat);
+        }
+
+        /// <inheritdoc />
+        public string? GetDefaultContainerOfUser(string userId)
+        {
+            // A default-container which does not exist anymore or which the user is not allowed to change anymore can not
+            // take a new document, so it is treated like a default-container which was never chosen.
+            string? containerId = this._Persistence.GetDefaultContainerOfUser(userId);
+            if (containerId == null || !this.IsContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
+            {
+                return null;
+            }
+            return containerId;
+        }
+
+        /// <inheritdoc />
+        public void SetDefaultContainerOfUser(string userId, string? containerId)
+        {
+            if (containerId == null)
+            {
+                this._Persistence.RemoveDefaultContainerOfUser(userId);
+                return;
+            }
+            //a container which the user is not allowed to change is answered exactly like a container which does not exist, so that the existence of a container can not be found out this way.
+            if (!this.IsContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
+            {
+                throw new NotAuthorizedException($"No permission to add documents to '{containerId}'.");
+            }
+            this._Persistence.SetDefaultContainerOfUser(userId, containerId);
+        }
+
+        private bool IsContainer(string contentId)
+        {
+            return this._Persistence.IsStorageLocation(contentId) || this._Persistence.IsFolder(contentId);
         }
 
         private void AnalyseDocument(Document document)

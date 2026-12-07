@@ -1,4 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TimestampComponent } from '../timestamp/timestamp.component';
+import { UserPreferencesService, defaultUserPreferences } from '../../../services/user-preferences.service';
+import { of } from 'rxjs';
 
 import { DocumentTableComponent } from './document-table.component';
 import { StorageService } from '../../../services/storage.service';
@@ -26,7 +29,6 @@ import { MatTabsModule } from '@angular/material/tabs';
 import { HomePageModule } from '../../home-page/home-page.module';
 import { NoopAnimationsModule } from '@angular/platform-browser/animations';
 import { MatSortModule } from '@angular/material/sort';
-import { TimestampPipe } from '../../../pipes/timestamp.pipe';
 
 describe('DocumentTableComponent', () => {
   let component: DocumentTableComponent;
@@ -59,10 +61,16 @@ describe('DocumentTableComponent', () => {
         HomePageModule
       ],
       declarations: [
-        TimestampPipe,
+        TimestampComponent,
         DocumentTableComponent,
       ],
       providers: [
+        {
+          provide: UserPreferencesService,
+          useValue: {
+            getPreferences: () => of(defaultUserPreferences),
+          }
+        },
         {
           provide: StorageService,
           useValue: {

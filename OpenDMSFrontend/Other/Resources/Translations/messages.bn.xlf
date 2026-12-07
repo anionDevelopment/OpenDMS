@@ -5,16 +5,36 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Admin-menu:</source>
+        <target>অ্যাডমিন-menu:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Admin dashboard</source>
+        <target>অ্যাডমিন ড্যাশবোর্ড</target>
+      </segment>
+    </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Self-registration is enabled</source>
+        <target>স্ব-বিশ্লেষণ সক্রিয় করা হয়েছে</target>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+        <target>উপলব্ধ থাকলে, চিহ্নিত ব্যবহারকারীর প্রোফাইলের ছবি প্রদর্শন করা হবে</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -22,456 +42,540 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>settings</source>
+        <target>বৈশিষ্ট্য</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
+        <target>ডকুমেন্ট যোগ অথবা অপসারণ করার সময় স্বয়ংক্রিয়ভাবে AI- ঈশ্বরের নাম পরিবর্তন করা হবে</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
       <notes>
         <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>user works!</source>
+        <target>ব্যবহারকারী কাজ করেছে!</target>
       </segment>
     </unit>
     <unit id="users">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Users</source>
+        <target>ব্যবহারকারী</target>
+      </segment>
+    </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+        <target>প্রত্যেক ব্যবহারকারীকে তালিকাভুক্ত করা হয়েছে। একটি চেক বাক্সের মানে হল যে ব্যবহারকারী সেই দলের সদস্য ।.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:7,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Name</source>
+        <target>নাম</target>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Groups</source>
+        <target>দল</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>You must be authenticated for this action.</source>
+        <target>এই কাজের জন্য অনুমোদিত হওয়া আবশ্যক।.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>You are not authorized for this action.</source>
+        <target>এই কাজের অনুমতি আপনার নেই।.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Site not found</source>
+        <target>অবস্থান পাওয়া যায়নি</target>
       </segment>
     </unit>
     <unit id="username">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Username</source>
+        <target>ব্যবহারকারীর নাম</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Example: johndoe</source>
+        <target>উদাহরণস্বরূপ: জনডো</target>
       </segment>
     </unit>
     <unit id="password">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,13</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Password</source>
+        <target>পাসওয়ার্ড</target>
       </segment>
     </unit>
     <unit id="login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:18,22</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login</source>
+        <target>লগ-ইন করুন</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:26,27</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login with</source>
+        <target>লগ-ইন</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:37,39</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login with selected provider</source>
+        <target>নির্বাচিত পরিসেবা উপলব্ধকারীর সাথে লগ-ইন</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Completing login, please wait...</source>
+        <target>লগ- ইন সম্পূর্ণ করা হচ্ছে, দয়া করে অপেক্ষা করুন...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
+        <target>অনুপস্থিত OIDC- র পরামিতি পাওয়া যায়নি ।.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
+        <target>অবৈধ OIDC অবস্থা। অনুগ্রহ করে পুনরায় লগ-ইন করার প্রচেষ্টা করুন।.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
+        <target>লগ- ইন ব্যর্থ অনুগ্রহ করে পুনরায় প্রচেষ্টা করুন।.</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Delete</source>
+        <target>মুছে ফেলুন</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Would you like to delete this item?</source>
+        <target>আপনি কি এই বস্তু মুছে ফেলতে ইচ্ছুক?</target>
       </segment>
     </unit>
     <unit id="no">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No</source>
+        <target>না</target>
       </segment>
     </unit>
     <unit id="yes">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Yes</source>
+        <target>হ্যাঁ</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:18,20</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>document(s)</source>
+        <target>ডকুমেন্ট</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Metadata</source>
+        <target>চিত্রটি ছাপা হোক এই প্রিন্টারে</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
+        <target>এই ডকুমেন্টের স্থাপনার জন্য কোনো স্বনির্ধারিত মিটা-ফিল্ড নির্ধারণ করা হয় না ।.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Not set</source>
+        <target>নির্ধারিত নয়</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,16</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Yes</source>
+        <target>হ্যাঁ</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:16,18</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No</source>
+        <target>না</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:27,30</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
+        <target>এই ডকুমেন্টের মিটা-ডাটা পরিবর্তন করা যায়নি।.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>preview</source>
+        <target>প্রাকদর্শন</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>large preview</source>
+        <target>প্রাকদর্শন</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Retention</source>
+        <target>স্থগিত</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
+        <target>ডকুমেন্ট মুছে ফেলার পূর্বে এটি পুনরায় মুছে ফেলা হবে না । মুছে ফেলার পরে, এটি স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে ।.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must not be deleted before</source>
+        <target>মুছে ফেলার পূর্বে আবর্জনার বাক্সে স্থানান্তর করা হবে না</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must be deleted after</source>
+        <target>মুছে ফেলা হতে পারে</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save retention</source>
+        <target>স্থগিত রাখো</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
+        <target>এই নথিটি পুনরায় লোড করা যায়নি ।.</target>
       </segment>
     </unit>
     <unit id="col_id">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Id</source>
+        <target>আই. ডি</target>
       </segment>
     </unit>
     <unit id="col_preview">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Preview</source>
+        <target>প্রাকদর্শন</target>
       </segment>
     </unit>
     <unit id="col_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title</source>
+        <target>শিরোনাম</target>
       </segment>
     </unit>
     <unit id="col_created_at">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Created at</source>
+        <target>নির্মাণের সময়</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:28,29</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Last edited</source>
+        <target>সর্বশেষ সম্পাদনা</target>
       </segment>
     </unit>
     <unit id="col_options">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:32,33</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Options</source>
+        <target>অপশন</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Tags</source>
+        <target>ট্যাগ</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
+        <target>এই ডকুমেন্টের কোনো ট্যাগ চিহ্নিত করা হয়নি।.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:11</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Remove tag from document</source>
+        <target>ডকুমেন্ট থেকে ট্যাগ মুছে ফেলুন</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:20,21</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Existing tag</source>
+        <target>উপস্থিত ট্যাগ</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:27,29</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Assign tag</source>
+        <target>ট্যাগ নির্ধারণ করুন</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:31,32</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>New tag</source>
+        <target>নতুন ট্যাগ</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:35,36</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Color</source>
+        <target>রঙ</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:44,46</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Create and assign</source>
+        <target>নির্মাণ ও প্রস্তুত করুন</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:47,50</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
+        <target>এই ডকুমেন্টের ট্যাগ পরিবর্তন করা যায়নি।.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Latest documents</source>
+        <target>সর্বশেষ নথি</target>
+      </segment>
+    </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Upload document</source>
+        <target>ডকুমেন্ট আপলোড করুন</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>All documents</source>
+        <target>সর্বধরনের ডকুমেন্ট</target>
       </segment>
     </unit>
     <unit id="tab_search">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:11</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Search</source>
+        <target>অনুসন্ধান</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Edit container</source>
+        <target>পরিচিতি সম্পাদন করুন</target>
       </segment>
     </unit>
     <unit id="container_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title</source>
+        <target>শিরোনাম</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -479,8 +583,9 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Abort</source>
+        <target>থামাও</target>
       </segment>
     </unit>
     <unit id="save">
@@ -488,24 +593,18 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Save</source>
+        <target>সংরক্ষণ</target>
       </segment>
     </unit>
     <unit id="add_folder">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Add folder</source>
-      </segment>
-    </unit>
-    <unit id="upload_document">
-      <notes>
-        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
-      </notes>
-      <segment state="initial">
-        <source>Upload document</source>
+        <target>ফোল্ডার যোগ করুন</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -513,8 +612,9 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Edit</source>
+        <target>সম্পাদনা</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -522,192 +622,226 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Delete</source>
+        <target>মুছে ফেলুন</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Edit document</source>
+        <target>ডকুমেন্ট সম্পাদনা করুন</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title</source>
+        <target>শিরোনাম</target>
       </segment>
     </unit>
     <unit id="view_document">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>View document</source>
+        <target>ডকুমেন্ট অনুসারে প্রদর্শন</target>
       </segment>
     </unit>
     <unit id="download">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Download</source>
+        <target>ডাউনলোড করা হয়েছে</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
       <notes>
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Add storage location</source>
+        <target>অবস্থান যোগ করুন</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Custom metadata-fields</source>
+        <target>স্বনির্বাচিত মিটা-ডাটাফিল্ড</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
+        <target>অপসারণের উদ্দেশ্যে কোনো স্বনির্ধারিত মিটা-ফিল্ড নির্ধারণ করা হয়নি ।.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:24,25</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Field-name</source>
+        <target>ক্ষেত্রের নাম</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save name</source>
+        <target>নাম সংরক্ষণ করুন</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>বাতিল</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Rename metadata-field</source>
+        <target>মেটাডাটা-ফিল্ড</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:13</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Remove metadata-field</source>
+        <target>মিটা-ডাটাফিল্ড</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:28,29</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Type</source>
+        <target>ধরন</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:30,31</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Text</source>
+        <target>টেক্সট</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:31,33</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Yes/No</source>
+        <target>হ্যাঁ/ না</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Number</source>
+        <target>সংখ্যা</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Date and time</source>
+        <target>তারিখ ও সময়</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:34,37</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Add field</source>
+        <target>ক্ষেত্র যোগ করো</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:38,40</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
+        <target>শুধু সংগ্রহস্থলের মডারেটর তার মিটা-ফিল্ড পরিবর্তন করতে পারে।.</target>
       </segment>
     </unit>
     <unit id="search_term">
       <notes>
         <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Search term</source>
+        <target>শব্দ অনুসন্ধান করুন</target>
+      </segment>
+    </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>অনুসন্ধান</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Tags</source>
+        <target>ট্যাগ</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>There are no tags yet.</source>
+        <target>এখনো ট্যাগ অনুপস্থিত।.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Name</source>
+        <target>নাম</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -715,88 +849,99 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color</source>
+        <target>রঙ</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save tag</source>
+        <target>ট্যাগ সংরক্ষণ করুন</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>বাতিল</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>global</source>
+        <target>গ্রোবাল</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>own</source>
+        <target>নিজস্ব</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Change tag</source>
+        <target>ট্যাগ পরিবর্তন করো</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Delete tag</source>
+        <target>ট্যাগ মুছে ফেলুন@ action: inmenu</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>New tag</source>
+        <target>নতুন ট্যাগ</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Create tag</source>
+        <target>ট্যাগ প্রস্তুত করুন</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The tag could not be changed.</source>
+        <target>ট্যাগ পরিবর্তন করতে ব্যর্থ।.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
       <notes>
         <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>User-menu:</source>
+        <target>ব্যবহারকারী:</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -804,128 +949,200 @@
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:3</note>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Hello</source>
+        <target>হ্যালো</target>
       </segment>
     </unit>
     <unit id="logout">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Logout</source>
+        <target>লগ-আউট করুন</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Color scheme</source>
+        <target>রংয়ের বিন্যাস</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Language</source>
+        <target>ভাষা</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
+      </notes>
+      <segment state="translated">
+        <source>Time format</source>
+        <target>সময় বিন্যাস</target>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
+      </notes>
+      <segment state="translated">
+        <source>ISO 8601</source>
+        <target>ISO 86011</target>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
+      </notes>
+      <segment state="translated">
+        <source>American</source>
+        <target>আমেরিকান</target>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
+      </notes>
+      <segment state="translated">
+        <source>European</source>
+        <target>ইউরোপিয়ান</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
+      </notes>
+      <segment state="translated">
+        <source>Default folder for new documents</source>
+        <target>নতুন ডকুমেন্টের জন্য ডিফল্ট ফোল্ডার</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>None</source>
+        <target>শূণ্য</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Document meta-data:</source>
+        <target>ডকুমেন্ট- মিটা-ডাটা:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title:</source>
+        <target>শিরোনাম:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>ID:</source>
+        <target>ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,14</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Technical ID:</source>
+        <target>প্রযুক্তি ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Filename:</source>
+        <target>ফাইলের নাম:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,20</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Original filename:</source>
+        <target>ফাইলের নাম:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Import-date:</source>
+        <target>ইম্পোর্ট করা রোল</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,25</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Version:</source>
+        <target>সংস্করণ:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,28</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Version-date:</source>
+        <target>সংস্করণ:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:34,35</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>AI-summary:</source>
+        <target>AI-পিয়ের:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,48</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Generate AI-summary</source>
+        <target>AI- জীবিত নয়</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:49,51</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Generating AI-summary…</source>
+        <target>দেব-হক করা হচ্ছে..</target>
       </segment>
     </unit>
   </file>

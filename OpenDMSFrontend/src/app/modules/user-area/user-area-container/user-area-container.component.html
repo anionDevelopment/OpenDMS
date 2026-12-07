@@ -2,7 +2,9 @@
   <div class="sidebar">
     <div class="drawer">
       <span class="drawer-title" i18n="@@user_menu_label">User-menu:</span>
-      <button mat-button [disabled]="false" (click)="onAdminAreaClick()">{{getSiteTitle("admin")}}</button>
+      @if (userIsAdmin) {
+      <button mat-button class="admin-area-link" [disabled]="false" (click)="onAdminAreaClick()">{{getSiteTitle("admin")}}</button>
+      }
       <button mat-button [disabled]="activeSite=='Dashboard'" (click)="onDashboardClick()">{{getSiteTitle("dashboard")}}</button>
       <button mat-button [disabled]="activeSite=='Documents'" (click)="onDocumentsClick()">{{getSiteTitle("documents")}}</button>
       <button mat-button [disabled]="activeSite=='Settings'" (click)="onSettingsClick()">{{getSiteTitle("settings")}}</button>

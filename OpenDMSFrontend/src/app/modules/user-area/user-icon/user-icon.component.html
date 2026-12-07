@@ -1,5 +1,5 @@
 <button mat-icon-button [matTooltip]="this.userDisplayName" [matMenuTriggerFor]="menu">
-  <mat-icon>account_circle</mat-icon>
+  <app-profile-picture [userId]="this.userId"></app-profile-picture>
 </button>
 <mat-menu #menu="matMenu">
   <span>

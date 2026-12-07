@@ -362,6 +362,140 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             }
         }
 
+        public abstract void ThemeOfUserIsStoredAndOnlyAcceptsColorSchemesTest();
+        public void ThemeOfUserIsStoredAndOnlyAcceptsColorSchemes()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                //a user who did not choose a color-scheme gets the default.
+                Assert.AreEqual("system", businessLogicService.GetThemeOfUser(userId));
+
+                //act
+                businessLogicService.SetThemeOfUser(userId, "light");
+                businessLogicService.SetThemeOfUser(userId, "dark");
+
+                //assert: the last choice replaced the former one, and a value which is not a color-scheme is refused without changing the stored one.
+                Assert.AreEqual("dark", businessLogicService.GetThemeOfUser(userId));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetThemeOfUser(userId, "blue"));
+                Assert.AreEqual("dark", businessLogicService.GetThemeOfUser(userId));
+            }
+        }
+
+        public abstract void TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormatsTest();
+        public void TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormats()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                //a user who did not choose a time-format gets the default.
+                Assert.AreEqual(TimeFormat.Iso8601, businessLogicService.GetTimeFormatOfUser(userId));
+
+                //act
+                businessLogicService.SetTimeFormatOfUser(userId, nameof(TimeFormat.American));
+                businessLogicService.SetTimeFormatOfUser(userId, nameof(TimeFormat.European));
+
+                //assert: the last choice replaced the former one, and a value which is not the name of a time-format is refused without changing the stored one.
+                Assert.AreEqual(TimeFormat.European, businessLogicService.GetTimeFormatOfUser(userId));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "Unknown"));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "1"));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "european"));
+                Assert.AreEqual(TimeFormat.European, businessLogicService.GetTimeFormatOfUser(userId));
+            }
+        }
+
+        public abstract void ProfilePictureOfUserIsStoredAndReplacedTest();
+        public void ProfilePictureOfUserIsStoredAndReplaced()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                DateTimeOffset firstMoment = new DateTimeOffset(2026, 12, 7, 12, 0, 0, TimeSpan.Zero);
+                DateTimeOffset secondMoment = new DateTimeOffset(2026, 12, 8, 13, 30, 15, TimeSpan.Zero);
+                //the profile-picture-provider was never asked for the picture of a new user.
+                Assert.IsNull(persistenceD.Persistence.GetProfilePictureOfUser(userId));
+
+                //act & assert: a picture is stored.
+                persistenceD.Persistence.SetProfilePictureOfUser(new ProfilePicture(userId, "cGljdHVyZTE=", "image/png", firstMoment));
+                ProfilePicture? storedPicture = persistenceD.Persistence.GetProfilePictureOfUser(userId);
+                Assert.IsNotNull(storedPicture);
+                Assert.AreEqual(userId, storedPicture.UserId);
+                Assert.AreEqual("cGljdHVyZTE=", storedPicture.PictureAsBase64);
+                Assert.AreEqual("image/png", storedPicture.MimeType);
+                Assert.AreEqual(firstMoment, storedPicture.LastRetrievalMoment);
+
+                //act & assert: the information that the provider has no picture replaces it (a user has at most one entry).
+                persistenceD.Persistence.SetProfilePictureOfUser(new ProfilePicture(userId, null, null, secondMoment));
+                storedPicture = persistenceD.Persistence.GetProfilePictureOfUser(userId);
+                Assert.IsNotNull(storedPicture);
+                Assert.IsNull(storedPicture.PictureAsBase64);
+                Assert.IsNull(storedPicture.MimeType);
+                Assert.AreEqual(secondMoment, storedPicture.LastRetrievalMoment);
+            }
+        }
+
+        public abstract void DefaultContainerOfUserIsStoredReplacedAndRemovedTest();
+        public void DefaultContainerOfUserIsStoredReplacedAndRemoved()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                string storageLocationId = persistenceD.Persistence.AddStoragLocation($"sl-{Guid.NewGuid()}");
+                persistenceD.Persistence.SetOwnerOfStorageLocation(storageLocationId, userId);
+                string folderId = businessLogicService.AddFolder(userId, "folder", storageLocationId);
+                //a user who did not choose a default-container has none.
+                Assert.IsNull(businessLogicService.GetDefaultContainerOfUser(userId));
+
+                //act & assert: a storage-location and a folder can be chosen, the second choice replaces the first one (a user has at most one default-container) and the choice can be removed again.
+                businessLogicService.SetDefaultContainerOfUser(userId, storageLocationId);
+                Assert.AreEqual(storageLocationId, businessLogicService.GetDefaultContainerOfUser(userId));
+                businessLogicService.SetDefaultContainerOfUser(userId, folderId);
+                Assert.AreEqual(folderId, businessLogicService.GetDefaultContainerOfUser(userId));
+                businessLogicService.SetDefaultContainerOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetDefaultContainerOfUser(userId));
+            }
+        }
+
+        public abstract void DefaultContainerMustBeAContainerWhichTheUserIsAllowedToChangeTest();
+        public void DefaultContainerMustBeAContainerWhichTheUserIsAllowedToChange()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                string otherUserId = businessLogicService.Register($"other-{Guid.NewGuid()}", "password");
+                string storageLocationOfOtherUserId = persistenceD.Persistence.AddStoragLocation($"sl-{Guid.NewGuid()}");
+                persistenceD.Persistence.SetOwnerOfStorageLocation(storageLocationOfOtherUserId, otherUserId);
+                //the owner can choose the storage-location, so a refusal for the user is caused by the missing permission and not by a broken setup.
+                businessLogicService.SetDefaultContainerOfUser(otherUserId, storageLocationOfOtherUserId);
+                Assert.AreEqual(storageLocationOfOtherUserId, businessLogicService.GetDefaultContainerOfUser(otherUserId));
+
+                //act & assert: neither a container of another user nor something which is not a container can become the default-container.
+                Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.SetDefaultContainerOfUser(userId, storageLocationOfOtherUserId));
+                Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.SetDefaultContainerOfUser(userId, Guid.NewGuid().ToString()));
+                Assert.IsNull(businessLogicService.GetDefaultContainerOfUser(userId));
+            }
+        }
+
         public abstract void NameOfPersonOfExternalUserIsStoredTrimmedAndLoadedTest();
         public void NameOfPersonOfExternalUserIsStoredTrimmedAndLoaded()
         {

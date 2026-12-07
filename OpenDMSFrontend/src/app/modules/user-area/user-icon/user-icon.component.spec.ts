@@ -1,4 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ProfilePictureComponent } from '../profile-picture/profile-picture.component';
+import { UserProfilePictureService } from '../../../services/user-profile-picture.service';
 
 import { UserIconComponent } from './user-icon.component';
 import { UserDataService } from '../../../services/user-data.service';
@@ -22,9 +24,11 @@ describe('UserIconComponent', () => {
       ],
       declarations: [
         UserIconComponent,
+        ProfilePictureComponent,
         UserDisplayNameComponent,
       ],
       providers: [
+        { provide: UserProfilePictureService, useValue: { getProfilePicture: () => of(null) } },
         {
           provide: UserDataService,
           useValue: {

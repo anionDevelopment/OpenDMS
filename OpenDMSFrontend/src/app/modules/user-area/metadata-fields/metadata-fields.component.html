@@ -17,10 +17,10 @@
       <span class="metadata-field-name">{{field.name}}</span>
       <span class="metadata-field-type">({{field.type}})</span>
       @if (userIsModerator) {
-      <button mat-icon-button (click)="startRenamingField(field)" aria-label="Rename metadata-field" i18n-aria-label="@@metadata_field_rename">
+      <button mat-icon-button (click)="startRenamingField(field)" aria-label="Rename metadata-field" i18n-aria-label="@@metadata_field_rename" matTooltip="Rename metadata-field" i18n-matTooltip="@@metadata_field_rename">
         <mat-icon>edit</mat-icon>
       </button>
-      <button mat-icon-button color="warn" (click)="removeField(field)" aria-label="Remove metadata-field" i18n-aria-label="@@metadata_field_remove">
+      <button mat-icon-button color="warn" (click)="removeField(field)" aria-label="Remove metadata-field" i18n-aria-label="@@metadata_field_remove" matTooltip="Remove metadata-field" i18n-matTooltip="@@metadata_field_remove">
         <mat-icon>delete</mat-icon>
       </button>
       } }

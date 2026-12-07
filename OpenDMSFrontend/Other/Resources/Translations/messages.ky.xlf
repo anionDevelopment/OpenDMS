@@ -5,16 +5,36 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Admin-menu:</source>
+        <target>Админ-мену:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Admin dashboard</source>
+        <target>Admin панели</target>
+      </segment>
+    </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Self-registration is enabled</source>
+        <target>Өзүн-өзү каттоо мүмкүн</target>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+        <target>Колдо бар болсо, Gravatar колдонуучуларынын профилдик сүрөттөрүн колдонуңуз</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -22,456 +42,540 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>settings</source>
+        <target>орнотуулар</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
+        <target>Документ кошулганда же өзгөртүлгөндө автоматтык түрдө жасалма интеллекттин кыскача баяндамасын түзүңүз</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
       <notes>
         <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>user works!</source>
+        <target>колдонуучунун чыгармалары!</target>
       </segment>
     </unit>
     <unit id="users">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Users</source>
+        <target>Колдонуучулар</target>
+      </segment>
+    </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+        <target>Ар бир колдонуучу тизмеге киргизилген. Текшерүү кутучасы колдонуучунун ошол топтун мүчөсү экендигин билдирет.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:7,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Name</source>
+        <target>Аты</target>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Groups</source>
+        <target>Топтор</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>You must be authenticated for this action.</source>
+        <target>Бул иш-аракет үчүн сизди аутентификациялоо керек.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>You are not authorized for this action.</source>
+        <target>Сизге мындай иш-аракетке уруксат берилбейт.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Site not found</source>
+        <target>Табылган жер жок</target>
       </segment>
     </unit>
     <unit id="username">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Username</source>
+        <target>Колдонуучунун аты-жөнү</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Example: johndoe</source>
+        <target>Мисал: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,13</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Password</source>
+        <target>Пароль сөзү</target>
       </segment>
     </unit>
     <unit id="login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:18,22</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login</source>
+        <target>Логин</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:26,27</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login with</source>
+        <target>Логин менен</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:37,39</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login with selected provider</source>
+        <target>Тандалган провайдер менен катталуу</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Completing login, please wait...</source>
+        <target>Кирүүлөрдү бүтүрүү, сураныч, күтө туруңуз...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
+        <target>OIDC чакыруу параметрлери жок.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
+        <target>ОИДКнын жараксыз абалы. Сураныч, дагы бир жолу кирүүгө аракет кылыңыз.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
+        <target>Логин ийгиликсиз болуп калды. Сураныч, дагы бир жолу аракет кылыңыз.</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Delete</source>
+        <target>Жок кылуу</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Would you like to delete this item?</source>
+        <target>Бул пунктту алып салгыңыз келеби?</target>
       </segment>
     </unit>
     <unit id="no">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No</source>
+        <target>Жок жок</target>
       </segment>
     </unit>
     <unit id="yes">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Yes</source>
+        <target>Ооба</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:18,20</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>document(s)</source>
+        <target>документтер (лар)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Metadata</source>
+        <target>Мета-маалыматтар</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
+        <target>Бул документти сактоо үчүн атайын метамаалымат талаалары аныкталган эмес.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Not set</source>
+        <target>Түзүлгөн эмес</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,16</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Yes</source>
+        <target>Ооба</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:16,18</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No</source>
+        <target>Жок жок</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:27,30</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
+        <target>Бул документтин метамаалыматтарын өзгөртүү мүмкүн эмес болчу.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>preview</source>
+        <target>алдын ала көрүү</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>large preview</source>
+        <target>чоң алдын ала көрүнүш</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Retention</source>
+        <target>Сактоо</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
+        <target>Документти өчүрүүгө тыюу салынган дата келечекте болсо, документти өчүрүүгө болбойт. Аны алып салуу керек болгон күнгө жеткенде, ал автоматтык түрдө алынып салынат.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must not be deleted before</source>
+        <target>Буга чейин өчүрүлбөшү керек</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must be deleted after</source>
+        <target>Андан кийин алынып салынышы керек</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save retention</source>
+        <target>Сактоо</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
+        <target>Бул документтин сакталышы өзгөргөн жок.</target>
       </segment>
     </unit>
     <unit id="col_id">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Id</source>
+        <target>Id</target>
       </segment>
     </unit>
     <unit id="col_preview">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Preview</source>
+        <target>Алдын ала текшерүү</target>
       </segment>
     </unit>
     <unit id="col_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title</source>
+        <target>Ата аталышы</target>
       </segment>
     </unit>
     <unit id="col_created_at">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Created at</source>
+        <target>Жаратылган</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:28,29</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Last edited</source>
+        <target>Акыркы редакцияланган</target>
       </segment>
     </unit>
     <unit id="col_options">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:32,33</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Options</source>
+        <target>Опциялар</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Tags</source>
+        <target>Тагдар</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
+        <target>Бул документке азырынча эч кандай белгилер берилген эмес.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:11</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Remove tag from document</source>
+        <target>Документтен белгини алып салуу</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:20,21</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Existing tag</source>
+        <target>Учурдагы белги</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:27,29</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Assign tag</source>
+        <target>Тапшырма белгиси</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:31,32</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>New tag</source>
+        <target>Жаңы белги</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:35,36</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Color</source>
+        <target>Түстүүсү</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:44,46</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Create and assign</source>
+        <target>Жаратуу жана ыйгаруу</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:47,50</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
+        <target>Бул документтин белгилерин өзгөртүү мүмкүн эмес болчу.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Latest documents</source>
+        <target>Акыркы документтер</target>
+      </segment>
+    </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Upload document</source>
+        <target>Жүк ташуучу документ</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>All documents</source>
+        <target>Бардык документтер</target>
       </segment>
     </unit>
     <unit id="tab_search">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:11</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Search</source>
+        <target>Издөө</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Edit container</source>
+        <target>Редакциялык контейнер</target>
       </segment>
     </unit>
     <unit id="container_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title</source>
+        <target>Ата аталышы</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -479,8 +583,9 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Abort</source>
+        <target>Аборт</target>
       </segment>
     </unit>
     <unit id="save">
@@ -488,24 +593,18 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Save</source>
+        <target>Сактоо</target>
       </segment>
     </unit>
     <unit id="add_folder">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Add folder</source>
-      </segment>
-    </unit>
-    <unit id="upload_document">
-      <notes>
-        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
-      </notes>
-      <segment state="initial">
-        <source>Upload document</source>
+        <target>Папканы кошуңуз</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -513,8 +612,9 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Edit</source>
+        <target>Редакция</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -522,192 +622,226 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Delete</source>
+        <target>Жок кылуу</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Edit document</source>
+        <target>Редакциялык документ</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title</source>
+        <target>Ата аталышы</target>
       </segment>
     </unit>
     <unit id="view_document">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>View document</source>
+        <target>Документти көрүү</target>
       </segment>
     </unit>
     <unit id="download">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Download</source>
+        <target>Жүктү түшүрүү</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
       <notes>
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Add storage location</source>
+        <target>Сактоочу жайга кошуу</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Custom metadata-fields</source>
+        <target>Кадимки метамаалымат талаалары</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
+        <target>Бул сактоочу жай үчүн азырынча атайын метамаалымат талаалары аныкталган эмес.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:24,25</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Field-name</source>
+        <target>Талаа аталышы</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save name</source>
+        <target>Атын сактап калуу</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>Канцлер</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Rename metadata-field</source>
+        <target>Метамаалыматтар талаасынын аталышы</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:13</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Remove metadata-field</source>
+        <target>Метамаалыматтардын талаасын алып салуу</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:28,29</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Type</source>
+        <target>Тип түрү</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:30,31</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Text</source>
+        <target>Тексттин тексти</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:31,33</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Yes/No</source>
+        <target>Ооба же жок</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Number</source>
+        <target>Номеринин номери</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Date and time</source>
+        <target>Дата жана убакыт</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:34,37</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Add field</source>
+        <target>Талаа кошуңуз</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:38,40</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
+        <target>Сактоочу жайдын модератору гана метамаалымат талааларын өзгөртө алат.</target>
       </segment>
     </unit>
     <unit id="search_term">
       <notes>
         <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Search term</source>
+        <target>Издөө термини</target>
+      </segment>
+    </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>Издөө</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Tags</source>
+        <target>Тагдар</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>There are no tags yet.</source>
+        <target>Азырынча эч кандай белгилер жок.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Name</source>
+        <target>Аты</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -715,88 +849,99 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color</source>
+        <target>Түстүүсү</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save tag</source>
+        <target>Сактоо белгиси</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>Канцлер</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>global</source>
+        <target>глобалдык</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>own</source>
+        <target>өзүнүн</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Change tag</source>
+        <target>Тагды өзгөртүү</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Delete tag</source>
+        <target>Тагды өчүрүү</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>New tag</source>
+        <target>Жаңы белги</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Create tag</source>
+        <target>Тагды түзүү</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The tag could not be changed.</source>
+        <target>Тагды өзгөртүү мүмкүн эмес болчу.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
       <notes>
         <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>User-menu:</source>
+        <target>Колдонуучунун менюсу:</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -804,128 +949,200 @@
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:3</note>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:5</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Hello</source>
+        <target>Саламдашуу</target>
       </segment>
     </unit>
     <unit id="logout">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,7</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Logout</source>
+        <target>Логаут</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Color scheme</source>
+        <target>Түстөр схемасы</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Language</source>
+        <target>Тил тили</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
+      </notes>
+      <segment state="translated">
+        <source>Time format</source>
+        <target>Убакыттын форматы</target>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
+      </notes>
+      <segment state="translated">
+        <source>ISO 8601</source>
+        <target>ISO 8601</target>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
+      </notes>
+      <segment state="translated">
+        <source>American</source>
+        <target>Америкалык америкалыктар</target>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
+      </notes>
+      <segment state="translated">
+        <source>European</source>
+        <target>Европалык</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
+      </notes>
+      <segment state="translated">
+        <source>Default folder for new documents</source>
+        <target>Жаңы документтер үчүн демейки папка</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>None</source>
+        <target>Эч ким жок</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Document meta-data:</source>
+        <target>Документтин мета-маалыматтары:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Title:</source>
+        <target>Аталышы:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>ID:</source>
+        <target>ИД:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,14</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Technical ID:</source>
+        <target>Техникалык идентификатор:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Filename:</source>
+        <target>Файлдын аталышы:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,20</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Original filename:</source>
+        <target>Файлдын баштапкы аталышы:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Import-date:</source>
+        <target>Импорттун датасы:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,25</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Version:</source>
+        <target>Версия:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,28</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Version-date:</source>
+        <target>Версиянын датасы:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:34,35</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>AI-summary:</source>
+        <target>ИИ кыскача:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,48</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Generate AI-summary</source>
+        <target>ИИнин кыскача баяндамасы</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:49,51</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>Generating AI-summary…</source>
+        <target>ИИнин кыскача баяндамасы..</target>
       </segment>
     </unit>
   </file>

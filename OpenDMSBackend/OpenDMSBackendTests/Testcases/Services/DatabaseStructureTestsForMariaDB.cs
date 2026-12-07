@@ -59,7 +59,7 @@ namespace OpenDMSBackend.Tests.Testcases.Services
                 //assert
                 Assert.IsTrue(plantUml.Contains("@startuml"));
                 Assert.IsTrue(plantUml.Contains("@enduml"));
-                foreach (string expectedTable in new[] { "Users", "StorageLocations", "Folders", "Documents", "Settings", "DocumentVersion", "Tags", "Document_Tag", "Container_Containee", "AccessToken", "RefreshToken", "Roles", "User_Roles", "Role_InheritedRoles", "StorageLocations_User", "StorageLocation_UserPermission", "MetadataFieldDefinitions", "Document_MetadataValue", "UserSettings" })
+                foreach (string expectedTable in new[] { "Users", "StorageLocations", "Folders", "Documents", "Settings", "DocumentVersion", "Tags", "Document_Tag", "Container_Containee", "AccessToken", "RefreshToken", "Roles", "User_Roles", "Role_InheritedRoles", "StorageLocations_User", "StorageLocation_UserPermission", "MetadataFieldDefinitions", "Document_MetadataValue", "UserSettingsTheme", "UserSettingsDefaultContainer", "UserSettingsTimeFormat", "UserProfilePictures" })
                 {
                     Assert.IsTrue(plantUml.Contains($"entity \"{expectedTable}\""));
                 }

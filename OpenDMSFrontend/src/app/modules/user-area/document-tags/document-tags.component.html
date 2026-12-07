@@ -7,7 +7,7 @@
     @for (tag of assignedTags; track tag.id) {
     <li class="document-tag" [style.background-color]="backgroundColorOf(tag)" [style.color]="textColorOf(tag)">
       <span class="document-tag-name">{{tag.name}}</span>
-      <button mat-icon-button (click)="unassignTag(tag)" aria-label="Remove tag from document" i18n-aria-label="@@document_tag_unassign">
+      <button mat-icon-button (click)="unassignTag(tag)" aria-label="Remove tag from document" i18n-aria-label="@@document_tag_unassign" matTooltip="Remove tag from document" i18n-matTooltip="@@document_tag_unassign">
         <mat-icon>close</mat-icon>
       </button>
     </li>

@@ -1,4 +1,8 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ProfilePictureComponent } from '../profile-picture/profile-picture.component';
+import { UserProfilePictureService } from '../../../services/user-profile-picture.service';
+import { TimestampComponent } from '../timestamp/timestamp.component';
+import { UserPreferencesService, defaultUserPreferences } from '../../../services/user-preferences.service';
 
 import { ViewDocumentComponent } from './view-document.component';
 import { provideAnimations } from '@angular/platform-browser/animations';
@@ -35,7 +39,6 @@ import { DocumentRetentionComponent } from '../document-retention/document-reten
 import { StorageService } from '../../../services/storage.service';
 import { UserIconComponent } from '../user-icon/user-icon.component';
 import { UserDisplayNameComponent } from '../user-display-name/user-display-name.component';
-import { TimestampPipe } from '../../../pipes/timestamp.pipe';
 
 describe('ViewDocumentComponent', () => {
   let component: ViewDocumentComponent;
@@ -67,8 +70,9 @@ describe('ViewDocumentComponent', () => {
         RouterTestingModule
       ],
       declarations: [
-        TimestampPipe,
+        TimestampComponent,
         UserIconComponent,
+        ProfilePictureComponent,
         UserDisplayNameComponent,
         EditDocumentMenuComponent,
         DocumentPreviewComponent,
@@ -79,6 +83,13 @@ describe('ViewDocumentComponent', () => {
         ViewDocumentComponent,
       ],
       providers: [
+        { provide: UserProfilePictureService, useValue: { getProfilePicture: () => of(null) } },
+        {
+          provide: UserPreferencesService,
+          useValue: {
+            getPreferences: () => of(defaultUserPreferences),
+          }
+        },
         provideAnimations(),
         {
           provide: OpenDMSBackendService,

@@ -1614,13 +1614,12 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public string? GetUserSetting(string userId, string key)
+        public string? GetThemeOfUser(string userId)
         {
-            return this.RunTransaction(nameof(GetUserSetting), true, (command) =>
+            return this.RunTransaction(nameof(GetThemeOfUser), true, (command) =>
             {
-                command.CommandText = this._SQLProvider.GetScriptGetUserSetting();
+                command.CommandText = this._SQLProvider.GetScriptGetThemeOfUser();
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
-                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Key", key));
                 using DbDataReader reader = command.ExecuteReader();
                 if (reader.HasRows)
                 {
@@ -1635,14 +1634,134 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public void SetUserSetting(string userId, string key, string value)
+        public void SetThemeOfUser(string userId, string theme)
         {
-            this.RunTransaction(nameof(SetUserSetting), true, (command) =>
+            this.RunTransaction(nameof(SetThemeOfUser), true, (command) =>
             {
-                command.CommandText = this._SQLProvider.GetScriptSetUserSetting();
+                command.CommandText = this._SQLProvider.GetScriptSetThemeOfUser();
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
-                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Key", key));
-                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Value", value));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Theme", theme));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public TimeFormat? GetTimeFormatOfUser(string userId)
+        {
+            string? timeFormat = this.GetNameOfTimeFormatOfUser(userId);
+            if (timeFormat == null)
+            {
+                return null;
+            }
+            return Enum.Parse<TimeFormat>(timeFormat);
+        }
+
+        private string? GetNameOfTimeFormatOfUser(string userId)
+        {
+            return this.RunTransaction(nameof(GetNameOfTimeFormatOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptGetTimeFormatOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                using DbDataReader reader = command.ExecuteReader();
+                if (reader.HasRows)
+                {
+                    reader.Read();
+                    return reader.GetString(0);
+                }
+                else
+                {
+                    return null;
+                }
+            })[0];
+        }
+
+        /// <inheritdoc />
+        public void SetTimeFormatOfUser(string userId, TimeFormat timeFormat)
+        {
+            this.RunTransaction(nameof(SetTimeFormatOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptSetTimeFormatOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("TimeFormat", timeFormat.ToString()));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public string? GetDefaultContainerOfUser(string userId)
+        {
+            return this.RunTransaction(nameof(GetDefaultContainerOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptGetDefaultContainerOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                using DbDataReader reader = command.ExecuteReader();
+                if (reader.HasRows)
+                {
+                    reader.Read();
+                    return reader.GetString(0);
+                }
+                else
+                {
+                    return null;
+                }
+            })[0];
+        }
+
+        /// <inheritdoc />
+        public void SetDefaultContainerOfUser(string userId, string containerId)
+        {
+            this.RunTransaction(nameof(SetDefaultContainerOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptSetDefaultContainerOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("ContainerId", containerId));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public ProfilePicture? GetProfilePictureOfUser(string userId)
+        {
+            return this.RunTransaction<ProfilePicture>(nameof(GetProfilePictureOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptGetProfilePictureOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                using DbDataReader reader = command.ExecuteReader();
+                if (reader.HasRows)
+                {
+                    reader.Read();
+                    //the moment is stored as utc (see ToDateTime).
+                    DateTimeOffset lastRetrievalMoment = new DateTimeOffset(DateTime.SpecifyKind(reader.GetDateTime(2), DateTimeKind.Utc));
+                    return new ProfilePicture(userId, DBUtilities.GetNullableValue<string>(reader, 0), DBUtilities.GetNullableValue<string>(reader, 1), lastRetrievalMoment);
+                }
+                else
+                {
+                    return null;
+                }
+            })[0];
+        }
+
+        /// <inheritdoc />
+        public void SetProfilePictureOfUser(ProfilePicture profilePicture)
+        {
+            this.RunTransaction(nameof(SetProfilePictureOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptSetProfilePictureOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", profilePicture.UserId));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("PictureAsBase64", profilePicture.PictureAsBase64, typeof(string)));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("MimeType", profilePicture.MimeType, typeof(string)));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("LastRetrievalMoment", this.ToDateTime(profilePicture.LastRetrievalMoment), typeof(DateTime)));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public void RemoveDefaultContainerOfUser(string userId)
+        {
+            this.RunTransaction(nameof(RemoveDefaultContainerOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptRemoveDefaultContainerOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
                 command.ExecuteNonQuery();
             });
         }

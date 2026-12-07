@@ -19,13 +19,15 @@
       {{doc?.originalFilename}}
       <br>
       <span i18n="@@doc_metadata_import_date_label">Import-date:</span>
-      {{$safeNavigationMigration(doc?.importDate) | timestamp}}
+      <app-timestamp [timestamp]="doc?.importDate" [timeFormat]="timeFormat$ | async"></app-timestamp>
       <br>
       <span i18n="@@doc_metadata_version_label">Version:</span>
       {{doc?.versionNumber}}
       <br>
       <span i18n="@@doc_metadata_version_date_label">Version-date:</span>
-      {{doc?.versionTimestamp ? (doc!.versionTimestamp | timestamp) : '(not available)'}}
+      @if (doc?.versionTimestamp) {
+      <app-timestamp [timestamp]="doc!.versionTimestamp" [timeFormat]="timeFormat$ | async"></app-timestamp>
+      } @else { (not available) }
       <br>
     </p>
     <app-document-tags [documentId]="doc?.id" [assignedTags]="assignedTags" (tagsChanged)="reloadDocument()"></app-document-tags>

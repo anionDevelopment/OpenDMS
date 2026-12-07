@@ -249,13 +249,16 @@ namespace OpenDMSBackend.Core
                         {
                             functionalInformation.WebApplicationBuilder.Services.AddSingleton<IOCRServiceClient, OCRServiceClientMock>();
                             functionalInformation.WebApplicationBuilder.Services.AddSingleton<IAISummaryServiceClient, AISummaryServiceClientMock>();
+                            functionalInformation.WebApplicationBuilder.Services.AddSingleton<IGravatarClient, GravatarClientMock>();
                         }
                         else
                         {
                             functionalInformation.WebApplicationBuilder.Services.AddSingleton<IOCRServiceClient, OCRServiceClient>();
                             functionalInformation.WebApplicationBuilder.Services.AddSingleton<IAISummaryServiceClient, AISummaryServiceClient>();
+                            functionalInformation.WebApplicationBuilder.Services.AddSingleton<IGravatarClient, GravatarClient>();
                         }
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IBusinessLogicService, BusinessLogicService>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IProfilePictureService, ProfilePictureService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IOIDCService, OIDCService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<IOIDCLoginService, OIDCLoginService>();
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton<ILoginThrottlingConfiguration>(new LoginThrottlingConfiguration());

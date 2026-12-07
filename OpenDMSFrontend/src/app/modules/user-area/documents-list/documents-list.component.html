@@ -2,6 +2,13 @@
   <app-user-area-container>
     <mat-tab-group mat-stretch-tabs="false" mat-align-tabs="center">
       <mat-tab i18n-label="@@tab_latest_documents" label="Latest documents">
+        <!--without a default-container there is no place a new document could be added to from here, so the button is only offered with one.-->
+        @if (defaultContainerId) {
+        <button mat-button color="primary" class="upload-to-default-container" (click)="uploadFile.click()" aria-label="Upload document" i18n-aria-label="@@upload_document" matTooltip="Upload document" i18n-matTooltip="@@upload_document">
+          <mat-icon>post_add</mat-icon>
+        </button>
+        <input #uploadFile (change)="addDocumentToDefaultContainer($event)" type="file" style="display:none">
+        }
         <app-document-table [documents$]="latestDocuments$" (documentRemoved)="onDocumentRemoved($event)"></app-document-table>
       </mat-tab>
       <mat-tab i18n-label="@@tab_all_documents" label="All documents">

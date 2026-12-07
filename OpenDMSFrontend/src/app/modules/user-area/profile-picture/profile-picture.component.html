@@ -1,0 +1,5 @@
+@if (picture$ | async; as picture) {
+<img class="profile-picture" [src]="picture" alt="">
+} @else {
+<mat-icon>account_circle</mat-icon>
+}

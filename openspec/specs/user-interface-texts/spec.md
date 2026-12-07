@@ -47,3 +47,20 @@ complete phrase of its own.
 - **WHEN** a part of the user-interface has to show a date, a name, an identifier or an error-message
 - **THEN** the translatable text is the label of that value and the code shows the value next to it, separated the
   way the user-interface separates a label from its value
+
+### Requirement: An icon which triggers an action names its action
+
+Every control of the web-ui which triggers an action and shows only an icon (for example the icons for adding a
+storage-location, adding a folder, uploading, viewing, downloading, editing or deleting) SHALL show a text which names
+that action while the pointer hovers over it. That text SHALL be a translatable text like every other text of the
+user-interface, so that it is extracted into the translation-resource and translated the usual way.
+
+#### Scenario: The pointer hovers over an icon which triggers an action
+
+- **WHEN** the pointer hovers over a control which shows only an icon and triggers an action
+- **THEN** a text which names the action is shown in the language of the user-interface
+
+#### Scenario: A new icon which triggers an action is added
+
+- **WHEN** a control which shows only an icon and triggers an action is added
+- **THEN** it gets a hover-text which is marked for translation, with the same text as its accessible name

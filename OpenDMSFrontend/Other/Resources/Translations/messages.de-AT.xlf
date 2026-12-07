@@ -17,6 +17,22 @@
         <source>Admin dashboard</source>
       </segment>
     </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment>
+        <source>Self-registration is enabled</source>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment>
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+      </segment>
+    </unit>
     <unit id="settings">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
@@ -50,12 +66,28 @@
         <source>Users</source>
       </segment>
     </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment>
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+      </segment>
+    </unit>
     <unit id="users_col_name">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:7,8</note>
       </notes>
       <segment>
         <source>Name</source>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment>
+        <source>Groups</source>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -442,6 +474,14 @@
         <source>Latest documents</source>
       </segment>
     </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:5</note>
+      </notes>
+      <segment>
+        <source>Upload document</source>
+      </segment>
+    </unit>
     <unit id="tab_all_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:8,9</note>
@@ -496,14 +536,6 @@
       </notes>
       <segment>
         <source>Add folder</source>
-      </segment>
-    </unit>
-    <unit id="upload_document">
-      <notes>
-        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:5</note>
-      </notes>
-      <segment>
-        <source>Upload document</source>
       </segment>
     </unit>
     <unit id="edit">
@@ -684,6 +716,15 @@
         <source>Search term</source>
       </segment>
     </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment>
+        <source>Search</source>
+      </segment>
+    </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
@@ -828,6 +869,56 @@
       </notes>
       <segment>
         <source>Language</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
+      </notes>
+      <segment>
+        <source>Time format</source>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
+      </notes>
+      <segment>
+        <source>ISO 8601</source>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
+      </notes>
+      <segment>
+        <source>American</source>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
+      </notes>
+      <segment>
+        <source>European</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
+      </notes>
+      <segment>
+        <source>Default folder for new documents</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:33,34</note>
+      </notes>
+      <segment>
+        <source>None</source>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">

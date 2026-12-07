@@ -1,4 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TimestampComponent } from '../timestamp/timestamp.component';
+import { UserPreferencesService, defaultUserPreferences } from '../../../services/user-preferences.service';
 
 import { DocumentsListComponent } from './documents-list.component';
 import { HomePageModule } from '../../home-page/home-page.module';
@@ -70,6 +72,7 @@ describe('DocumentsListComponent', () => {
         HomePageModule
       ],
       declarations: [
+        TimestampComponent,
         ContentTreeComponent,
         DocumentTableComponent,
         EditStorageLocationMenuComponent,
@@ -78,6 +81,12 @@ describe('DocumentsListComponent', () => {
         SearchComponent,
       ],
       providers: [
+        {
+          provide: UserPreferencesService,
+          useValue: {
+            getPreferences: () => of(defaultUserPreferences),
+          }
+        },
         {
           provide: UserService,
           useValue: {
@@ -118,5 +127,27 @@ describe('DocumentsListComponent', () => {
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should not offer to upload a document when the user has no default-container', () => {
+    // arrange
+    component.defaultContainerId = null;
+
+    // act
+    fixture.detectChanges();
+
+    // assert
+    expect(fixture.nativeElement.querySelector('.upload-to-default-container')).toBeNull();
+  });
+
+  it('should offer to upload a document when the user has a default-container', () => {
+    // arrange
+    component.defaultContainerId = 'container1';
+
+    // act
+    fixture.detectChanges();
+
+    // assert
+    expect(fixture.nativeElement.querySelector('.upload-to-default-container')).not.toBeNull();
   });
 });

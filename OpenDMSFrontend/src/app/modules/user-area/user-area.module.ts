@@ -1,8 +1,9 @@
 import { NgxCultureSelectorComponent } from '@aniondev/ngx-culture-selector';
+import { ProfilePictureComponent } from './profile-picture/profile-picture.component';
 import { NgxDarkmodeToggleButtonComponent } from '@aniondev/ngx-darkmode-toggle-button';
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { TimestampPipe } from '../../pipes/timestamp.pipe';
+import { TimestampComponent } from './timestamp/timestamp.component';
 import { UserDashboardComponent } from './user-dashboard/user-dashboard.component';
 import { UserSettingsComponent } from './user-settings/user-settings.component';
 import { MatSidenavModule } from '@angular/material/sidenav';
@@ -50,7 +51,7 @@ import { UserDisplayNameComponent } from './user-display-name/user-display-name.
 
 @NgModule({
   declarations: [
-    TimestampPipe,
+    TimestampComponent,
     ConfirmationDialogComponent,
     ContentTreeComponent,
     ContentViewComponent,
@@ -68,6 +69,7 @@ import { UserDisplayNameComponent } from './user-display-name/user-display-name.
     MetadataFieldsComponent,
     LinkToDocumentComponent,
     UserIconComponent,
+    ProfilePictureComponent,
     UserAreaContainerComponent,
     UserDashboardComponent,
     UserDisplayNameComponent,

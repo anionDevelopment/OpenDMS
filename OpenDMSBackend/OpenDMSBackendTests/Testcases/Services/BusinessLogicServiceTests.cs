@@ -1037,6 +1037,33 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             return storageLocationId;
         }
 
+        [TestMethod(DisplayName = nameof(SelfRegistrationCanBeDisabledAndEnabledByAnAdministratorOnlyTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void SelfRegistrationCanBeDisabledAndEnabledByAnAdministratorOnlyTest()
+        {
+            //arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+            string administratorUserId = GetAdministratorUserId(persistence);
+            //as long as no administrator decided about it, the value of the configuration applies.
+            Assert.IsTrue(businessLogicService.GetSelfRegistrationIsEnabled());
+            string regularUserId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+
+            //act & assert: a regular user can not change the setting.
+            Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.SetSelfRegistrationIsEnabled(regularUserId, false));
+            Assert.IsTrue(businessLogicService.GetSelfRegistrationIsEnabled());
+
+            //act & assert: after an administrator disabled it, nobody can register anymore.
+            businessLogicService.SetSelfRegistrationIsEnabled(administratorUserId, false);
+            Assert.IsFalse(businessLogicService.GetSelfRegistrationIsEnabled());
+            Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.Register($"user-{Guid.NewGuid()}", "password"));
+
+            //act & assert: after an administrator enabled it again, registering works again.
+            businessLogicService.SetSelfRegistrationIsEnabled(administratorUserId, true);
+            Assert.IsTrue(businessLogicService.GetSelfRegistrationIsEnabled());
+            businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+        }
+
         [TestMethod(DisplayName = nameof(LastAdministratorRoleCanNotBeRemovedTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public void LastAdministratorRoleCanNotBeRemovedTest()

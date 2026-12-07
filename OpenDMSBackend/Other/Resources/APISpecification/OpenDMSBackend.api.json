@@ -2449,6 +2449,128 @@
         }
       }
     },
+    "/API/v4/ProfilePictureController/GetProfilePicture": {
+      "get": {
+        "tags": [
+          "ProfilePicture"
+        ],
+        "summary": "Returns the profile-picture of the given user.",
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "query",
+            "description": "The id of the user whose profile-picture is requested.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfilePictureDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfilePictureDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProfilePictureDTO"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/API/v4/ProfilePictureController/GetProfilePicturesFromGravatarAreEnabled": {
+      "get": {
+        "tags": [
+          "ProfilePicture"
+        ],
+        "summary": "Returns whether the profile-pictures of the users are retrieved from Gravatar. Requires administrator privileges.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/API/v4/ProfilePictureController/SetProfilePicturesFromGravatarAreEnabled": {
+      "put": {
+        "tags": [
+          "ProfilePicture"
+        ],
+        "summary": "Enables or disables that the profile-pictures of the users are retrieved from Gravatar. Requires administrator privileges.",
+        "parameters": [
+          {
+            "name": "enabled",
+            "in": "header",
+            "description": "Whether the profile-pictures should be retrieved from Gravatar.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/API/v4/UserController/Login": {
       "put": {
         "tags": [
@@ -2766,6 +2888,164 @@
             "application/*+json": {
               "schema": {
                 "$ref": "#/components/schemas/StringValueDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/API/v4/UserController/GetSelfRegistrationIsEnabled": {
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Returns whether somebody without an account is allowed to register one. Requires administrator privileges.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/API/v4/UserController/SetSelfRegistrationIsEnabled": {
+      "put": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Enables or disables that somebody without an account is allowed to register one. Requires administrator privileges.",
+        "parameters": [
+          {
+            "name": "enabled",
+            "in": "header",
+            "description": "Whether self-registration should be enabled.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/API/v4/UserController/GetUserPreferences": {
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Returns the preferences which the currently authenticated user chose for themselves.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserPreferencesDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserPreferencesDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserPreferencesDTO"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/API/v4/UserController/SetUserPreferences": {
+      "put": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Sets the preferences of the currently authenticated user.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "The preferences to store. The time-format is \"Iso8601\", \"American\" or \"European\". The default-container is the id of a storage-location or folder which the user is allowed to change; without one the default-container is removed.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserPreferencesDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserPreferencesDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UserPreferencesDTO"
               }
             }
           }
@@ -3309,6 +3589,23 @@
         },
         "additionalProperties": {}
       },
+      "ProfilePictureDTO": {
+        "type": "object",
+        "properties": {
+          "pictureAsBase64": {
+            "type": "string",
+            "description": "The base64-encoded picture, or null if no picture is available for the user.",
+            "nullable": true
+          },
+          "mimeType": {
+            "type": "string",
+            "description": "The MIME-type of the picture, or null if no picture is available for the user.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for the profile-picture of a user."
+      },
       "RetentionDatesDTO": {
         "type": "object",
         "properties": {
@@ -3484,6 +3781,23 @@
         },
         "additionalProperties": false,
         "description": "Represents a user together with the names of the roles currently assigned to it. Used for the administrative user-overview."
+      },
+      "UserPreferencesDTO": {
+        "type": "object",
+        "properties": {
+          "timeFormat": {
+            "type": "string",
+            "description": "The format in which timestamps are shown: \"Iso8601\", \"American\" or \"European\".",
+            "nullable": true
+          },
+          "defaultContainerId": {
+            "type": "string",
+            "description": "The id of the container (a storage-location or a folder) which is the default-target for new documents, or null if the user has none.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for the preferences which a user chose for themselves."
       }
     }
   },
@@ -3496,6 +3810,9 @@
     },
     {
       "name": "OpenDMSBackend"
+    },
+    {
+      "name": "ProfilePicture"
     },
     {
       "name": "User"

@@ -1,4 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TimestampComponent } from '../timestamp/timestamp.component';
+import { UserPreferencesService, defaultUserPreferences } from '../../../services/user-preferences.service';
+import { of } from 'rxjs';
 
 import { ContentViewComponent } from './content-view.component';
 import { CommonModule } from '@angular/common';
@@ -52,10 +55,17 @@ describe('ContentViewComponent', () => {
         HomePageModule
       ],
       declarations: [
+        TimestampComponent,
         EditContainerMenuComponent,
         ContentViewComponent,
       ],
       providers: [
+        {
+          provide: UserPreferencesService,
+          useValue: {
+            getPreferences: () => of(defaultUserPreferences),
+          }
+        },
         {
           provide: OpenDMSBackendService,
           useValue: {
