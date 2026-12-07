@@ -95,4 +95,26 @@ describe('UserAreaContainerComponent', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should show the link to the admin-area to an administrator', () => {
+    // arrange
+    component.userIsAdmin = true;
+
+    // act
+    fixture.detectChanges();
+
+    // assert
+    expect(fixture.nativeElement.querySelector('.admin-area-link')).not.toBeNull();
+  });
+
+  it('should not show the link to the admin-area to a user who is not an administrator', () => {
+    // arrange
+    component.userIsAdmin = false;
+
+    // act
+    fixture.detectChanges();
+
+    // assert
+    expect(fixture.nativeElement.querySelector('.admin-area-link')).toBeNull();
+  });
 });

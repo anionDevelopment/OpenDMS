@@ -22,11 +22,15 @@
   </ng-container>
   <ng-container matColumnDef="importdate">
     <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-importdate" i18n="@@col_created_at">Created at</th>
-    <td mat-cell *matCellDef="let element">{{element.importDate | timestamp}}</td>
+    <td mat-cell *matCellDef="let element">
+      <app-timestamp [timestamp]="element.importDate" [timeFormat]="timeFormat$ | async"></app-timestamp>
+    </td>
   </ng-container>
   <ng-container matColumnDef="lasteditdate">
     <th mat-header-cell *matHeaderCellDef mat-sort-header class="col-lasteditdate" i18n="@@col_last_edit_date">Last edited</th>
-    <td mat-cell *matCellDef="let element">{{element.versionTimestamp | timestamp}}</td>
+    <td mat-cell *matCellDef="let element">
+      <app-timestamp [timestamp]="element.versionTimestamp" [timeFormat]="timeFormat$ | async"></app-timestamp>
+    </td>
   </ng-container>
   <ng-container matColumnDef="options">
     <th mat-header-cell *matHeaderCellDef class="col-options" i18n="@@col_options">Options</th>

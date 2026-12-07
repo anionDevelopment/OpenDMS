@@ -14,8 +14,11 @@ namespace OpenDMSBackend.Core.Constants
         /// <summary>Key of the setting which controls whether an AI-summary is generated automatically whenever a document is added or changed.</summary>
         internal const string SettingKeyAutoGenerateAISummary = "AutoGenerateAISummary";
 
-        /// <summary>Key of the user-setting which holds the color-scheme the user chose.</summary>
-        internal const string UserSettingKeyTheme = "Theme";
+        /// <summary>Key of the setting which controls whether somebody without an account is allowed to register one.</summary>
+        internal const string SettingKeySelfRegistrationIsEnabled = "SelfRegistrationIsEnabled";
+
+        /// <summary>Key of the setting which controls whether the profile-pictures of the users are retrieved from Gravatar.</summary>
+        internal const string SettingKeyProfilePicturesFromGravatarAreEnabled = "ProfilePicturesFromGravatarAreEnabled";
 
         /// <summary>The color-scheme of a user who did not choose one. It follows the setting of the operating-system of that user.</summary>
         internal const string ThemeSystem = "system";

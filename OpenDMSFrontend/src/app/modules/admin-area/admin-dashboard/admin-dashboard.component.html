@@ -1,5 +1,11 @@
 <app-frame-work>
   <app-admin-area-container>
     <span i18n="@@admin_dashboard">Admin dashboard</span>
+    <div class="setting-row">
+      <mat-checkbox class="self-registration" [checked]="selfRegistrationIsEnabled" (change)="onSelfRegistrationIsEnabledChanged($event.checked)" i18n="@@setting_self_registration_is_enabled">Self-registration is enabled</mat-checkbox>
+    </div>
+    <div class="setting-row">
+      <mat-checkbox class="profile-pictures-from-gravatar" [checked]="profilePicturesFromGravatarAreEnabled" (change)="onProfilePicturesFromGravatarAreEnabledChanged($event.checked)" i18n="@@setting_profile_pictures_from_gravatar_are_enabled">Use the profile-pictures of the users from Gravatar when available</mat-checkbox>
+    </div>
   </app-admin-area-container>
 </app-frame-work>

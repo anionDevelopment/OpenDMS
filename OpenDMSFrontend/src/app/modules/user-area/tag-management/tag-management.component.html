@@ -30,10 +30,10 @@
       } @else {
       <span class="tag-management-scope" i18n="@@tag_management_scope_own">own</span>
       } @if (userMayManage(tag)) {
-      <button mat-icon-button (click)="startChangingTag(tag)" aria-label="Change tag" i18n-aria-label="@@tag_management_change">
+      <button mat-icon-button (click)="startChangingTag(tag)" aria-label="Change tag" i18n-aria-label="@@tag_management_change" matTooltip="Change tag" i18n-matTooltip="@@tag_management_change">
         <mat-icon>edit</mat-icon>
       </button>
-      <button mat-icon-button color="warn" (click)="deleteTag(tag)" aria-label="Delete tag" i18n-aria-label="@@tag_management_delete">
+      <button mat-icon-button color="warn" (click)="deleteTag(tag)" aria-label="Delete tag" i18n-aria-label="@@tag_management_delete" matTooltip="Delete tag" i18n-matTooltip="@@tag_management_delete">
         <mat-icon>delete</mat-icon>
       </button>
       } }

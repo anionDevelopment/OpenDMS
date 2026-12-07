@@ -17,6 +17,7 @@ import { Router } from '@angular/router';
 import { provideHttpClient, withXhr } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { StorageService } from '../../../services/storage.service';
+import { UserDisplayNameComponent } from '../../user-area/user-display-name/user-display-name.component';
 
 describe('UsersListComponent', () => {
   let component: UsersListComponent;
@@ -42,6 +43,8 @@ describe('UsersListComponent', () => {
         FrameWorkComponent,
         AdminAreaContainerComponent,
         AdminDashboardComponent,
+        UsersListComponent,
+        UserDisplayNameComponent,
       ],
       providers: [
         {
@@ -66,5 +69,23 @@ describe('UsersListComponent', () => {
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should list every user with its group-memberships when the backend delivers the roles as a list', () => {
+    // arrange: the backend serializes the roles as a list, even though the generated type declares a set.
+    component.allRoles = ['Administrators', 'Users'];
+    component.users = [
+      { id: '1', name: 'jane', roles: ['Administrators', 'Users'] as unknown as Set<string> },
+      { id: '2', name: 'john', roles: ['Users'] as unknown as Set<string> },
+    ];
+
+    // act
+    fixture.detectChanges();
+
+    // assert
+    const rows: HTMLTableRowElement[] = Array.from(fixture.nativeElement.querySelectorAll('.users-table tbody tr'));
+    const checkedBoxesPerRow: boolean[][] = rows.map(row => Array.from(row.querySelectorAll('input')).map(checkbox => checkbox.checked));
+    expect(rows.map(row => row.cells[0].textContent!.trim())).toEqual(['jane', 'john']);
+    expect(checkedBoxesPerRow).toEqual([[true, true], [false, true]]);
   });
 });

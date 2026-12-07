@@ -144,6 +144,41 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             this.NameOfPersonOfExternalUserIsStoredTrimmedAndLoaded();
         }
 
+        [TestMethod(DisplayName = nameof(ThemeOfUserIsStoredAndOnlyAcceptsColorSchemesTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void ThemeOfUserIsStoredAndOnlyAcceptsColorSchemesTest()
+        {
+            this.ThemeOfUserIsStoredAndOnlyAcceptsColorSchemes();
+        }
+
+        [TestMethod(DisplayName = nameof(TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormatsTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormatsTest()
+        {
+            this.TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormats();
+        }
+
+        [TestMethod(DisplayName = nameof(ProfilePictureOfUserIsStoredAndReplacedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void ProfilePictureOfUserIsStoredAndReplacedTest()
+        {
+            this.ProfilePictureOfUserIsStoredAndReplaced();
+        }
+
+        [TestMethod(DisplayName = nameof(DefaultContainerOfUserIsStoredReplacedAndRemovedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void DefaultContainerOfUserIsStoredReplacedAndRemovedTest()
+        {
+            this.DefaultContainerOfUserIsStoredReplacedAndRemoved();
+        }
+
+        [TestMethod(DisplayName = nameof(DefaultContainerMustBeAContainerWhichTheUserIsAllowedToChangeTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void DefaultContainerMustBeAContainerWhichTheUserIsAllowedToChangeTest()
+        {
+            this.DefaultContainerMustBeAContainerWhichTheUserIsAllowedToChange();
+        }
+
         [TestMethod(DisplayName = nameof(UserCanNotReadDocumentOfAnotherUserWithoutPermissionTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public override void UserCanNotReadDocumentOfAnotherUserWithoutPermissionTest()

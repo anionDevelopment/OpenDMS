@@ -1,8 +1,10 @@
-import { Component, EventEmitter, Input, OnInit, Output, ViewChild, ChangeDetectionStrategy, AfterViewInit } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output, ViewChild, ChangeDetectionStrategy, AfterViewInit, inject } from '@angular/core';
 import { DocumentPreviewDTO } from '../../../generated/open-dms-backend';
-import { Observable } from 'rxjs';
 import { MatTableDataSource } from '@angular/material/table';
 import { MatSort } from '@angular/material/sort';
+import { UserPreferencesService } from '../../../services/user-preferences.service';
+import { TimeFormat } from '../timestamp/time-format';
+import { Observable, map } from 'rxjs';
 
 @Component({
   selector: 'app-document-table',
@@ -12,6 +14,8 @@ import { MatSort } from '@angular/material/sort';
   styleUrl: './document-table.component.scss'
 })
 export class DocumentTableComponent implements OnInit, AfterViewInit {
+  /** The format in which the user wants timestamps to be shown. */
+  readonly timeFormat$: Observable<TimeFormat> = inject(UserPreferencesService).getPreferences().pipe(map(preferences => preferences.timeFormat));
 
   displayedColumns: string[] = ["id", "preview", "name", "importdate", "lasteditdate", "options"];
 

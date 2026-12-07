@@ -147,6 +147,59 @@ namespace OpenDMSBackend.Core.Controller
             return this.Ok();
         }
 
+        /// <summary>Returns whether somebody without an account is allowed to register one. Requires administrator privileges.</summary>
+        /// <returns><see langword="true"/> if self-registration is enabled.</returns>
+        [Authenticate]
+        [Authorize(CodeUnitSpecificConstants.RolenameAdmins)]
+        [HttpGet]
+        [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(bool))]
+        [Route(nameof(GetSelfRegistrationIsEnabled))]
+        public IActionResult GetSelfRegistrationIsEnabled()
+        {
+            return this.Ok(this._BusinessLogicService.GetSelfRegistrationIsEnabled());
+        }
+
+        /// <summary>Enables or disables that somebody without an account is allowed to register one. Requires administrator privileges.</summary>
+        /// <param name="enabled">Whether self-registration should be enabled.</param>
+        /// <returns>200 if the setting was stored.</returns>
+        [Authenticate]
+        [Authorize(CodeUnitSpecificConstants.RolenameAdmins)]
+        [HttpPut]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [Route(nameof(SetSelfRegistrationIsEnabled))]
+        public IActionResult SetSelfRegistrationIsEnabled([FromHeader] bool enabled)
+        {
+            this._BusinessLogicService.SetSelfRegistrationIsEnabled(this.GetUser().Id, enabled);
+            return this.Ok();
+        }
+
+        /// <summary>Returns the preferences which the currently authenticated user chose for themselves.</summary>
+        /// <returns>A <see cref="UserPreferencesDTO"/>. A user who did not choose a time-format gets "Iso8601"; a user without a default-container for new documents gets none.</returns>
+        [Authenticate]
+        [HttpGet]
+        [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(UserPreferencesDTO))]
+        [Route(nameof(GetUserPreferences))]
+        public IActionResult GetUserPreferences()
+        {
+            string userId = this.GetUser().Id;
+            return this.Ok(new UserPreferencesDTO(this._BusinessLogicService.GetTimeFormatOfUser(userId).ToString(), this._BusinessLogicService.GetDefaultContainerOfUser(userId)));
+        }
+
+        /// <summary>Sets the preferences of the currently authenticated user.</summary>
+        /// <param name="preferences">The preferences to store. The time-format is "Iso8601", "American" or "European". The default-container is the id of a storage-location or folder which the user is allowed to change; without one the default-container is removed.</param>
+        /// <returns>200 if the preferences were stored.</returns>
+        [Authenticate]
+        [HttpPut]
+        [ProducesResponseType(StatusCodes.Status200OK)]
+        [Route(nameof(SetUserPreferences))]
+        public IActionResult SetUserPreferences([FromBody] UserPreferencesDTO preferences)
+        {
+            string userId = this.GetUser().Id;
+            this._BusinessLogicService.SetTimeFormatOfUser(userId, preferences.TimeFormat);
+            this._BusinessLogicService.SetDefaultContainerOfUser(userId, preferences.DefaultContainerId);
+            return this.Ok();
+        }
+
         /// <summary>Returns all users together with the roles assigned to them. Requires administrator privileges.</summary>
         /// <returns>An array of <see cref="UserOverviewDTO"/>.</returns>
         [Authenticate]

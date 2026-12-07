@@ -12,8 +12,15 @@ namespace OpenDMSBackend.Core.Services
         string GetScriptSetAISummary();
         string GetScriptGetSetting();
         string GetScriptSetSetting();
-        string GetScriptGetUserSetting();
-        string GetScriptSetUserSetting();
+        string GetScriptGetThemeOfUser();
+        string GetScriptSetThemeOfUser();
+        string GetScriptGetTimeFormatOfUser();
+        string GetScriptSetTimeFormatOfUser();
+        string GetScriptGetDefaultContainerOfUser();
+        string GetScriptSetDefaultContainerOfUser();
+        string GetScriptRemoveDefaultContainerOfUser();
+        string GetScriptGetProfilePictureOfUser();
+        string GetScriptSetProfilePictureOfUser();
         string GetScriptAddDocumentVersion();
         string GetScriptGetVersionsOfDocument();
         string GetScriptGetVersionByContentId();

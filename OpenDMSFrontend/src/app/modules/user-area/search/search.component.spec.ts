@@ -1,4 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { TimestampComponent } from '../timestamp/timestamp.component';
+import { UserPreferencesService, defaultUserPreferences } from '../../../services/user-preferences.service';
+import { of } from 'rxjs';
 
 import { SearchComponent } from './search.component';
 import { OpenDMSBackendService } from '../../../generated/open-dms-backend';
@@ -26,10 +29,17 @@ describe('SearchComponent', () => {
         MatTableModule,
       ],
       declarations: [
+        TimestampComponent,
         DocumentTableComponent,
         SearchComponent,
       ],
       providers: [
+        {
+          provide: UserPreferencesService,
+          useValue: {
+            getPreferences: () => of(defaultUserPreferences),
+          }
+        },
         provideAnimations(),
         {
           provide: OpenDMSBackendService,

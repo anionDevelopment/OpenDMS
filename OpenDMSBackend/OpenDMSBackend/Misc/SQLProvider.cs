@@ -58,15 +58,57 @@ namespace OpenDMSBackend.Core.Misc
         }
 
         /// <inheritdoc />
-        public string GetScriptGetUserSetting()
+        public string GetScriptGetThemeOfUser()
         {
-            return this.LoadSQLScript("GetUserSetting");
+            return this.LoadSQLScript("GetThemeOfUser");
         }
 
         /// <inheritdoc />
-        public string GetScriptSetUserSetting()
+        public string GetScriptSetThemeOfUser()
         {
-            return this.LoadSQLScript("SetUserSetting");
+            return this.LoadSQLScript("SetThemeOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetTimeFormatOfUser()
+        {
+            return this.LoadSQLScript("GetTimeFormatOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptSetTimeFormatOfUser()
+        {
+            return this.LoadSQLScript("SetTimeFormatOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetDefaultContainerOfUser()
+        {
+            return this.LoadSQLScript("GetDefaultContainerOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptSetDefaultContainerOfUser()
+        {
+            return this.LoadSQLScript("SetDefaultContainerOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptRemoveDefaultContainerOfUser()
+        {
+            return this.LoadSQLScript("RemoveDefaultContainerOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetProfilePictureOfUser()
+        {
+            return this.LoadSQLScript("GetProfilePictureOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptSetProfilePictureOfUser()
+        {
+            return this.LoadSQLScript("SetProfilePictureOfUser");
         }
 
         /// <inheritdoc />

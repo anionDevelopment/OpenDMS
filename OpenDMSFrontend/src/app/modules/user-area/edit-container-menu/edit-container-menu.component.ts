@@ -4,6 +4,7 @@ import { StorageService } from '../../../services/storage.service';
 import { MatDialog } from '@angular/material/dialog';
 import { EditContainerDialogComponent } from '../edit-container-dialog/edit-container-dialog.component';
 import { ConfirmationDialogComponent } from '../confirmation-dialog/confirmation-dialog.component';
+import { DocumentUploadService } from '../../../services/document-upload.service';
 
 @Component({
   selector: 'app-edit-container-menu',
@@ -38,25 +39,15 @@ export class EditContainerMenuComponent {
   containerTitleChanged: EventEmitter<string> = new EventEmitter<string>();
 
   readonly dialog = inject(MatDialog);
-  constructor(private storageService: StorageService, private openDMSBackendService: OpenDMSBackendService) {
+  constructor(private storageService: StorageService, private openDMSBackendService: OpenDMSBackendService, private documentUploadService: DocumentUploadService) {
   }
 
   addDocument(event: Event): void {
     //the event comes from a file-input, so its target carries the chosen files.
-    const blob: File = (event.target as HTMLInputElement).files![0];
-    const reader = new FileReader()
-    reader.onload = () => {
-      const blobAsBaseString = (reader.result! as string).split(',')[1];
-      this.openDMSBackendService.aPIV4OpenDMSBackendAddDocumentContainerIdPost(this.containerId!, this.storageService.getAccessToken(), blob.name, blob.name, [], '"' + blobAsBaseString + '"').subscribe((newDocumentId) => {
-        this.openDMSBackendService.aPIV4OpenDMSBackendGetDocumentPreviewGet(this.storageService.getAccessToken(), newDocumentId).subscribe(newDocument => {
-          this.documentAdded.next(newDocument);
-        });
-      });
-    }
-    reader.onerror = (error) => {
-      console.error(error);
-    }
-    reader.readAsDataURL(blob);
+    const file: File = (event.target as HTMLInputElement).files![0];
+    this.documentUploadService.uploadDocument(this.containerId!, file).subscribe(newDocument => {
+      this.documentAdded.next(newDocument);
+    });
   }
 
   addFolder(): void {

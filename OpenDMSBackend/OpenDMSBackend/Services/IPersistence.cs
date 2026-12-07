@@ -168,17 +168,48 @@ namespace OpenDMSBackend.Core.Services
         /// <param name="value">The value to store.</param>
         public void SetSetting(string key, string value);
 
-        /// <summary>Returns the value of the setting with the given key which belongs to the given user, or <see langword="null"/> if the user did not set it.</summary>
-        /// <param name="userId">The id of the user the setting belongs to.</param>
-        /// <param name="key">The key of the setting.</param>
-        /// <returns>The stored value, or <see langword="null"/> if the user has no value for the key.</returns>
-        public string? GetUserSetting(string userId, string key);
+        /// <summary>Returns the color-scheme which the given user chose, or <see langword="null"/> if the user did not choose one.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The stored color-scheme, or <see langword="null"/> if the user has none.</returns>
+        public string? GetThemeOfUser(string userId);
 
-        /// <summary>Stores (inserts or updates) the value of the setting with the given key for the given user.</summary>
-        /// <param name="userId">The id of the user the setting belongs to.</param>
-        /// <param name="key">The key of the setting.</param>
-        /// <param name="value">The value to store.</param>
-        public void SetUserSetting(string userId, string key, string value);
+        /// <summary>Stores (inserts or updates) the color-scheme of the given user.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="theme">The color-scheme to store. Only "system", "light" and "dark" can be stored.</param>
+        public void SetThemeOfUser(string userId, string theme);
+
+        /// <summary>Returns the format in which the given user wants timestamps to be shown, or <see langword="null"/> if the user did not choose one.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The stored time-format, or <see langword="null"/> if the user has none.</returns>
+        public TimeFormat? GetTimeFormatOfUser(string userId);
+
+        /// <summary>Stores (inserts or updates) the format in which the given user wants timestamps to be shown.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="timeFormat">The time-format to store.</param>
+        public void SetTimeFormatOfUser(string userId, TimeFormat timeFormat);
+
+        /// <summary>Returns the id of the container which the given user chose as default-target for new documents, or <see langword="null"/> if the user has none.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The id of the default-container, or <see langword="null"/> if the user has none.</returns>
+        public string? GetDefaultContainerOfUser(string userId);
+
+        /// <summary>Stores (inserts or updates) the container which is the default-target for new documents of the given user. A user has at most one default-container, so a former one is replaced.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="containerId">The id of the storage-location or folder.</param>
+        public void SetDefaultContainerOfUser(string userId, string containerId);
+
+        /// <summary>Removes the default-container of the given user. Does nothing if the user has none.</summary>
+        /// <param name="userId">The id of the user.</param>
+        public void RemoveDefaultContainerOfUser(string userId);
+
+        /// <summary>Returns the stored profile-picture of the given user, or <see langword="null"/> if the profile-picture-provider was never asked for it.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The stored entry (which may state that the provider had no picture), or <see langword="null"/> if there is none.</returns>
+        public ProfilePicture? GetProfilePictureOfUser(string userId);
+
+        /// <summary>Stores (inserts or updates) the profile-picture of a user.</summary>
+        /// <param name="profilePicture">The entry to store.</param>
+        public void SetProfilePictureOfUser(ProfilePicture profilePicture);
 
         /// <summary>Adds an entry to the <c>DocumentVersion</c>-table which assigns a version (a <c>Documents</c>-row) to a logical document.</summary>
         /// <param name="versionEntry">The version-entry to add.</param>

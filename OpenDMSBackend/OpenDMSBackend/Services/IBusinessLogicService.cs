@@ -77,6 +77,15 @@ namespace OpenDMSBackend.Core.Services
         /// <param name="enabled">Whether the automatic generation should be enabled.</param>
         public void SetAutoGenerateAISummary(string requesterUserId, bool enabled);
 
+        /// <summary>Returns whether somebody without an account is allowed to register one.</summary>
+        /// <returns><see langword="true"/> if self-registration is enabled. As long as no administrator decided about it, this is the value of <c>RegistrationIsEnabled</c> of the configuration-file.</returns>
+        public bool GetSelfRegistrationIsEnabled();
+
+        /// <summary>Enables or disables that somebody without an account is allowed to register one. Only administrators are allowed to change this.</summary>
+        /// <param name="requesterUserId">The id of the user requesting the operation.</param>
+        /// <param name="enabled">Whether self-registration should be enabled.</param>
+        public void SetSelfRegistrationIsEnabled(string requesterUserId, bool enabled);
+
         /// <summary>Returns the color-scheme the given user chose.</summary>
         /// <param name="userId">The id of the user.</param>
         /// <returns>"system", "light" or "dark". A user who did not choose a color-scheme yet gets "system", which follows the setting of the operating-system of that user.</returns>
@@ -86,6 +95,26 @@ namespace OpenDMSBackend.Core.Services
         /// <param name="userId">The id of the user.</param>
         /// <param name="theme">"system", "light" or "dark".</param>
         public void SetThemeOfUser(string userId, string theme);
+
+        /// <summary>Returns the format in which the given user wants timestamps to be shown.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The chosen time-format. A user who did not choose one gets <see cref="TimeFormat.Iso8601"/>.</returns>
+        public TimeFormat GetTimeFormatOfUser(string userId);
+
+        /// <summary>Sets the format in which the given user wants timestamps to be shown.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="timeFormat">The name of a value of <see cref="TimeFormat"/>: "Iso8601", "American" or "European".</param>
+        public void SetTimeFormatOfUser(string userId, string timeFormat);
+
+        /// <summary>Returns the container which the given user chose as default-target for new documents.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The id of the storage-location or folder, or <see langword="null"/> if the user has no default-container, or if the chosen one does not exist anymore or may not be changed by the user anymore.</returns>
+        public string? GetDefaultContainerOfUser(string userId);
+
+        /// <summary>Sets the container which is the default-target for new documents of the given user. A user has at most one default-container.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="containerId">The id of a storage-location or folder which the user is allowed to change, or <see langword="null"/> to remove the default-container.</param>
+        public void SetDefaultContainerOfUser(string userId, string? containerId);
         #endregion
 
         #region Storage

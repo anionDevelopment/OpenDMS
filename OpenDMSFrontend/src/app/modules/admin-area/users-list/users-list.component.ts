@@ -24,7 +24,8 @@ export class UsersListComponent {
   }
 
   userHasRole(user: UserOverviewDTO, role: string): boolean {
-    return (user.roles ?? new Set<string>()).has(role);
+    //the backend delivers the roles as a list, even though the generated type declares a set (the api-specification marks the list as one with unique items).
+    return new Set<string>(user.roles ?? []).has(role);
   }
 
   onRoleToggled(user: UserOverviewDTO, role: string, checked: boolean): void {

@@ -10,6 +10,44 @@
       <!-- The label of the control itself stays empty because the description is already shown left of it. -->
       <ngx-culture-selector [cultures]="cultures" [selectedCulture]="selectedCulture" label="" (cultureSelected)="cultureSelected($event)"></ngx-culture-selector>
     </div>
+    <div class="setting">
+      <span class="setting-label" i18n="@@user.settings.timeformat">Time format</span>
+      <!-- No space is reserved below the control for a hint or an error, because it never shows one. -->
+      <mat-form-field subscriptSizing="dynamic">
+        <mat-select class="time-format-selection" [value]="preferences.timeFormat" (selectionChange)="timeFormatSelected($event.value)" aria-label="Time format" i18n-aria-label="@@user.settings.timeformat">
+          <mat-option value="Iso8601">
+            <span i18n="@@time_format_iso8601">ISO 8601</span>
+            &ngsp;(
+            <app-timestamp [timestamp]="exampleTimestamp" timeFormat="Iso8601"></app-timestamp>
+            )
+          </mat-option>
+          <mat-option value="American">
+            <span i18n="@@time_format_american">American</span>
+            &ngsp;(
+            <app-timestamp [timestamp]="exampleTimestamp" timeFormat="American"></app-timestamp>
+            )
+          </mat-option>
+          <mat-option value="European">
+            <span i18n="@@time_format_european">European</span>
+            &ngsp;(
+            <app-timestamp [timestamp]="exampleTimestamp" timeFormat="European"></app-timestamp>
+            )
+          </mat-option>
+        </mat-select>
+      </mat-form-field>
+    </div>
+    <div class="setting">
+      <span class="setting-label" i18n="@@user.settings.defaultcontainer">Default folder for new documents</span>
+      <!-- No space is reserved below the control for a hint or an error, because it never shows one. -->
+      <mat-form-field subscriptSizing="dynamic">
+        <mat-select class="default-container-selection" [value]="preferences.defaultContainerId" (selectionChange)="defaultContainerSelected($event.value)" aria-label="Default folder for new documents" i18n-aria-label="@@user.settings.defaultcontainer">
+          <mat-option [value]="null" i18n="@@user.settings.defaultcontainer.none">None</mat-option>
+          @for (containerOption of containerOptions; track containerOption.id) {
+          <mat-option [value]="containerOption.id">{{containerOption.path.join(' / ')}}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+    </div>
     <app-tag-management scope="own"></app-tag-management>
   </app-user-area-container>
 </app-frame-work>

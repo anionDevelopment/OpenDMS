@@ -17,6 +17,22 @@
         <source>Admin dashboard</source>
       </segment>
     </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment>
+        <source>Self-registration is enabled</source>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment>
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+      </segment>
+    </unit>
     <unit id="settings">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
@@ -50,12 +66,28 @@
         <source>Users</source>
       </segment>
     </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment>
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+      </segment>
+    </unit>
     <unit id="users_col_name">
       <notes>
-        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:7,8</note>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:8,9</note>
       </notes>
       <segment>
         <source>Name</source>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment>
+        <source>Groups</source>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -381,6 +413,7 @@
     <unit id="document_tag_unassign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
       </notes>
       <segment>
         <source>Remove tag from document</source>
@@ -442,9 +475,20 @@
         <source>Latest documents</source>
       </segment>
     </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7</note>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+      </notes>
+      <segment>
+        <source>Upload document</source>
+      </segment>
+    </unit>
     <unit id="tab_all_documents">
       <notes>
-        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7,8</note>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:14,15</note>
       </notes>
       <segment>
         <source>All documents</source>
@@ -452,7 +496,7 @@
     </unit>
     <unit id="tab_search">
       <notes>
-        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:11</note>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:18</note>
       </notes>
       <segment>
         <source>Search</source>
@@ -495,22 +539,17 @@
     <unit id="add_folder">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
       </notes>
       <segment>
         <source>Add folder</source>
       </segment>
     </unit>
-    <unit id="upload_document">
-      <notes>
-        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
-      </notes>
-      <segment>
-        <source>Upload document</source>
-      </segment>
-    </unit>
     <unit id="edit">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
       <segment>
@@ -520,6 +559,8 @@
     <unit id="delete">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
       </notes>
       <segment>
@@ -545,6 +586,7 @@
     <unit id="view_document">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
       </notes>
       <segment>
         <source>View document</source>
@@ -553,6 +595,7 @@
     <unit id="download">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
       </notes>
       <segment>
         <source>Download</source>
@@ -560,6 +603,7 @@
     </unit>
     <unit id="add_storage_location">
       <notes>
+        <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
       </notes>
       <segment>
@@ -610,6 +654,7 @@
     <unit id="metadata_field_rename">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
       <segment>
         <source>Rename metadata-field</source>
@@ -617,6 +662,7 @@
     </unit>
     <unit id="metadata_field_remove">
       <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
       </notes>
       <segment>
@@ -687,6 +733,15 @@
         <source>Search term</source>
       </segment>
     </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment>
+        <source>Search</source>
+      </segment>
+    </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
@@ -755,6 +810,7 @@
     <unit id="tag_management_change">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
       <segment>
         <source>Change tag</source>
@@ -762,6 +818,7 @@
     </unit>
     <unit id="tag_management_delete">
       <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
       <segment>
@@ -802,8 +859,8 @@
     </unit>
     <unit id="hello_user">
       <notes>
-        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:4,5</note>
-        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,7</note>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:4,6</note>
+        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,8</note>
       </notes>
       <segment>
         <source>Hello</source>
@@ -811,7 +868,7 @@
     </unit>
     <unit id="logout">
       <notes>
-        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:9,10</note>
+        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:10,11</note>
       </notes>
       <segment>
         <source>Logout</source>
@@ -831,6 +888,56 @@
       </notes>
       <segment>
         <source>Language</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,15</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:17</note>
+      </notes>
+      <segment>
+        <source>Time format</source>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:19</note>
+      </notes>
+      <segment>
+        <source>ISO 8601</source>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:22</note>
+      </notes>
+      <segment>
+        <source>American</source>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:25</note>
+      </notes>
+      <segment>
+        <source>European</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:31,32</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:34</note>
+      </notes>
+      <segment>
+        <source>Default folder for new documents</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:35,36</note>
+      </notes>
+      <segment>
+        <source>None</source>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -899,7 +1006,7 @@
     </unit>
     <unit id="doc_metadata_version_date_label">
       <notes>
-        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,28</note>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,29</note>
       </notes>
       <segment>
         <source>Version-date:</source>
@@ -907,7 +1014,7 @@
     </unit>
     <unit id="doc_ai_summary_heading">
       <notes>
-        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:35,37</note>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:39,41</note>
       </notes>
       <segment>
         <source>AI-summary:</source>
@@ -915,7 +1022,7 @@
     </unit>
     <unit id="doc_ai_summary_generate_button">
       <notes>
-        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:44,45</note>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:48,49</note>
       </notes>
       <segment>
         <source>Generate AI-summary</source>
@@ -923,7 +1030,7 @@
     </unit>
     <unit id="doc_ai_summary_generating_label">
       <notes>
-        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,50</note>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:50,54</note>
       </notes>
       <segment>
         <source>Generating AI-summary…</source>

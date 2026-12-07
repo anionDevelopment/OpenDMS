@@ -7,6 +7,7 @@ api/api.ts
 api/maintenanceRoutes.service.ts
 api/oIDC.service.ts
 api/openDMSBackend.service.ts
+api/profilePicture.service.ts
 api/user.service.ts
 configuration.ts
 encoder.ts
@@ -24,6 +25,7 @@ model/oIDCCallbackRequestDTO.ts
 model/oIDCInitiationDTO.ts
 model/oIDCProviderDTO.ts
 model/problemDetails.ts
+model/profilePictureDTO.ts
 model/retentionDatesDTO.ts
 model/storageLocationDTO.ts
 model/stringValueDTO.ts
@@ -32,6 +34,7 @@ model/tagDTO.ts
 model/tagUpdateDTO.ts
 model/userInformationDTO.ts
 model/userOverviewDTO.ts
+model/userPreferencesDTO.ts
 param.ts
 provide-api.ts
 variables.ts

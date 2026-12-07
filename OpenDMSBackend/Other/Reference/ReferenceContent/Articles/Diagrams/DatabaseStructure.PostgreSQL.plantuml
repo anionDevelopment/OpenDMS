@@ -121,11 +121,30 @@ entity "Tags" {
   OwnerUserId : character varying
 }
 
-entity "UserSettings" {
-  * Key : character varying <<PK>>
+entity "UserProfilePictures" {
   * UserId : character varying <<PK>>
   --
-  Value : text <<NOT NULL>>
+  LastRetrievalMoment : timestamp without time zone <<NOT NULL>>
+  MimeType : character varying
+  PictureAsBase64 : text
+}
+
+entity "UserSettingsDefaultContainer" {
+  * UserId : character varying <<PK>>
+  --
+  ContainerId : character varying <<NOT NULL>>
+}
+
+entity "UserSettingsTheme" {
+  * UserId : character varying <<PK>>
+  --
+  Theme : character varying <<NOT NULL>>
+}
+
+entity "UserSettingsTimeFormat" {
+  * UserId : character varying <<PK>>
+  --
+  TimeFormat : character varying <<NOT NULL>>
 }
 
 entity "User_Roles" {
@@ -155,6 +174,9 @@ entity "Users" {
 "RefreshToken" }o--|| "Users" : UserId
 "Role_InheritedRoles" }o--|| "Roles" : InheritedRoleId
 "Role_InheritedRoles" }o--|| "Roles" : RoleId
+"UserProfilePictures" }o--|| "Users" : UserId
+"UserSettingsDefaultContainer" }o--|| "Users" : UserId
+"UserSettingsTimeFormat" }o--|| "Users" : UserId
 "User_Roles" }o--|| "Roles" : RoleId
 "User_Roles" }o--|| "Users" : UserId
 @enduml

@@ -21,7 +21,10 @@ namespace OpenDMSBackend.Core.Services
         private readonly IDictionary<string/*storagelocation-id*/, ISet<string>/*user-ids*/> _StorageLocationViewGrants;
         private readonly IDictionary<string/*storagelocation-id*/, ISet<string>/*user-ids*/> _StorageLocationEditGrants;
         private readonly IDictionary<string/*key*/, string/*value*/> _Settings;
-        private readonly IDictionary<(string/*userid*/, string/*key*/), string/*value*/> _UserSettings;
+        private readonly IDictionary<string/*userid*/, string/*theme*/> _ThemesOfUsers;
+        private readonly IDictionary<string/*userid*/, TimeFormat> _TimeFormatsOfUsers;
+        private readonly IDictionary<string/*userid*/, string/*containerid*/> _DefaultContainersOfUsers;
+        private readonly IDictionary<string/*userid*/, ProfilePicture> _ProfilePicturesOfUsers;
         private readonly IDictionary<string/*field-definition-id*/, MetadataFieldDefinition> _MetadataFieldDefinitions;
         private readonly IList<DocumentVersionEntry> _DocumentVersions;
         private readonly IIdGenerator<ulong> _IdGenerator;
@@ -44,7 +47,10 @@ namespace OpenDMSBackend.Core.Services
             this._StorageLocationViewGrants = new Dictionary<string, ISet<string>>();
             this._StorageLocationEditGrants = new Dictionary<string, ISet<string>>();
             this._Settings = new Dictionary<string, string>();
-            this._UserSettings = new Dictionary<(string, string), string>();
+            this._ThemesOfUsers = new Dictionary<string, string>();
+            this._TimeFormatsOfUsers = new Dictionary<string, TimeFormat>();
+            this._DefaultContainersOfUsers = new Dictionary<string, string>();
+            this._ProfilePicturesOfUsers = new Dictionary<string, ProfilePicture>();
             this._MetadataFieldDefinitions = new Dictionary<string, MetadataFieldDefinition>();
             this._DocumentVersions = new List<DocumentVersionEntry>();
             this._Tags = new Dictionary<string, Tag>();
@@ -70,7 +76,10 @@ namespace OpenDMSBackend.Core.Services
             this._StorageLocationViewGrants.Clear();
             this._StorageLocationEditGrants.Clear();
             this._Settings.Clear();
-            this._UserSettings.Clear();
+            this._ThemesOfUsers.Clear();
+            this._TimeFormatsOfUsers.Clear();
+            this._DefaultContainersOfUsers.Clear();
+            this._ProfilePicturesOfUsers.Clear();
             this._MetadataFieldDefinitions.Clear();
             this._DocumentVersions.Clear();
             this._Tags.Clear();
@@ -794,20 +803,83 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public string? GetUserSetting(string userId, string key)
+        public string? GetThemeOfUser(string userId)
         {
             lock (_Lock)
             {
-                return this._UserSettings.TryGetValue((userId, key), out string? value) ? value : null;
+                return this._ThemesOfUsers.TryGetValue(userId, out string? theme) ? theme : null;
             }
         }
 
         /// <inheritdoc />
-        public void SetUserSetting(string userId, string key, string value)
+        public void SetThemeOfUser(string userId, string theme)
         {
             lock (_Lock)
             {
-                this._UserSettings[(userId, key)] = value;
+                this._ThemesOfUsers[userId] = theme;
+            }
+        }
+
+        /// <inheritdoc />
+        public TimeFormat? GetTimeFormatOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                return this._TimeFormatsOfUsers.TryGetValue(userId, out TimeFormat timeFormat) ? timeFormat : null;
+            }
+        }
+
+        /// <inheritdoc />
+        public void SetTimeFormatOfUser(string userId, TimeFormat timeFormat)
+        {
+            lock (_Lock)
+            {
+                this._TimeFormatsOfUsers[userId] = timeFormat;
+            }
+        }
+
+        /// <inheritdoc />
+        public string? GetDefaultContainerOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                return this._DefaultContainersOfUsers.TryGetValue(userId, out string? containerId) ? containerId : null;
+            }
+        }
+
+        /// <inheritdoc />
+        public void SetDefaultContainerOfUser(string userId, string containerId)
+        {
+            lock (_Lock)
+            {
+                this._DefaultContainersOfUsers[userId] = containerId;
+            }
+        }
+
+        /// <inheritdoc />
+        public ProfilePicture? GetProfilePictureOfUser(string userId)
+        {
+            lock (this._ProfilePicturesOfUsers)
+            {
+                return this._ProfilePicturesOfUsers.TryGetValue(userId, out ProfilePicture? profilePicture) ? profilePicture : null;
+            }
+        }
+
+        /// <inheritdoc />
+        public void SetProfilePictureOfUser(ProfilePicture profilePicture)
+        {
+            lock (this._ProfilePicturesOfUsers)
+            {
+                this._ProfilePicturesOfUsers[profilePicture.UserId] = profilePicture;
+            }
+        }
+
+        /// <inheritdoc />
+        public void RemoveDefaultContainerOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._DefaultContainersOfUsers.Remove(userId);
             }
         }
 

@@ -1,10 +1,14 @@
 <app-frame-work>
   <app-admin-area-container>
     <h2 i18n="@@users">Users</h2>
+    <p i18n="@@users_description">Every user is listed. A checked box means that the user is a member of that group.</p>
     <table class="users-table">
       <thead>
         <tr>
-          <th i18n="@@users_col_name">Name</th>
+          <th rowspan="2" i18n="@@users_col_name">Name</th>
+          <th class="groups-header" [attr.colspan]="allRoles.length" i18n="@@users_col_groups">Groups</th>
+        </tr>
+        <tr>
           @for (role of allRoles; track role) {
           <th>{{role}}</th>
           }

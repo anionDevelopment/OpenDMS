@@ -19,6 +19,24 @@
         <target>Admin dashboard</target>
       </segment>
     </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Self-registration is enabled</source>
+        <target>Selvregistrering er aktivert</target>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+        <target>Bruk profilbildene til brukerne fra Gravatar når det er tilgjengelig</target>
+      </segment>
+    </unit>
     <unit id="settings">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
@@ -56,6 +74,15 @@
         <target>brukere</target>
       </segment>
     </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+        <target>Hver bruker er oppført. En avmerkingsboks betyr at brukeren er medlem av den gruppen.</target>
+      </segment>
+    </unit>
     <unit id="users_col_name">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:7,8</note>
@@ -63,6 +90,15 @@
       <segment state="translated">
         <source>Name</source>
         <target>Navn</target>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Groups</source>
+        <target>Grupper</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -132,48 +168,54 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:25,26</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Login with</source>
+        <target>Logg inn med</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:35,37</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Login with selected provider</source>
+        <target>Logg inn hos valgt leverandør</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Completing login, please wait...</source>
+        <target>Komplet innlogging, vennligst vent...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
+        <target>Mangler OIDC-tilbakekallingsparametre.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
+        <target>Ugyldig OIDC-tilstand. Vennligst prøv å logge inn igjen.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
+        <target>Innlogging mislyktes. Prøv igjen.</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -225,48 +267,54 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Metadata</source>
+        <target>Metadata</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
+        <target>Ingen spesialiserte metadatafelt er definert for lagringsplasseringen av dette dokumentet.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Not set</source>
+        <target>Ikke satt</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,16</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Yes</source>
+        <target>Ja</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:16,18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>No</source>
+        <target>Nei</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:27,30</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
+        <target>Metadata i dette dokumentet kan ikke endres.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -291,48 +339,54 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Retention</source>
+        <target>Oppbevaring</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
+        <target>Så lenge dokumentet ikke må slettes i fremtiden, kan dokumentet ikke slettes. Når datoen den må slettes, slettes den automatisk.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must not be deleted before</source>
+        <target>Må ikke slettes før</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must be deleted after</source>
+        <target>Må slettes etter</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save retention</source>
+        <target>Lagre oppbevaring</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
+        <target>Oppbevaring av dette dokumentet kan ikke endres.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -393,72 +447,81 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Tags</source>
+        <target>Tags</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
+        <target>Ingen etiketter er tildelt dette dokumentet ennå.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Remove tag from document</source>
+        <target>Fjern merket fra dokumentet</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:20,21</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Existing tag</source>
+        <target>Eksisterende tag</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:27,29</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Assign tag</source>
+        <target>Tildel merket</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:31,32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>New tag</source>
+        <target>Ny tagg</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:35,36</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color</source>
+        <target>Farge</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:44,46</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Create and assign</source>
+        <target>Opprette og tildele</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:47,50</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
+        <target>Merkene i dette dokumentet kunne ikke endres.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -468,6 +531,15 @@
       <segment state="translated">
         <source>Latest documents</source>
         <target>Siste dokumenter</target>
+      </segment>
+    </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:5</note>
+      </notes>
+      <segment state="translated">
+        <source>Upload document</source>
+        <target>Last opp dokument</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -531,15 +603,6 @@
       <segment state="translated">
         <source>Add folder</source>
         <target>Legg til mappe</target>
-      </segment>
-    </unit>
-    <unit id="upload_document">
-      <notes>
-        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:5</note>
-      </notes>
-      <segment state="translated">
-        <source>Upload document</source>
-        <target>Last opp dokument</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -638,24 +701,27 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save name</source>
+        <target>Lagre navn</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>Avbryt</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Rename metadata-field</source>
+        <target>Endre navn på metadatafelt</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -698,16 +764,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Number</source>
+        <target>Antall</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Date and time</source>
+        <target>Dato og klokkeslett</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -737,28 +805,41 @@
         <target>Søkeord</target>
       </segment>
     </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>Søk</target>
+      </segment>
+    </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Tags</source>
+        <target>Tags</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>There are no tags yet.</source>
+        <target>Det er ingen etiketter ennå.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Name</source>
+        <target>Navn</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -766,80 +847,90 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color</source>
+        <target>Farge</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save tag</source>
+        <target>Lagre etikett</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>Avbryt</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>global</source>
+        <target>global</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>own</source>
+        <target>egen</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Change tag</source>
+        <target>Endre etikett</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Delete tag</source>
+        <target>Slett tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>New tag</source>
+        <target>Ny tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Create tag</source>
+        <target>Lag tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The tag could not be changed.</source>
+        <target>Merken kan ikke endres.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -874,16 +965,74 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color scheme</source>
+        <target>Fargeskjema</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Language</source>
+        <target>Språk</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
+      </notes>
+      <segment state="translated">
+        <source>Time format</source>
+        <target>Tidsformat</target>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
+      </notes>
+      <segment state="translated">
+        <source>ISO 8601</source>
+        <target>ISO 8601</target>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
+      </notes>
+      <segment state="translated">
+        <source>American</source>
+        <target>Amerikansk</target>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
+      </notes>
+      <segment state="translated">
+        <source>European</source>
+        <target>Europeisk</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
+      </notes>
+      <segment state="translated">
+        <source>Default folder for new documents</source>
+        <target>Standard mappe for nye dokumenter</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>None</source>
+        <target>Ingen</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
