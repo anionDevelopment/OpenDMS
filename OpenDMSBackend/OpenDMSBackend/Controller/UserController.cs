@@ -173,6 +173,17 @@ namespace OpenDMSBackend.Core.Controller
             return this.Ok();
         }
 
+        /// <summary>Returns the figures which the dashboard shows to the currently authenticated user about what they can access.</summary>
+        /// <returns>A <see cref="UserStatisticsDTO"/> with the amount of documents and of storage-locations the user is allowed to view and the amount of storage-locations the user is an owner of.</returns>
+        [Authenticate]
+        [HttpGet]
+        [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(UserStatisticsDTO))]
+        [Route(nameof(GetUserStatistics))]
+        public IActionResult GetUserStatistics()
+        {
+            return this.Ok(this._BusinessLogicService.GetStatisticsOfUser(this.GetUser().Id));
+        }
+
         /// <summary>Returns the preferences which the currently authenticated user chose for themselves.</summary>
         /// <returns>A <see cref="UserPreferencesDTO"/>. A user who did not choose a time-format gets "Iso8601"; a user without a default-container for new documents gets none.</returns>
         [Authenticate]

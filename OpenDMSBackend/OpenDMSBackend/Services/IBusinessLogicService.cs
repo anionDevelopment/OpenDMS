@@ -62,6 +62,11 @@ namespace OpenDMSBackend.Core.Services
         /// </remarks>
         public bool UserIsAllowedToEditContent(string userId, string contentId);
         IEnumerable<DocumentPreview> GetLatestDocuments(string requesterUserId);
+
+        /// <summary>Returns the figures which the dashboard shows to a user about what they can access.</summary>
+        /// <param name="userId">The id of the user the figures are about.</param>
+        /// <returns>The amount of documents and of storage-locations the user is allowed to view, and the amount of storage-locations the user is an owner of.</returns>
+        UserStatisticsDTO GetStatisticsOfUser(string userId);
         public DocumentPreview GetDocumentPreview(string requesterUserId, string documentId);
         /// <summary>Generates the short and the long AI-summary of the specified document and stores them.</summary>
         /// <param name="requesterUserId">The id of the user requesting the operation.</param>

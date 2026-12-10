@@ -477,6 +477,21 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public UserStatisticsDTO GetStatisticsOfUser(string userId)
+        {
+            //a deleted document (soft- or hard-deleted) and an outdated version are not counted. this is the same filter the latest-documents-list and the search apply.
+            int amountOfAccessibleDocuments = this._Persistence
+                .GetAllDocumentIds()
+                .Where(documentId => this.UserIsAllowedToViewContent(userId, documentId))
+                .Select(documentId => this.GetDocumentPreview(userId, documentId))
+                .Count(document => document.IsLatestVersion && !document.IsHardDeleted && !document.IsSoftDeleted);
+            List<string> storageLocationIds = this._Persistence.GetAllStorageLocationIds().ToList();
+            int amountOfAccessibleStorageLocations = storageLocationIds.Count(storageLocationId => this.UserIsAllowedToViewStorageLocation(userId, storageLocationId));
+            int amountOfOwnedStorageLocations = storageLocationIds.Count(storageLocationId => this._Persistence.UserIsOwnerOfStorageLocation(userId, storageLocationId));
+            return new UserStatisticsDTO(amountOfAccessibleDocuments, amountOfAccessibleStorageLocations, amountOfOwnedStorageLocations);
+        }
+
+        /// <inheritdoc />
         public void UpdateDocumentTitle(string requesterUserId, string documentId, string newTitle)
         {
             lock (_LockObject)

@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.4",
   "info": {
-    "title": "OpenDMSBackend v4.0.7 API documentation",
+    "title": "OpenDMSBackend v4.0.8 API documentation",
     "description": "OpenDMSBackend is the backend of OpenDMS.",
-    "version": "v4.0.7"
+    "version": "v4.0.8"
   },
   "paths": {
     "/API/Other/Maintenance/AvailabilityCheck": {
@@ -2972,6 +2972,47 @@
         }
       }
     },
+    "/API/v4/UserController/GetUserStatistics": {
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Returns the figures which the dashboard shows to the currently authenticated user about what they can access.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserStatisticsDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserStatisticsDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserStatisticsDTO"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/API/v4/UserController/GetUserPreferences": {
       "get": {
         "tags": [
@@ -3798,6 +3839,28 @@
         },
         "additionalProperties": false,
         "description": "Data transfer object for the preferences which a user chose for themselves."
+      },
+      "UserStatisticsDTO": {
+        "type": "object",
+        "properties": {
+          "amountOfAccessibleDocuments": {
+            "type": "integer",
+            "description": "The amount of documents the user is allowed to view. Deleted documents and outdated versions are not counted.",
+            "format": "int32"
+          },
+          "amountOfAccessibleStorageLocations": {
+            "type": "integer",
+            "description": "The amount of storage-locations the user is allowed to view.",
+            "format": "int32"
+          },
+          "amountOfOwnedStorageLocations": {
+            "type": "integer",
+            "description": "The amount of storage-locations the user is an owner of.",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for the figures which the dashboard shows to a user about what they can access."
       }
     }
   },

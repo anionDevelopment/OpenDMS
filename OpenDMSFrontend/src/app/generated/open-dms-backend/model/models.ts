@@ -19,3 +19,4 @@ export * from './tagUpdateDTO';
 export * from './userInformationDTO';
 export * from './userOverviewDTO';
 export * from './userPreferencesDTO';
+export * from './userStatisticsDTO';

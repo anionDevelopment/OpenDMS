@@ -474,10 +474,29 @@ components:
           nullable: true
           type: string
       type: object
+    UserStatisticsDTO:
+      additionalProperties: false
+      description: Data transfer object for the figures which the dashboard shows
+        to a user about what they can access.
+      properties:
+        amountOfAccessibleDocuments:
+          description: The amount of documents the user is allowed to view. Deleted
+            documents and outdated versions are not counted.
+          format: int32
+          type: integer
+        amountOfAccessibleStorageLocations:
+          description: The amount of storage-locations the user is allowed to view.
+          format: int32
+          type: integer
+        amountOfOwnedStorageLocations:
+          description: The amount of storage-locations the user is an owner of.
+          format: int32
+          type: integer
+      type: object
 info:
   description: OpenDMSBackend is the backend of OpenDMS.
-  title: OpenDMSBackend v4.0.7 API documentation
-  version: v4.0.7
+  title: OpenDMSBackend v4.0.8 API documentation
+  version: v4.0.8
 openapi: 3.0.4
 paths:
   /API/Other/Maintenance/AvailabilityCheck:
@@ -2329,6 +2348,32 @@ paths:
           description: OK
       summary: Returns the preferences which the currently authenticated user chose
         for themselves.
+      tags:
+      - User
+  /API/v4/UserController/GetUserStatistics:
+    get:
+      parameters:
+      - description: Access Token
+        in: header
+        name: X-AccessToken
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserStatisticsDTO'
+            text/json:
+              schema:
+                $ref: '#/components/schemas/UserStatisticsDTO'
+            text/plain:
+              schema:
+                $ref: '#/components/schemas/UserStatisticsDTO'
+          description: OK
+      summary: Returns the figures which the dashboard shows to the currently authenticated
+        user about what they can access.
       tags:
       - User
   /API/v4/UserController/Login:

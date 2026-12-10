@@ -102,6 +102,10 @@
               {
                 "glob": "**/*",
                 "input": "public"
+              },
+              {
+                "glob": "OpenDMSLogo.*",
+                "input": "Other/Resources/Logo"
               }
             ],
             "styles": [

@@ -35,6 +35,7 @@ model/tagUpdateDTO.ts
 model/userInformationDTO.ts
 model/userOverviewDTO.ts
 model/userPreferencesDTO.ts
+model/userStatisticsDTO.ts
 param.ts
 provide-api.ts
 variables.ts
