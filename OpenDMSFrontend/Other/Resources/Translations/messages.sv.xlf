@@ -14,7 +14,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Admin dashboard</source>
         <target>Admin Dashboard</target>
       </segment>
@@ -222,7 +222,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Delete</source>
         <target>Delete</target>
       </segment>
@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -564,7 +564,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Edit container</source>
         <target>Edit container</target>
       </segment>
@@ -582,7 +582,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Abort</source>
         <target>Abort</target>
       </segment>
@@ -610,7 +610,7 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:9</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Edit</source>
         <target>Edit</target>
       </segment>
@@ -620,7 +620,7 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:15</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:13</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Delete</source>
         <target>Delete</target>
       </segment>
@@ -901,7 +901,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Delete tag</source>
         <target>Delete tag</target>
       </segment>
@@ -971,7 +971,7 @@
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:7,8</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Hello</source>
         <target>Hello</target>
       </segment>
@@ -980,7 +980,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:8,9</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Logout</source>
         <target>Logout</target>
       </segment>
@@ -1008,7 +1008,7 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Time format</source>
         <target>Time format</target>
       </segment>
@@ -1099,7 +1099,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:8,9</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Filename:</source>
         <target>Filenam:</target>
       </segment>
@@ -1144,7 +1144,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:35,37</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>AI-summary:</source>
         <target>AI-summary:</target>
       </segment>

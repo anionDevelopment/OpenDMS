@@ -42,7 +42,7 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>settings</source>
         <target>settings</target>
       </segment>
@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:15,16</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -1083,7 +1083,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,11</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>ID:</source>
         <target>ID:</target>
       </segment>

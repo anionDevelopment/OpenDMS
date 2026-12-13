@@ -123,7 +123,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Site not found</source>
         <target>NAME OF TRANSLATORS</target>
       </segment>
@@ -186,7 +186,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Completing login, please wait...</source>
         <target>@ info: whatsthis.</target>
       </segment>
@@ -276,7 +276,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
         <target>@ info: tooltip.</target>
       </segment>
@@ -519,7 +519,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:47,50</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>The tags of this document could not be changed.</source>
         <target>@ info: whatsthis.</target>
       </segment>
@@ -694,7 +694,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:24,25</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Field-name</source>
         <target>Field- name</target>
       </segment>
@@ -982,7 +982,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,7</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Logout</source>
         <target>Comment</target>
       </segment>
@@ -1047,7 +1047,7 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Default folder for new documents</source>
         <target>NAME OF TRANSLATORS</target>
       </segment>

@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -267,7 +267,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Metadata</source>
         <target>Metadata</target>
       </segment>
@@ -692,7 +692,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:21,22</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Field-name</source>
         <target>Field- name</target>
       </segment>
@@ -1135,7 +1135,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,28</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Version-date:</source>
         <target>Version- datum:</target>
       </segment>

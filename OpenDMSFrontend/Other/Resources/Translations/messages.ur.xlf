@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -582,7 +582,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Abort</source>
         <target>Abort</target>
       </segment>
@@ -1153,7 +1153,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:43,44</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Generate AI-summary</source>
         <target>Generate AI-sumary</target>
       </segment>
@@ -1162,7 +1162,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:44,46</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Generating AI-summary…</source>
         <target>General AI-Sumary ..</target>
       </segment>

@@ -393,7 +393,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Id</source>
         <target>Id</target>
       </segment>

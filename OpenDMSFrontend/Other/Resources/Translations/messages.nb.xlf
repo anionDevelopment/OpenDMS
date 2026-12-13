@@ -5,7 +5,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,5</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Admin-menu:</source>
         <target>Admin-menu:</target>
       </segment>
@@ -14,7 +14,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Admin dashboard</source>
         <target>Admin dashboard</target>
       </segment>
@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>

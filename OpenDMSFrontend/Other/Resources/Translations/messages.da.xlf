@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -656,7 +656,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:5</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Download</source>
         <target>Download</target>
       </segment>
@@ -980,7 +980,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:8,9</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Logout</source>
         <target>Logout</target>
       </segment>
@@ -1117,7 +1117,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:10,11</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Import-date:</source>
         <target>Import- date:</target>
       </segment>
@@ -1144,7 +1144,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:35,37</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>AI-summary:</source>
         <target>AI- summary:</target>
       </segment>

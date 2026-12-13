@@ -447,7 +447,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Tags</source>
         <target>Tags</target>
       </segment>
@@ -612,7 +612,7 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Edit</source>
         <target>Edit</target>
       </segment>
@@ -766,7 +766,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Number</source>
         <target>Number</target>
       </segment>
@@ -821,7 +821,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Tags</source>
         <target>Tags</target>
       </segment>

@@ -1028,7 +1028,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>American</source>
         <target>American</target>
       </segment>
@@ -1037,7 +1037,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>European</source>
         <target>European</target>
       </segment>

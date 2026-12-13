@@ -23,7 +23,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Self-registration is enabled</source>
         <target>Comment</target>
       </segment>
@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -1017,7 +1017,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>ISO 8601</source>
         <target>PAGE SIZE</target>
       </segment>

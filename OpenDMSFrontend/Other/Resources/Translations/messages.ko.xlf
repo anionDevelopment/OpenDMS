@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -1081,7 +1081,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,7</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>ID:</source>
         <target>ID:</target>
       </segment>
@@ -1144,7 +1144,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:35,37</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>AI-summary:</source>
         <target>AI-summary:</target>
       </segment>

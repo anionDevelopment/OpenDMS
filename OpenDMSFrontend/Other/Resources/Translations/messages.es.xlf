@@ -5,7 +5,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,5</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Admin-menu:</source>
         <target>Admin-menu:</target>
       </segment>
@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>document(s)</source>
         <target />
       </segment>
@@ -393,7 +393,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4,5</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Id</source>
         <target>Id</target>
       </segment>
@@ -483,7 +483,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:27,29</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Assign tag</source>
         <target>Assign tag</target>
       </segment>
@@ -719,7 +719,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Rename metadata-field</source>
         <target>Rename metadata-field</target>
       </segment>
@@ -728,7 +728,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:13</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Remove metadata-field</source>
         <target>Remove metadata-field</target>
       </segment>
@@ -1026,7 +1026,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>American</source>
         <target>American</target>
       </segment>
@@ -1081,7 +1081,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,7</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>ID:</source>
         <target>ID:</target>
       </segment>
@@ -1144,7 +1144,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:35,37</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>AI-summary:</source>
         <target>AI-summary:</target>
       </segment>

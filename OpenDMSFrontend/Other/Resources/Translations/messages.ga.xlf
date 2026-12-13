@@ -42,7 +42,7 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>settings</source>
         <target>irl - library</target>
       </segment>
@@ -330,7 +330,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>large preview</source>
         <target>more... more info</target>
       </segment>
@@ -583,7 +583,7 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>Abort</source>
         <target>Abort</target>
       </segment>
@@ -1146,7 +1146,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:34,35</note>
       </notes>
-      <segment state="translated">
+      <segment state="initial">
         <source>AI-summary:</source>
         <target>AI-summary:</target>
       </segment>
