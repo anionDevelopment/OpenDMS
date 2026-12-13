@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="bn">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -948,24 +948,27 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Documents you have access to</source>
+        <target>আপনার ব্যবহৃত ডকুমেন্টটি ব্যবহার করতে ইচ্ছুক</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Storage locations you have access to</source>
+        <target>সংরক্ষণ করার উদ্দেশ্যে চিহ্নিত অবস্থান</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Storage locations you own</source>
+        <target>অবস্থানের লেখা শুধুমাত্র আপনারই আছে</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1019,7 +1022,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>ISO 8601</source>
         <target>ISO 86011</target>
       </segment>
@@ -1083,7 +1086,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,10</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>ID:</source>
         <target>ID:</target>
       </segment>
