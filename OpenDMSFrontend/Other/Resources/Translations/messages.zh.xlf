@@ -23,18 +23,18 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Self-registration is enabled</target>
+        <target>已启用自助注册</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Use the profile-pictures of the users from Gravatar when available</target>
+        <target>如果可用，使用来自 Gravatar 的用户头像</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -78,9 +78,9 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Every user is listed. A checked box means that the user is a member of that group.</target>
+        <target>列出了所有用户。勾选的复选框表示该用户是该组的成员。</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -96,9 +96,9 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Groups</source>
-        <target>Groups</target>
+        <target>组</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -168,54 +168,54 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:25,26</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with</source>
-        <target>Login with</target>
+        <target>登录方式</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:35,37</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Login with selected provider</target>
+        <target>使用所选提供商登录</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Completing login, please wait...</target>
+        <target>正在完成登录，请稍候...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Missing OIDC callback parameters.</target>
+        <target>缺少 OIDC 回调参数。</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Invalid OIDC state. Please try logging in again.</target>
+        <target>OIDC 状态无效。请重新登录。</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Login failed. Please try again.</target>
+        <target>登录失败。请重试。</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -258,63 +258,63 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:14,15</note>
       </notes>
-      <segment state="initial">
+      <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>个文档</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Metadata</source>
-        <target>Metadata</target>
+        <target>元数据</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>No custom metadata-fields are defined for the storage-location of this document.</target>
+        <target>此文档的存储位置未定义自定义元数据字段。</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set</source>
-        <target>Not set</target>
+        <target>未设置</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,16</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>是</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:16,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>否</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:27,30</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>The metadata of this document could not be changed.</target>
+        <target>无法更改此文档的元数据。</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -339,54 +339,54 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Retention</source>
-        <target>Retention</target>
+        <target>保留期限</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</target>
+        <target>只要禁止删除文档的截止日期仍在未来，就无法删除该文档。当到达必须删除文档的日期时，文档将被自动删除。</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Must not be deleted before</target>
+        <target>在此日期前不得删除</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Must be deleted after</target>
+        <target>必须在此日期后删除</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save retention</source>
-        <target>Save retention</target>
+        <target>保存保留期限</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>The retention of this document could not be changed.</target>
+        <target>无法更改此文档的保留期限。</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -447,81 +447,81 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>标签</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>No tags are assigned to this document yet.</target>
+        <target>此文档尚未分配标签。</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Remove tag from document</target>
+        <target>从文档中移除标签</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:20,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Existing tag</source>
-        <target>Existing tag</target>
+        <target>现有标签</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:27,29</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Assign tag</source>
-        <target>Assign tag</target>
+        <target>分配标签</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:31,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
-        <target>New tag</target>
+        <target>新标签</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:35,36</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
-        <target>Color</target>
+        <target>颜色</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:44,46</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create and assign</source>
-        <target>Create and assign</target>
+        <target>创建并分配</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:47,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>The tags of this document could not be changed.</target>
+        <target>无法更改此文档的标签。</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -701,27 +701,27 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save name</source>
-        <target>Save name</target>
+        <target>保存名称</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>取消</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Rename metadata-field</target>
+        <target>重命名元数据字段</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -764,18 +764,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Number</source>
-        <target>Number</target>
+        <target>数字</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Date and time</source>
-        <target>Date and time</target>
+        <target>日期和时间</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -810,36 +810,36 @@
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
-        <target>Search</target>
+        <target>搜索</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>标签</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>There are no tags yet.</target>
+        <target>尚无标签。</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>名称</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -847,90 +847,90 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
-        <target>Color</target>
+        <target>颜色</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save tag</source>
-        <target>Save tag</target>
+        <target>保存标签</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>取消</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>global</source>
-        <target>global</target>
+        <target>全局</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>own</source>
-        <target>own</target>
+        <target>自有</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Change tag</source>
-        <target>Change tag</target>
+        <target>更改标签</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete tag</source>
-        <target>Delete tag</target>
+        <target>删除标签</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
-        <target>New tag</target>
+        <target>新标签</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create tag</source>
-        <target>Create tag</target>
+        <target>创建标签</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>The tag could not be changed.</target>
+        <target>无法更改标签。</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -946,27 +946,27 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documents you have access to</target>
+        <target>您有权访问的文档</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Storage locations you have access to</target>
+        <target>您有权访问的存储位置</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Storage locations you own</target>
+        <target>您拥有的存储位置</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -992,18 +992,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color scheme</source>
-        <target>Color scheme</target>
+        <target>配色方案</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Language</source>
-        <target>Language</target>
+        <target>语言</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1011,16 +1011,16 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Time format</source>
-        <target>Time format</target>
+        <target>时间格式</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ISO 8601</source>
         <target>ISO 8601</target>
       </segment>
@@ -1029,18 +1029,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>American</source>
-        <target>American</target>
+        <target>美式</target>
       </segment>
     </unit>
     <unit id="time_format_european">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>European</source>
-        <target>European</target>
+        <target>欧式</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1048,18 +1048,18 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Default folder for new documents</target>
+        <target>新文档的默认文件夹</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>None</source>
-        <target>None</target>
+        <target>无</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">

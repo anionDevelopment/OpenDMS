@@ -5,7 +5,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Admin-menu:</source>
         <target>Admin-menu:</target>
       </segment>
@@ -14,7 +14,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Admin dashboard</source>
         <target>Dashboard admin</target>
       </segment>
@@ -23,7 +23,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Self-registration is enabled</source>
         <target>La autorregistración está habilitada</target>
       </segment>
@@ -32,7 +32,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
         <target>Utilice las imágenes de perfil de los usuarios de Gravatar cuando esté disponible</target>
       </segment>
@@ -42,7 +42,7 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>settings</source>
         <target>ajustes</target>
       </segment>
@@ -51,7 +51,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
         <target>Generar automáticamente un sumario de inteligencia artificial cuando se añada o cambie un documento</target>
       </segment>
@@ -60,7 +60,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>user works!</source>
         <target>¡el usuario trabaja!</target>
       </segment>
@@ -69,7 +69,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Users</source>
         <target>usuarios</target>
       </segment>
@@ -78,7 +78,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
         <target>Cada usuario está lista. Una caja verificada significa que el usuario es miembro de ese grupo.</target>
       </segment>
@@ -87,7 +87,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
         <target>Nombre</target>
       </segment>
@@ -96,7 +96,7 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Groups</source>
         <target>Grupos</target>
       </segment>
@@ -105,7 +105,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You must be authenticated for this action.</source>
         <target>Debes ser autenticado para esta acción.</target>
       </segment>
@@ -114,7 +114,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You are not authorized for this action.</source>
         <target>No está autorizado para esta acción.</target>
       </segment>
@@ -123,7 +123,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Site not found</source>
         <target>Sitio no encontrado</target>
       </segment>
@@ -132,7 +132,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Username</source>
         <target>Nombre de usuario</target>
       </segment>
@@ -141,7 +141,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Example: johndoe</source>
         <target>Ejemplo: johndoe</target>
       </segment>
@@ -150,7 +150,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Password</source>
         <target>Contraseña</target>
       </segment>
@@ -159,7 +159,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login</source>
         <target>Iniciar sesión</target>
       </segment>
@@ -168,7 +168,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:17,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with</source>
         <target>Iniciar sesión con</target>
       </segment>
@@ -177,7 +177,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:23,24</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with selected provider</source>
         <target>Iniciar sesión con el proveedor seleccionado</target>
       </segment>
@@ -186,7 +186,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Completing login, please wait...</source>
         <target>Completar la sesión, por favor espere...</target>
       </segment>
@@ -195,7 +195,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
         <target>Desapareciendo los parámetros de llamada OIDC.</target>
       </segment>
@@ -204,7 +204,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
         <target>Estado OIDC inválido. Por favor, intenta iniciar sesión de nuevo.</target>
       </segment>
@@ -213,7 +213,7 @@
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
         <target>Iniciar sesión falló. Por favor, inténtalo de nuevo.</target>
       </segment>
@@ -222,7 +222,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
         <target>Suprimir</target>
       </segment>
@@ -231,7 +231,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Would you like to delete this item?</source>
         <target>¿Quiere eliminar este artículo?</target>
       </segment>
@@ -240,7 +240,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
         <target>No</target>
       </segment>
@@ -249,7 +249,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
         <target>Sí</target>
       </segment>
@@ -258,16 +258,16 @@
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:19,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>document(s)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Metadata</source>
         <target>Metadatos</target>
       </segment>
@@ -276,7 +276,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
         <target>No se definen campos de metadatos personalizados para el almacenamiento de este documento.</target>
       </segment>
@@ -285,7 +285,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set</source>
         <target>No está listo</target>
       </segment>
@@ -294,7 +294,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
         <target>Sí</target>
       </segment>
@@ -303,7 +303,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
         <target>No</target>
       </segment>
@@ -312,7 +312,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:30,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
         <target>Los metadatos de este documento no podrían cambiarse.</target>
       </segment>
@@ -321,7 +321,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>preview</source>
         <target>vista previa</target>
       </segment>
@@ -330,7 +330,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>large preview</source>
         <target>gran vista previa</target>
       </segment>
@@ -339,7 +339,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Retention</source>
         <target>Retención</target>
       </segment>
@@ -348,7 +348,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
         <target>Siempre y cuando la fecha antes de la cual no se debe eliminar el documento sea en el futuro, el documento no puede ser eliminado. Cuando se alcanza la fecha después de la cual se debe eliminar, se elimina automáticamente.</target>
       </segment>
@@ -357,7 +357,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must not be deleted before</source>
         <target>No se debe eliminar antes</target>
       </segment>
@@ -366,7 +366,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must be deleted after</source>
         <target>Debe eliminarse después</target>
       </segment>
@@ -375,7 +375,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save retention</source>
         <target>Guardar la retención</target>
       </segment>
@@ -384,7 +384,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
         <target>La retención de este documento no podía cambiarse.</target>
       </segment>
@@ -393,7 +393,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
         <target>Id</target>
       </segment>
@@ -402,7 +402,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Preview</source>
         <target>Vista previa</target>
       </segment>
@@ -411,7 +411,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
         <target>Título</target>
       </segment>
@@ -420,7 +420,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Created at</source>
         <target>Creado en</target>
       </segment>
@@ -429,7 +429,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:30,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Last edited</source>
         <target>Última edición</target>
       </segment>
@@ -438,7 +438,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:36,37</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
         <target>Opciones</target>
       </segment>
@@ -447,7 +447,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
         <target>Etiquetas</target>
       </segment>
@@ -456,7 +456,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
         <target>Aún no se han asignado etiquetas a este documento.</target>
       </segment>
@@ -466,7 +466,7 @@
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove tag from document</source>
         <target>Eliminar la etiqueta del documento</target>
       </segment>
@@ -475,7 +475,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:19,20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Existing tag</source>
         <target>Etiquetas existentes</target>
       </segment>
@@ -484,7 +484,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:26,28</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Assign tag</source>
         <target>Assign tag</target>
       </segment>
@@ -493,7 +493,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:30,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
         <target>Nueva etiqueta</target>
       </segment>
@@ -502,7 +502,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:34,35</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
         <target>Color</target>
       </segment>
@@ -511,7 +511,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:43,45</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create and assign</source>
         <target>Crear y asignar</target>
       </segment>
@@ -520,7 +520,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:46,48</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
         <target>Las etiquetas de este documento no podrían cambiarse.</target>
       </segment>
@@ -529,7 +529,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Latest documents</source>
         <target>Últimos documentos</target>
       </segment>
@@ -541,7 +541,7 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Upload document</source>
         <target>Subir documento</target>
       </segment>
@@ -550,7 +550,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>All documents</source>
         <target>Todos los documentos</target>
       </segment>
@@ -559,7 +559,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
         <target>Buscar</target>
       </segment>
@@ -568,7 +568,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit container</source>
         <target>Editar contenedor</target>
       </segment>
@@ -577,7 +577,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
         <target>Título</target>
       </segment>
@@ -587,7 +587,7 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Abort</source>
         <target>Aborto</target>
       </segment>
@@ -597,7 +597,7 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save</source>
         <target>Guardar</target>
       </segment>
@@ -607,7 +607,7 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add folder</source>
         <target>Agregar carpeta</target>
       </segment>
@@ -619,7 +619,7 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit</source>
         <target>Editar</target>
       </segment>
@@ -631,7 +631,7 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
         <target>Suprimir</target>
       </segment>
@@ -640,7 +640,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit document</source>
         <target>Editar documento</target>
       </segment>
@@ -649,7 +649,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
         <target>Título</target>
       </segment>
@@ -659,7 +659,7 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>View document</source>
         <target>Ver documento</target>
       </segment>
@@ -669,7 +669,7 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Download</source>
         <target>Descargar</target>
       </segment>
@@ -679,7 +679,7 @@
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add storage location</source>
         <target>Agregar ubicación de almacenamiento</target>
       </segment>
@@ -688,7 +688,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Custom metadata-fields</source>
         <target>Campos de metadatos personalizados</target>
       </segment>
@@ -697,7 +697,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
         <target>Aún no se definen campos de metadatos personalizados para este almacenamiento.</target>
       </segment>
@@ -707,7 +707,7 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:11,12</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Field-name</source>
         <target>Nombre de campo</target>
       </segment>
@@ -716,7 +716,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save name</source>
         <target>Guardar nombre</target>
       </segment>
@@ -725,7 +725,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
         <target>Cancelar</target>
       </segment>
@@ -735,7 +735,7 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Rename metadata-field</source>
         <target>Rename metadata-field</target>
       </segment>
@@ -745,7 +745,7 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove metadata-field</source>
         <target>Remove metadata-field</target>
       </segment>
@@ -754,7 +754,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:37,38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Type</source>
         <target>Tipo</target>
       </segment>
@@ -763,7 +763,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:39,40</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Text</source>
         <target>Texto</target>
       </segment>
@@ -772,7 +772,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:40,41</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes/No</source>
         <target>Sí/no</target>
       </segment>
@@ -781,7 +781,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Number</source>
         <target>Número</target>
       </segment>
@@ -790,7 +790,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Date and time</source>
         <target>Fecha y hora</target>
       </segment>
@@ -799,7 +799,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:45,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add field</source>
         <target>Agregar campo</target>
       </segment>
@@ -808,7 +808,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:48,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
         <target>Sólo un moderador de la ubicación de almacenamiento puede cambiar sus campos de metadatos.</target>
       </segment>
@@ -817,7 +817,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search term</source>
         <target>Terminar búsqueda</target>
       </segment>
@@ -827,7 +827,7 @@
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
         <target>Buscar</target>
       </segment>
@@ -836,7 +836,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
         <target>Etiquetas</target>
       </segment>
@@ -845,7 +845,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>There are no tags yet.</source>
         <target>Aún no hay etiquetas.</target>
       </segment>
@@ -854,7 +854,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
         <target>Nombre</target>
       </segment>
@@ -864,7 +864,7 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
         <target>Color</target>
       </segment>
@@ -873,7 +873,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save tag</source>
         <target>Guardar la etiqueta</target>
       </segment>
@@ -882,7 +882,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
         <target>Cancelar</target>
       </segment>
@@ -891,7 +891,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>global</source>
         <target>mundial</target>
       </segment>
@@ -900,7 +900,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>own</source>
         <target>propia</target>
       </segment>
@@ -910,7 +910,7 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Change tag</source>
         <target>Cambio</target>
       </segment>
@@ -920,7 +920,7 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete tag</source>
         <target>Borrar la etiqueta</target>
       </segment>
@@ -929,7 +929,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
         <target>Nueva etiqueta</target>
       </segment>
@@ -938,7 +938,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create tag</source>
         <target>Crear etiqueta</target>
       </segment>
@@ -947,7 +947,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tag could not be changed.</source>
         <target>La etiqueta no podía cambiarse.</target>
       </segment>
@@ -956,7 +956,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>User-menu:</source>
         <target>Usuario-menu:</target>
       </segment>
@@ -965,34 +965,34 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documents you have access to</target>
+        <target>Documentos que tiene acceso a</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Storage locations you have access to</target>
+        <target>Lugares de almacenamiento que tiene acceso a</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Storage locations you own</target>
+        <target>Lugares de almacenamiento que posee</target>
       </segment>
     </unit>
     <unit id="hello_user">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hello</source>
         <target>Hola</target>
       </segment>
@@ -1001,7 +1001,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Logout</source>
         <target>Cerrar sesión</target>
       </segment>
@@ -1010,7 +1010,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color scheme</source>
         <target>Esquema de color</target>
       </segment>
@@ -1019,7 +1019,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Language</source>
         <target>Idioma</target>
       </segment>
@@ -1029,7 +1029,7 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,15</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Time format</source>
         <target>Formato del tiempo</target>
       </segment>
@@ -1038,7 +1038,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:19,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ISO 8601</source>
         <target>ISO 8601</target>
       </segment>
@@ -1047,7 +1047,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:25,27</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>American</source>
         <target>American</target>
       </segment>
@@ -1056,7 +1056,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:31,33</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>European</source>
         <target>Europeo</target>
       </segment>
@@ -1066,7 +1066,7 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:40,41</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Default folder for new documents</source>
         <target>Carpeta predeterminada para nuevos documentos</target>
       </segment>
@@ -1075,7 +1075,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:44,45</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>None</source>
         <target>Ninguno</target>
       </segment>
@@ -1084,7 +1084,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Document meta-data:</source>
         <target>Documento meta-data:</target>
       </segment>
@@ -1093,7 +1093,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title:</source>
         <target>Título:</target>
       </segment>
@@ -1102,7 +1102,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ID:</source>
         <target>ID:</target>
       </segment>
@@ -1111,7 +1111,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Technical ID:</source>
         <target>ID técnico:</target>
       </segment>
@@ -1120,7 +1120,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Filename:</source>
         <target>Nombre de archivo:</target>
       </segment>
@@ -1129,7 +1129,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Original filename:</source>
         <target>Nombre de archivo original:</target>
       </segment>
@@ -1138,7 +1138,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Import-date:</source>
         <target>Fecha de importación:</target>
       </segment>
@@ -1147,7 +1147,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,26</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Version:</source>
         <target>Versión:</target>
       </segment>
@@ -1156,7 +1156,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,29</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Version-date:</source>
         <target>Fecha de la versión:</target>
       </segment>
@@ -1165,7 +1165,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:37,39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>AI-summary:</source>
         <target>AI-summary:</target>
       </segment>
@@ -1174,7 +1174,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate AI-summary</source>
         <target>Generar un resumen de la IA</target>
       </segment>
@@ -1183,7 +1183,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:48,52</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generating AI-summary…</source>
         <target>Generando la IA-summary..</target>
       </segment>
