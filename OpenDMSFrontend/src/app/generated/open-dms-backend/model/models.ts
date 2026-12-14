@@ -8,6 +8,7 @@ export * from './metadataFieldDefinitionDTO';
 export * from './oIDCCallbackRequestDTO';
 export * from './oIDCInitiationDTO';
 export * from './oIDCProviderDTO';
+export * from './optionalStringValueDTO';
 export * from './problemDetails';
 export * from './profilePictureDTO';
 export * from './retentionDatesDTO';

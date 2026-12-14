@@ -19,7 +19,7 @@ import { Observable }                                        from 'rxjs';
 // @ts-ignore
 import { AccessToken } from '../model/accessToken';
 // @ts-ignore
-import { StringValueDTO } from '../model/stringValueDTO';
+import { OptionalStringValueDTO } from '../model/optionalStringValueDTO';
 // @ts-ignore
 import { UserInformationDTO } from '../model/userInformationDTO';
 // @ts-ignore
@@ -287,9 +287,9 @@ export class UserService extends BaseService {
      * @param observe set whether or not to return the data Observable as the body, response or events. defaults to returning the body.
      * @param reportProgress flag to report request and response progress.
      */
-    public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe?: 'body', reportProgress?: boolean, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<StringValueDTO>;
-    public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe?: 'response', reportProgress?: boolean, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<HttpResponse<StringValueDTO>>;
-    public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe?: 'events', reportProgress?: boolean, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<HttpEvent<StringValueDTO>>;
+    public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe?: 'body', reportProgress?: boolean, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<OptionalStringValueDTO>;
+    public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe?: 'response', reportProgress?: boolean, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<HttpResponse<OptionalStringValueDTO>>;
+    public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe?: 'events', reportProgress?: boolean, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<HttpEvent<OptionalStringValueDTO>>;
     public aPIV4UserControllerGetThemeGet(xAccessToken: string, observe: any = 'body', reportProgress: boolean = false, options?: {httpHeaderAccept?: 'text/plain' | 'application/json' | 'text/json', context?: HttpContext, transferCache?: boolean}): Observable<any> {
         if (xAccessToken === null || xAccessToken === undefined) {
             throw new Error('Required parameter xAccessToken was null or undefined when calling aPIV4UserControllerGetThemeGet.');
@@ -327,7 +327,7 @@ export class UserService extends BaseService {
 
         let localVarPath = `/API/v4/UserController/GetTheme`;
         const { basePath, withCredentials } = this.configuration;
-        return this.httpClient.request<StringValueDTO>('get', `${basePath}${localVarPath}`,
+        return this.httpClient.request<OptionalStringValueDTO>('get', `${basePath}${localVarPath}`,
             {
                 context: localVarHttpContext,
                 responseType: <any>responseType_,
@@ -833,14 +833,14 @@ export class UserService extends BaseService {
     /**
      * Sets the color-scheme of the currently authenticated user, so that the choice is available again on another device and after a new login.
      * @param xAccessToken Access Token
-     * @param stringValueDTO The color-scheme to store: \&quot;system\&quot;, \&quot;light\&quot; or \&quot;dark\&quot;.
+     * @param optionalStringValueDTO The color-scheme to store: \&quot;system\&quot;, \&quot;light\&quot; or \&quot;dark\&quot;. Without a value the color-scheme of the user is removed, so that the user has not chosen one anymore.
      * @param observe set whether or not to return the data Observable as the body, response or events. defaults to returning the body.
      * @param reportProgress flag to report request and response progress.
      */
-    public aPIV4UserControllerSetThemePut(xAccessToken: string, stringValueDTO?: StringValueDTO, observe?: 'body', reportProgress?: boolean, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<any>;
-    public aPIV4UserControllerSetThemePut(xAccessToken: string, stringValueDTO?: StringValueDTO, observe?: 'response', reportProgress?: boolean, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<HttpResponse<any>>;
-    public aPIV4UserControllerSetThemePut(xAccessToken: string, stringValueDTO?: StringValueDTO, observe?: 'events', reportProgress?: boolean, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<HttpEvent<any>>;
-    public aPIV4UserControllerSetThemePut(xAccessToken: string, stringValueDTO?: StringValueDTO, observe: any = 'body', reportProgress: boolean = false, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<any> {
+    public aPIV4UserControllerSetThemePut(xAccessToken: string, optionalStringValueDTO?: OptionalStringValueDTO, observe?: 'body', reportProgress?: boolean, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<any>;
+    public aPIV4UserControllerSetThemePut(xAccessToken: string, optionalStringValueDTO?: OptionalStringValueDTO, observe?: 'response', reportProgress?: boolean, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<HttpResponse<any>>;
+    public aPIV4UserControllerSetThemePut(xAccessToken: string, optionalStringValueDTO?: OptionalStringValueDTO, observe?: 'events', reportProgress?: boolean, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<HttpEvent<any>>;
+    public aPIV4UserControllerSetThemePut(xAccessToken: string, optionalStringValueDTO?: OptionalStringValueDTO, observe: any = 'body', reportProgress: boolean = false, options?: {httpHeaderAccept?: undefined, context?: HttpContext, transferCache?: boolean}): Observable<any> {
         if (xAccessToken === null || xAccessToken === undefined) {
             throw new Error('Required parameter xAccessToken was null or undefined when calling aPIV4UserControllerSetThemePut.');
         }
@@ -888,7 +888,7 @@ export class UserService extends BaseService {
         return this.httpClient.request<any>('put', `${basePath}${localVarPath}`,
             {
                 context: localVarHttpContext,
-                body: stringValueDTO,
+                body: optionalStringValueDTO,
                 responseType: <any>responseType_,
                 ...(withCredentials ? { withCredentials } : {}),
                 headers: localVarHeaders,
@@ -902,7 +902,7 @@ export class UserService extends BaseService {
     /**
      * Sets the preferences of the currently authenticated user.
      * @param xAccessToken Access Token
-     * @param userPreferencesDTO The preferences to store. The time-format is \&quot;Iso8601\&quot;, \&quot;American\&quot; or \&quot;European\&quot;. The default-container is the id of a storage-location or folder which the user is allowed to change; without one the default-container is removed.
+     * @param userPreferencesDTO The preferences to store. The time-format is \&quot;Iso8601\&quot;, \&quot;American\&quot; or \&quot;European\&quot;. The default-container is the id of a storage-location or folder which the user is allowed to change. The culture is a culture-identifier like \&quot;en\&quot; or \&quot;de-AT\&quot;. A preference which is null is removed, so that the user has not chosen a value for it anymore.
      * @param observe set whether or not to return the data Observable as the body, response or events. defaults to returning the body.
      * @param reportProgress flag to report request and response progress.
      */

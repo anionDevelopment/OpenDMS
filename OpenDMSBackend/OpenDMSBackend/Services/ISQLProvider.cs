@@ -14,8 +14,13 @@ namespace OpenDMSBackend.Core.Services
         string GetScriptSetSetting();
         string GetScriptGetThemeOfUser();
         string GetScriptSetThemeOfUser();
+        string GetScriptRemoveThemeOfUser();
         string GetScriptGetTimeFormatOfUser();
         string GetScriptSetTimeFormatOfUser();
+        string GetScriptRemoveTimeFormatOfUser();
+        string GetScriptGetCultureOfUser();
+        string GetScriptSetCultureOfUser();
+        string GetScriptRemoveCultureOfUser();
         string GetScriptGetDefaultContainerOfUser();
         string GetScriptSetDefaultContainerOfUser();
         string GetScriptRemoveDefaultContainerOfUser();

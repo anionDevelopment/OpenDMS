@@ -1,0 +1,30 @@
+/*
+ * The element of the component is a block. By default it would be an inline-element which contains a block-element,
+ * and the browser-engines give such an element different positions and heights.
+ */
+:host {
+  display: block;
+}
+
+
+/* One row per setting: the description on the left, the control which changes it and the state of the setting on the right. */
+.setting {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.setting-label {
+  min-width: 12rem;
+}
+
+/* The state of the setting is additional information, so it is shown less prominent than the setting itself. */
+.setting-default {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.setting-unset {
+  font-size: 0.85rem;
+}

@@ -129,6 +129,12 @@ entity "UserProfilePictures" {
   PictureAsBase64 : longtext
 }
 
+entity "UserSettingsCulture" {
+  * UserId : varchar <<PK>>
+  --
+  Culture : varchar <<NOT NULL>>
+}
+
 entity "UserSettingsDefaultContainer" {
   * UserId : varchar <<PK>>
   --
@@ -175,6 +181,7 @@ entity "Users" {
 "Role_InheritedRoles" }o--|| "Roles" : InheritedRoleId
 "Role_InheritedRoles" }o--|| "Roles" : RoleId
 "UserProfilePictures" }o--|| "Users" : UserId
+"UserSettingsCulture" }o--|| "Users" : UserId
 "UserSettingsDefaultContainer" }o--|| "Users" : UserId
 "UserSettingsTimeFormat" }o--|| "Users" : UserId
 "User_Roles" }o--|| "Roles" : RoleId

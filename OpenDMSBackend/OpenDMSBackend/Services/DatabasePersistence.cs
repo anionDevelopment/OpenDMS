@@ -1646,6 +1646,17 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void RemoveThemeOfUser(string userId)
+        {
+            this.RunTransaction(nameof(RemoveThemeOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptRemoveThemeOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
         public TimeFormat? GetTimeFormatOfUser(string userId)
         {
             string? timeFormat = this.GetNameOfTimeFormatOfUser(userId);
@@ -1683,6 +1694,60 @@ namespace OpenDMSBackend.Core.Services
                 command.CommandText = this._SQLProvider.GetScriptSetTimeFormatOfUser();
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("TimeFormat", timeFormat.ToString()));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public void RemoveTimeFormatOfUser(string userId)
+        {
+            this.RunTransaction(nameof(RemoveTimeFormatOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptRemoveTimeFormatOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public string? GetCultureOfUser(string userId)
+        {
+            return this.RunTransaction(nameof(GetCultureOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptGetCultureOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                using DbDataReader reader = command.ExecuteReader();
+                if (reader.HasRows)
+                {
+                    reader.Read();
+                    return reader.GetString(0);
+                }
+                else
+                {
+                    return null;
+                }
+            })[0];
+        }
+
+        /// <inheritdoc />
+        public void SetCultureOfUser(string userId, string culture)
+        {
+            this.RunTransaction(nameof(SetCultureOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptSetCultureOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Culture", culture));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public void RemoveCultureOfUser(string userId)
+        {
+            this.RunTransaction(nameof(RemoveCultureOfUser), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptRemoveCultureOfUser();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
                 command.ExecuteNonQuery();
             });
         }

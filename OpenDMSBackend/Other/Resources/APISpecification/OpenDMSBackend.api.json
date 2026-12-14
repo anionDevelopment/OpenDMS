@@ -2837,17 +2837,17 @@
             "content": {
               "text/plain": {
                 "schema": {
-                  "$ref": "#/components/schemas/StringValueDTO"
+                  "$ref": "#/components/schemas/OptionalStringValueDTO"
                 }
               },
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/StringValueDTO"
+                  "$ref": "#/components/schemas/OptionalStringValueDTO"
                 }
               },
               "text/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/StringValueDTO"
+                  "$ref": "#/components/schemas/OptionalStringValueDTO"
                 }
               }
             }
@@ -2873,21 +2873,21 @@
           }
         ],
         "requestBody": {
-          "description": "The color-scheme to store: \"system\", \"light\" or \"dark\".",
+          "description": "The color-scheme to store: \"system\", \"light\" or \"dark\". Without a value the color-scheme of the user is removed, so that the user has not chosen one anymore.",
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/StringValueDTO"
+                "$ref": "#/components/schemas/OptionalStringValueDTO"
               }
             },
             "text/json": {
               "schema": {
-                "$ref": "#/components/schemas/StringValueDTO"
+                "$ref": "#/components/schemas/OptionalStringValueDTO"
               }
             },
             "application/*+json": {
               "schema": {
-                "$ref": "#/components/schemas/StringValueDTO"
+                "$ref": "#/components/schemas/OptionalStringValueDTO"
               }
             }
           }
@@ -3072,7 +3072,7 @@
           }
         ],
         "requestBody": {
-          "description": "The preferences to store. The time-format is \"Iso8601\", \"American\" or \"European\". The default-container is the id of a storage-location or folder which the user is allowed to change; without one the default-container is removed.",
+          "description": "The preferences to store. The time-format is \"Iso8601\", \"American\" or \"European\". The default-container is the id of a storage-location or folder which the user is allowed to change. The culture is a culture-identifier like \"en\" or \"de-AT\". A preference which is null is removed, so that the user has not chosen a value for it anymore.",
           "content": {
             "application/json": {
               "schema": {
@@ -3603,6 +3603,18 @@
         "additionalProperties": false,
         "description": "Public representation of a configured OIDC provider, returned to the frontend."
       },
+      "OptionalStringValueDTO": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "The wrapped string-value, or null if there is none.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for a string-value which is optional."
+      },
       "ProblemDetails": {
         "type": "object",
         "properties": {
@@ -3828,17 +3840,22 @@
         "properties": {
           "timeFormat": {
             "type": "string",
-            "description": "The format in which timestamps are shown: \"Iso8601\", \"American\" or \"European\".",
+            "description": "The format in which timestamps are shown: \"Iso8601\", \"American\" or \"European\", or null if the user did not choose one.",
             "nullable": true
           },
           "defaultContainerId": {
             "type": "string",
             "description": "The id of the container (a storage-location or a folder) which is the default-target for new documents, or null if the user has none.",
             "nullable": true
+          },
+          "culture": {
+            "type": "string",
+            "description": "The culture-identifier (for example \"en\" or \"de-AT\") of the language of the user-interface, or null if the user did not choose one.",
+            "nullable": true
           }
         },
         "additionalProperties": false,
-        "description": "Data transfer object for the preferences which a user chose for themselves."
+        "description": "Data transfer object for the preferences which a user chose for themselves. Every preference is optional: null states that the user did not choose a value."
       },
       "UserStatisticsDTO": {
         "type": "object",

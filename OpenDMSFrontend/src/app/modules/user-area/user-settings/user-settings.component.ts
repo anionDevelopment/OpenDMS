@@ -1,11 +1,16 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy, Signal, inject } from '@angular/core';
 import { NgxCultureOption } from '@aniondev/ngx-culture-selector';
+import { ThemeMode } from '@aniondev/ngx-darkmode-toggle-button';
 import { UserPreferences, UserPreferencesService, defaultUserPreferences } from '../../../services/user-preferences.service';
 import { ContainerOption, ContainerOptionsService } from '../../../services/container-options.service';
+import { ThemeService } from '../../../services/theme.service';
 import { TimeFormat } from '../timestamp/time-format';
 
 /**
  * Shows the settings which a user can change for themselves.
+ *
+ * Every setting is optional: a setting which the user did not choose is shown as not set together with the value
+ * which applies instead, and a setting which the user chose can be removed again.
  */
 @Component({
   selector: 'app-user-settings',
@@ -27,8 +32,8 @@ export class UserSettingsComponent {
     { culture: 'es', label: 'Spanish' },
   ];
 
-  /** The culture which is currently chosen. The choice is not applied to the application yet. */
-  selectedCulture = 'en';
+  /** The culture which applies as long as the user did not choose one. The choice is not applied to the application yet. */
+  readonly defaultCulture = 'en';
 
   /** The preferences of the user as they are stored. */
   preferences: UserPreferences = defaultUserPreferences;
@@ -39,20 +44,37 @@ export class UserSettingsComponent {
   /** A fixed point in time which shows the user what a time-format looks like. */
   readonly exampleTimestamp = '2026-12-31T14:05:09Z';
 
+  private readonly themeService = inject(ThemeService);
+
+  /** The color-scheme which the user chose, or null if the user did not choose one. */
+  readonly colorScheme: Signal<ThemeMode | null> = this.themeService.modeOfUser;
+
   constructor(private userPreferencesService: UserPreferencesService, containerOptionsService: ContainerOptionsService) {
     this.userPreferencesService.getPreferences().subscribe(preferences => this.preferences = preferences);
     containerOptionsService.getContainerOptions().subscribe(containerOptions => this.containerOptions = containerOptions);
   }
 
-  timeFormatSelected(timeFormat: TimeFormat): void {
+  /** The text which is shown for the culture which applies as long as the user did not choose one. */
+  get labelOfDefaultCulture(): string {
+    return this.cultures.find(culture => culture.culture === this.defaultCulture)?.label ?? this.defaultCulture;
+  }
+
+  colorSchemeUnset(): void {
+    this.themeService.unsetModeOfUser();
+  }
+
+  /** Stores the given time-format. Null removes the choice of the user. */
+  timeFormatSelected(timeFormat: TimeFormat | null): void {
     this.userPreferencesService.setPreferences({ ...this.preferences, timeFormat: timeFormat }).subscribe();
   }
 
+  /** Stores the given default-container. Null removes the choice of the user. */
   defaultContainerSelected(defaultContainerId: string | null): void {
     this.userPreferencesService.setPreferences({ ...this.preferences, defaultContainerId: defaultContainerId }).subscribe();
   }
 
-  cultureSelected(culture: string): void {
-    this.selectedCulture = culture;
+  /** Stores the given culture. Null removes the choice of the user. */
+  cultureSelected(culture: string | null): void {
+    this.userPreferencesService.setPreferences({ ...this.preferences, culture: culture }).subscribe();
   }
 }

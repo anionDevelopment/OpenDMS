@@ -124,24 +124,24 @@ namespace OpenDMSBackend.Core.Controller
         }
 
         /// <summary>Returns the color-scheme which the currently authenticated user chose.</summary>
-        /// <returns>A <see cref="StringValueDTO"/> containing "system", "light" or "dark". A user who did not choose a color-scheme yet gets "system", which follows the setting of the operating-system of that user.</returns>
+        /// <returns>An <see cref="OptionalStringValueDTO"/> containing "system", "light" or "dark", or no value if the user did not choose a color-scheme; which color-scheme applies then is decided by the client.</returns>
         [Authenticate]
         [HttpGet]
-        [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(StringValueDTO))]
+        [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(OptionalStringValueDTO))]
         [Route(nameof(GetTheme))]
         public IActionResult GetTheme()
         {
-            return this.Ok(new StringValueDTO(this._BusinessLogicService.GetThemeOfUser(this.GetUser().Id)));
+            return this.Ok(new OptionalStringValueDTO(this._BusinessLogicService.GetThemeOfUser(this.GetUser().Id)));
         }
 
         /// <summary>Sets the color-scheme of the currently authenticated user, so that the choice is available again on another device and after a new login.</summary>
-        /// <param name="theme">The color-scheme to store: "system", "light" or "dark".</param>
-        /// <returns>200 if the color-scheme was stored.</returns>
+        /// <param name="theme">The color-scheme to store: "system", "light" or "dark". Without a value the color-scheme of the user is removed, so that the user has not chosen one anymore.</param>
+        /// <returns>200 if the color-scheme was stored or removed.</returns>
         [Authenticate]
         [HttpPut]
         [ProducesResponseType(StatusCodes.Status200OK)]
         [Route(nameof(SetTheme))]
-        public IActionResult SetTheme([FromBody] StringValueDTO theme)
+        public IActionResult SetTheme([FromBody] OptionalStringValueDTO theme)
         {
             this._BusinessLogicService.SetThemeOfUser(this.GetUser().Id, theme.Value);
             return this.Ok();
@@ -185,7 +185,7 @@ namespace OpenDMSBackend.Core.Controller
         }
 
         /// <summary>Returns the preferences which the currently authenticated user chose for themselves.</summary>
-        /// <returns>A <see cref="UserPreferencesDTO"/>. A user who did not choose a time-format gets "Iso8601"; a user without a default-container for new documents gets none.</returns>
+        /// <returns>A <see cref="UserPreferencesDTO"/>. A preference which the user did not choose is <see langword="null"/>; which value applies then is decided by the client.</returns>
         [Authenticate]
         [HttpGet]
         [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(UserPreferencesDTO))]
@@ -193,11 +193,11 @@ namespace OpenDMSBackend.Core.Controller
         public IActionResult GetUserPreferences()
         {
             string userId = this.GetUser().Id;
-            return this.Ok(new UserPreferencesDTO(this._BusinessLogicService.GetTimeFormatOfUser(userId).ToString(), this._BusinessLogicService.GetDefaultContainerOfUser(userId)));
+            return this.Ok(new UserPreferencesDTO(this._BusinessLogicService.GetTimeFormatOfUser(userId)?.ToString(), this._BusinessLogicService.GetDefaultContainerOfUser(userId), this._BusinessLogicService.GetCultureOfUser(userId)));
         }
 
         /// <summary>Sets the preferences of the currently authenticated user.</summary>
-        /// <param name="preferences">The preferences to store. The time-format is "Iso8601", "American" or "European". The default-container is the id of a storage-location or folder which the user is allowed to change; without one the default-container is removed.</param>
+        /// <param name="preferences">The preferences to store. The time-format is "Iso8601", "American" or "European". The default-container is the id of a storage-location or folder which the user is allowed to change. The culture is a culture-identifier like "en" or "de-AT". A preference which is <see langword="null"/> is removed, so that the user has not chosen a value for it anymore.</param>
         /// <returns>200 if the preferences were stored.</returns>
         [Authenticate]
         [HttpPut]
@@ -206,8 +206,7 @@ namespace OpenDMSBackend.Core.Controller
         public IActionResult SetUserPreferences([FromBody] UserPreferencesDTO preferences)
         {
             string userId = this.GetUser().Id;
-            this._BusinessLogicService.SetTimeFormatOfUser(userId, preferences.TimeFormat);
-            this._BusinessLogicService.SetDefaultContainerOfUser(userId, preferences.DefaultContainerId);
+            this._BusinessLogicService.SetPreferencesOfUser(userId, preferences.TimeFormat, preferences.DefaultContainerId, preferences.Culture);
             return this.Ok();
         }
 

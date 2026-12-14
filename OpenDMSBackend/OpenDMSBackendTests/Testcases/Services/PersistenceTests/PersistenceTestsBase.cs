@@ -372,8 +372,8 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
                 IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
                 string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
-                //a user who did not choose a color-scheme gets the default.
-                Assert.AreEqual("system", businessLogicService.GetThemeOfUser(userId));
+                //a user who did not choose a color-scheme has none.
+                Assert.IsNull(businessLogicService.GetThemeOfUser(userId));
 
                 //act
                 businessLogicService.SetThemeOfUser(userId, "light");
@@ -383,6 +383,12 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 Assert.AreEqual("dark", businessLogicService.GetThemeOfUser(userId));
                 Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetThemeOfUser(userId, "blue"));
                 Assert.AreEqual("dark", businessLogicService.GetThemeOfUser(userId));
+
+                //act & assert: no value removes the choice, also if there is none anymore.
+                businessLogicService.SetThemeOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetThemeOfUser(userId));
+                businessLogicService.SetThemeOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetThemeOfUser(userId));
             }
         }
 
@@ -396,8 +402,8 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
                 IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
                 string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
-                //a user who did not choose a time-format gets the default.
-                Assert.AreEqual(TimeFormat.Iso8601, businessLogicService.GetTimeFormatOfUser(userId));
+                //a user who did not choose a time-format has none.
+                Assert.IsNull(businessLogicService.GetTimeFormatOfUser(userId));
 
                 //act
                 businessLogicService.SetTimeFormatOfUser(userId, nameof(TimeFormat.American));
@@ -409,6 +415,45 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "1"));
                 Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "european"));
                 Assert.AreEqual(TimeFormat.European, businessLogicService.GetTimeFormatOfUser(userId));
+
+                //act & assert: no value removes the choice, also if there is none anymore.
+                businessLogicService.SetTimeFormatOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetTimeFormatOfUser(userId));
+                businessLogicService.SetTimeFormatOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetTimeFormatOfUser(userId));
+            }
+        }
+
+        public abstract void CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiersTest();
+        public void CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiers()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                //a user who did not choose a culture has none.
+                Assert.IsNull(businessLogicService.GetCultureOfUser(userId));
+
+                //act
+                businessLogicService.SetCultureOfUser(userId, "en");
+                businessLogicService.SetCultureOfUser(userId, "de-AT");
+
+                //assert: the last choice replaced the former one, and a value which is not a culture-identifier is refused without changing the stored one.
+                Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, string.Empty));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, "german"));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, "de_AT"));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, "de-AT; drop"));
+                Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
+
+                //act & assert: no value removes the choice, also if there is none anymore.
+                businessLogicService.SetCultureOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetCultureOfUser(userId));
+                businessLogicService.SetCultureOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetCultureOfUser(userId));
             }
         }
 

@@ -24,6 +24,7 @@ model/models.ts
 model/oIDCCallbackRequestDTO.ts
 model/oIDCInitiationDTO.ts
 model/oIDCProviderDTO.ts
+model/optionalStringValueDTO.ts
 model/problemDetails.ts
 model/profilePictureDTO.ts
 model/retentionDatesDTO.ts

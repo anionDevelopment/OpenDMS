@@ -1608,6 +1608,27 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             Assert.AreEqual(documentId, searchResults.Single().Id);
         }
 
+        /// <remarks>
+        /// A request which is refused because of one of its values must not store the other values of the request.
+        /// </remarks>
+        [TestMethod(DisplayName = nameof(RefusedPreferencesDoNotChangeAnyPreferenceTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void RefusedPreferencesDoNotChangeAnyPreferenceTest()
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence _);
+            initializationService.Initialize(new CommandlineParameter());
+            string userId = businessLogicService.Register("someuser", "somepassword");
+            businessLogicService.SetPreferencesOfUser(userId, "European", null, "de-AT");
+
+            // act
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetPreferencesOfUser(userId, "American", null, "not a culture"));
+
+            // assert
+            Assert.AreEqual("European", businessLogicService.GetTimeFormatOfUser(userId)?.ToString(), "The time-format of a refused request must not be stored.");
+            Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
+        }
+
         //TODO write more testcases for the things which are not allowed to verify the user is really not able to do certain things
     }
 }

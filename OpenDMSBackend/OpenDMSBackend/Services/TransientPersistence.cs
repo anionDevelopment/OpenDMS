@@ -23,6 +23,7 @@ namespace OpenDMSBackend.Core.Services
         private readonly IDictionary<string/*key*/, string/*value*/> _Settings;
         private readonly IDictionary<string/*userid*/, string/*theme*/> _ThemesOfUsers;
         private readonly IDictionary<string/*userid*/, TimeFormat> _TimeFormatsOfUsers;
+        private readonly IDictionary<string/*userid*/, string/*culture*/> _CulturesOfUsers;
         private readonly IDictionary<string/*userid*/, string/*containerid*/> _DefaultContainersOfUsers;
         private readonly IDictionary<string/*userid*/, ProfilePicture> _ProfilePicturesOfUsers;
         private readonly IDictionary<string/*field-definition-id*/, MetadataFieldDefinition> _MetadataFieldDefinitions;
@@ -49,6 +50,7 @@ namespace OpenDMSBackend.Core.Services
             this._Settings = new Dictionary<string, string>();
             this._ThemesOfUsers = new Dictionary<string, string>();
             this._TimeFormatsOfUsers = new Dictionary<string, TimeFormat>();
+            this._CulturesOfUsers = new Dictionary<string, string>();
             this._DefaultContainersOfUsers = new Dictionary<string, string>();
             this._ProfilePicturesOfUsers = new Dictionary<string, ProfilePicture>();
             this._MetadataFieldDefinitions = new Dictionary<string, MetadataFieldDefinition>();
@@ -821,6 +823,15 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void RemoveThemeOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._ThemesOfUsers.Remove(userId);
+            }
+        }
+
+        /// <inheritdoc />
         public TimeFormat? GetTimeFormatOfUser(string userId)
         {
             lock (_Lock)
@@ -835,6 +846,42 @@ namespace OpenDMSBackend.Core.Services
             lock (_Lock)
             {
                 this._TimeFormatsOfUsers[userId] = timeFormat;
+            }
+        }
+
+        /// <inheritdoc />
+        public void RemoveTimeFormatOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._TimeFormatsOfUsers.Remove(userId);
+            }
+        }
+
+        /// <inheritdoc />
+        public string? GetCultureOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                return this._CulturesOfUsers.TryGetValue(userId, out string? culture) ? culture : null;
+            }
+        }
+
+        /// <inheritdoc />
+        public void SetCultureOfUser(string userId, string culture)
+        {
+            lock (_Lock)
+            {
+                this._CulturesOfUsers[userId] = culture;
+            }
+        }
+
+        /// <inheritdoc />
+        public void RemoveCultureOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._CulturesOfUsers.Remove(userId);
             }
         }
 

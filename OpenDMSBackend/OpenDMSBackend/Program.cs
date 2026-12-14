@@ -23,6 +23,7 @@ using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.Logging.GRYLogger;
 using GRYLibrary.Core.Misc;
+using GRYLibrary.Core.Misc.MetaConfiguration.Migrations;
 using GRYLibrary.Core.Misc.FilePath;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
@@ -172,6 +173,12 @@ namespace OpenDMSBackend.Core
                         GUtilities.EnsureDirectoryDoesNotExist(initializationInformation.ApplicationConstants.BaseFolder);
                         GUtilities.EnsureDirectoryExists(initializationInformation.ApplicationConstants.BaseFolder);
                     }
+                    initializationInformation.ApplicationConstants.CustomConfigurationFileMigrations = ConfigurationFileMigration.LoadFromEmbeddedResources(typeof(Program).Assembly, CodeUnitSpecificConstants.ConfigurationFileMigrationsResourceNamePrefix);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.ConfigurationForDLoggingMiddleware.RequestsLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.ManagementSchedulerServiceLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.MetricsServiceLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.AuditLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedAuditLogFilesInDays);
                 };
                 apiServerConfiguration.SetFunctionalInformationAction = (functionalInformation) =>
                 {

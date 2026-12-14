@@ -1,17 +1,14 @@
 <app-frame-work>
   <app-user-area-container>
     <span i18n="@@settings">settings</span>
-    <div class="setting">
-      <span class="setting-label" i18n="@@user.settings.colorscheme">Color scheme</span>
+    <app-user-setting label="Color scheme" i18n-label="@@user.settings.colorscheme" [isSet]="colorScheme() !== null" defaultValue="System" i18n-defaultValue="@@user.settings.colorscheme.system" (unset)="colorSchemeUnset()">
       <ngx-darkmode-toggle-button></ngx-darkmode-toggle-button>
-    </div>
-    <div class="setting">
-      <span class="setting-label" i18n="@@user.settings.language">Language</span>
+    </app-user-setting>
+    <app-user-setting label="Language" i18n-label="@@user.settings.language" [isSet]="preferences.culture !== null" [defaultValue]="labelOfDefaultCulture" (unset)="cultureSelected(null)">
       <!-- The label of the control itself stays empty because the description is already shown left of it. -->
-      <ngx-culture-selector [cultures]="cultures" [selectedCulture]="selectedCulture" label="" (cultureSelected)="cultureSelected($event)"></ngx-culture-selector>
-    </div>
-    <div class="setting">
-      <span class="setting-label" i18n="@@user.settings.timeformat">Time format</span>
+      <ngx-culture-selector [cultures]="cultures" [selectedCulture]="preferences.culture ?? undefined" label="" (cultureSelected)="cultureSelected($event)"></ngx-culture-selector>
+    </app-user-setting>
+    <app-user-setting label="Time format" i18n-label="@@user.settings.timeformat" [isSet]="preferences.timeFormat !== null" defaultValue="ISO 8601" i18n-defaultValue="@@time_format_iso8601" (unset)="timeFormatSelected(null)">
       <!-- No space is reserved below the control for a hint or an error, because it never shows one. -->
       <mat-form-field subscriptSizing="dynamic">
         <mat-select class="time-format-selection" [value]="preferences.timeFormat" (selectionChange)="timeFormatSelected($event.value)" aria-label="Time format" i18n-aria-label="@@user.settings.timeformat">
@@ -35,19 +32,17 @@
           </mat-option>
         </mat-select>
       </mat-form-field>
-    </div>
-    <div class="setting">
-      <span class="setting-label" i18n="@@user.settings.defaultcontainer">Default folder for new documents</span>
+    </app-user-setting>
+    <app-user-setting label="Default folder for new documents" i18n-label="@@user.settings.defaultcontainer" [isSet]="preferences.defaultContainerId !== null" defaultValue="None" i18n-defaultValue="@@user.settings.defaultcontainer.none" (unset)="defaultContainerSelected(null)">
       <!-- No space is reserved below the control for a hint or an error, because it never shows one. -->
       <mat-form-field subscriptSizing="dynamic">
         <mat-select class="default-container-selection" [value]="preferences.defaultContainerId" (selectionChange)="defaultContainerSelected($event.value)" aria-label="Default folder for new documents" i18n-aria-label="@@user.settings.defaultcontainer">
-          <mat-option [value]="null" i18n="@@user.settings.defaultcontainer.none">None</mat-option>
           @for (containerOption of containerOptions; track containerOption.id) {
           <mat-option [value]="containerOption.id">{{containerOption.path.join(' / ')}}</mat-option>
           }
         </mat-select>
       </mat-form-field>
-    </div>
+    </app-user-setting>
     <app-tag-management scope="own"></app-tag-management>
   </app-user-area-container>
 </app-frame-work>

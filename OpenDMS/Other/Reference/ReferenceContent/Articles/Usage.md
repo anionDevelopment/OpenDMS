@@ -12,5 +12,5 @@ For this reason you have to setup an own reverse-proxy which is providing a prop
 This reverse-proxy can then forward the entire OpenDMS-traffic (for frontend and backend) to either http://container-address:8080 or https://container-address:443.
 OpenDMS provides both-endpoints for the following reasons:
 
-- 8080 (HTTP): Can be used as forward-target by your reverse-proxy because it is a little bit more performant (due to missing second TLS-termination) for productive usage. 
+- 8080 (HTTP): Can be used as forward-target by your reverse-proxy because it is a little bit more performant (due to missing second TLS-termination) for productive usage.
 - 443 (HTTPS): Can be used to test the entire app on a development-machine in the context of the `BaseExampleStart`-task: It can be verified that the entire frontend-/backend-communication is working without [CORS](https://developer.mozilla.org/de/docs/Web/HTTP/Guides/CORS)-issues or something similar without the requirement of setting up a reverse-proxy manually.

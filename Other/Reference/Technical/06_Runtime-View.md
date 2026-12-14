@@ -32,7 +32,6 @@ The productive runtime-view is very similar to the "Full test":
 
 ![Model.svg](./Diagrams/RuntimeViewProductive.svg)
 
-
 ## Timezones
 
 When running in containers then there is no system-timezone available anymore.

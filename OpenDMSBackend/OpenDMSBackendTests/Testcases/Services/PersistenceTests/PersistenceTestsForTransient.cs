@@ -148,6 +148,13 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             this.TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormats();
         }
 
+        [TestMethod(DisplayName = nameof(CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiersTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiersTest()
+        {
+            this.CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiers();
+        }
+
         [TestMethod(DisplayName = nameof(ProfilePictureOfUserIsStoredAndReplacedTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public override void ProfilePictureOfUserIsStoredAndReplacedTest()

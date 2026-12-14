@@ -7,9 +7,14 @@ export const timeFormats: TimeFormat[] = ['Iso8601', 'American', 'European'];
 /** The format which is used when no format was chosen, for example because nobody is logged in. */
 export const defaultTimeFormat: TimeFormat = 'Iso8601';
 
+/** Returns the given format if it is a known one and null otherwise, which states that no format was chosen. */
+export function toChosenTimeFormat(timeFormat: string | null | undefined): TimeFormat | null {
+  return timeFormats.find(knownTimeFormat => knownTimeFormat === timeFormat) ?? null;
+}
+
 /** Returns the given format if it is a known one and the default-format otherwise. */
 export function toTimeFormat(timeFormat: string | null | undefined): TimeFormat {
-  return timeFormats.find(knownTimeFormat => knownTimeFormat === timeFormat) ?? defaultTimeFormat;
+  return toChosenTimeFormat(timeFormat) ?? defaultTimeFormat;
 }
 
 /**

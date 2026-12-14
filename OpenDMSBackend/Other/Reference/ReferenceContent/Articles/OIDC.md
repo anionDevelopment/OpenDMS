@@ -19,14 +19,14 @@ The scopes `openid profile email` are requested. The claims `sub`, `preferred_us
 The providers are configured in the list `OIDCProviders` of the application-specific configuration in the configuration-file which the backend generates on its first start (see [the installation-article](./Installation.md)).
 One entry per provider has the following properties:
 
-| Property     | Meaning                                                                                              | Example                                                      |
-| ------------ | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| Id           | Unique id of the provider within OpenDMS. The users of this provider are assigned to it by this id.   | `keycloak`                                                   |
-| DisplayName  | Label of the provider in the login-form.                                                             | `Keycloak`                                                   |
-| Authority    | Issuer-url of the provider. Must be an https-url.                                                    | `https://identitymanagement.example.com/realms/example`      |
-| ClientId     | Client-id of the client in the provider.                                                             | `opendms`                                                    |
-| ClientSecret | Client-secret of the confidential client.                                                            | (value from the "Credentials"-tab)                           |
-| RedirectUri  | Callback-page of the frontend. Must be identical to the redirect-uri configured in the provider.     | `https://opendms.example.com/oidc-callback`                  |
+| Property     | Meaning                                                                                             | Example                                                 |
+| ------------ | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Id           | Unique id of the provider within OpenDMS. The users of this provider are assigned to it by this id. | `keycloak`                                              |
+| DisplayName  | Label of the provider in the login-form.                                                            | `Keycloak`                                              |
+| Authority    | Issuer-url of the provider. Must be an https-url.                                                   | `https://identitymanagement.example.com/realms/example` |
+| ClientId     | Client-id of the client in the provider.                                                            | `opendms`                                               |
+| ClientSecret | Client-secret of the confidential client.                                                           | (value from the "Credentials"-tab)                      |
+| RedirectUri  | Callback-page of the frontend. Must be identical to the redirect-uri configured in the provider.    | `https://opendms.example.com/oidc-callback`             |
 
 The configuration-file contains the client-secret, so it must not be readable for others.
 

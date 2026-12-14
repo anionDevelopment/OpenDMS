@@ -897,17 +897,41 @@
         <source>Logout</source>
       </segment>
     </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment>
+        <source>unset</source>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment>
+        <source>Not set. Default:</source>
+      </segment>
+    </unit>
     <unit id="user.settings.colorscheme">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
       <segment>
         <source>Color scheme</source>
       </segment>
     </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment>
+        <source>System</source>
+      </segment>
+    </unit>
     <unit id="user.settings.language">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:7</note>
       </notes>
       <segment>
         <source>Language</source>
@@ -915,8 +939,8 @@
     </unit>
     <unit id="user.settings.timeformat">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,15</note>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:17</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:11</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14</note>
       </notes>
       <segment>
         <source>Time format</source>
@@ -924,7 +948,8 @@
     </unit>
     <unit id="time_format_iso8601">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:19,21</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:11</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16,18</note>
       </notes>
       <segment>
         <source>ISO 8601</source>
@@ -932,7 +957,7 @@
     </unit>
     <unit id="time_format_american">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:25,27</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:22,24</note>
       </notes>
       <segment>
         <source>American</source>
@@ -940,7 +965,7 @@
     </unit>
     <unit id="time_format_european">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:31,33</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:28,30</note>
       </notes>
       <segment>
         <source>European</source>
@@ -948,8 +973,8 @@
     </unit>
     <unit id="user.settings.defaultcontainer">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:40,41</note>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:43</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:36</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:39</note>
       </notes>
       <segment>
         <source>Default folder for new documents</source>
@@ -957,7 +982,7 @@
     </unit>
     <unit id="user.settings.defaultcontainer.none">
       <notes>
-        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:44,45</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:36</note>
       </notes>
       <segment>
         <source>None</source>
