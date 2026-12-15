@@ -32,6 +32,7 @@ using Microsoft.Extensions.Logging;
 using OpenDMSBackend.Core.BackgroundServices;
 using OpenDMSBackend.Core.Configuration;
 using OpenDMSBackend.Core.Constants;
+using OpenDMSBackend.Core.Middleware;
 using OpenDMSBackend.Core.Misc;
 using OpenDMSBackend.Core.Misc.Logger;
 using OpenDMSBackend.Core.Services;
@@ -99,8 +100,8 @@ namespace OpenDMSBackend.Core
                     };
                     initializationInformation.ApplicationConstants.ListenOnEveryIP = this.ListenOnEveryIP;
                     initializationInformation.ApplicationConstants.KnownTypes.Add(typeof(CodeUnitSpecificConfiguration));
-                    initializationInformation.ApplicationConstants.AuthenticationMiddleware = typeof(AuthSMiddleware);
-                    initializationInformation.ApplicationConstants.AuthorizationMiddleware = typeof(AutSRMiddleware);
+                    initializationInformation.ApplicationConstants.AuthenticationMiddleware = typeof(OpenDMSAuthenticationMiddleware);
+                    initializationInformation.ApplicationConstants.AuthorizationMiddleware = typeof(OpenDMSAuthorizationMiddleware);
                     initializationInformation.ApplicationConstants.LoggingMiddleware = typeof(DRequestLoggingMiddleware);
                     initializationInformation.ApplicationConstants.ExceptionManagerMiddleware = typeof(DefaultExceptionHandlerMiddleware);
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.RegistrationIsEnabled = true;

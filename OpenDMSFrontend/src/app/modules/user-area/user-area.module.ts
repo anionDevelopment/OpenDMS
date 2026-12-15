@@ -48,6 +48,7 @@ import { DocumentMetadataComponent } from './document-metadata/document-metadata
 import { DocumentTagsComponent } from './document-tags/document-tags.component';
 import { DocumentRetentionComponent } from './document-retention/document-retention.component';
 import { TagManagementComponent } from './tag-management/tag-management.component';
+import { AccessTokensComponent } from './access-tokens/access-tokens.component';
 import { UserDisplayNameComponent } from './user-display-name/user-display-name.component';
 
 @NgModule({
@@ -76,6 +77,7 @@ import { UserDisplayNameComponent } from './user-display-name/user-display-name.
     UserDisplayNameComponent,
     UserSettingComponent,
     UserSettingsComponent,
+    AccessTokensComponent,
     SearchComponent,
     TagManagementComponent,
     ViewDocumentComponent,

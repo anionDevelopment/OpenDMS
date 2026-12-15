@@ -121,6 +121,17 @@ entity "Tags" {
   OwnerUserId : character varying
 }
 
+entity "UserAccessTokens" {
+  * Id : character varying <<PK>>
+  --
+  ExpiredMoment : timestamp with time zone
+  IsAllowedToModify : boolean <<NOT NULL>>
+  IsAllowedToRetrieveSensitiveData : boolean <<NOT NULL>>
+  Name : character varying
+  UserId : character varying <<NOT NULL>>
+  ValueHash : character varying <<NOT NULL>>
+}
+
 entity "UserProfilePictures" {
   * UserId : character varying <<PK>>
   --
@@ -180,6 +191,7 @@ entity "Users" {
 "RefreshToken" }o--|| "Users" : UserId
 "Role_InheritedRoles" }o--|| "Roles" : InheritedRoleId
 "Role_InheritedRoles" }o--|| "Roles" : RoleId
+"UserAccessTokens" }o--|| "Users" : UserId
 "UserProfilePictures" }o--|| "Users" : UserId
 "UserSettingsCulture" }o--|| "Users" : UserId
 "UserSettingsDefaultContainer" }o--|| "Users" : UserId

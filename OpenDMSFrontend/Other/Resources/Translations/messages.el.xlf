@@ -218,6 +218,198 @@
         <target>Η σύνδεση απέτυχε. Παρακαλώ προσπαθήστε ξανά.</target>
       </segment>
     </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Δοχεία πρόσβασης</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>Μια πρόσβαση token επιτρέπει σε έναν πελάτη όπως ένα σενάριο ή μια εφαρμογή ενεργεί για λογαριασμό σας χωρίς το όνομα χρήστη και τον κωδικό πρόσβασης σας. Μπορεί να διαβάσει δεδομένα που δεν είναι ευαίσθητα. Αν μπορεί επίσης να τροποποιήσει και να ανακτήσει ευαίσθητα δεδομένα όπως το περιεχόμενο των εγγράφων επιλέγεται όταν δημιουργείται και δεν μπορεί να αλλάξει μετά. Δεν μπορεί να συνδεθεί, να αλλάξει το λογαριασμό σας ή να διαχειριστεί τα σημεία πρόσβασης.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Όνομα</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Ισχύει έως</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Επιτρέπεται η τροποποίηση</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Επιτρέπεται η ανάκτηση ευαίσθητων δεδομένων</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Δημιουργία υποδοχής πρόσβασης</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Ελήφθη το νέο σημείο πρόσβασης τώρα. Δεν φαίνεται ξανά. Σημειώστε επίσης την ταυτότητα του, ο παρακάτω κατάλογος προσδιορίζει το σύμβολο μόνο με την ταυτότητά του.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>Ταυτότητα</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Ένδειξη πρόσβασης</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Δεν έχετε δημιουργήσει ακόμα ένα στοιχείο πρόσβασης.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Όνομα</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>Ταυτότητα</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Λήγει</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Ποτέ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Επιτρέπεται η τροποποίηση</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Ναι</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Όχι</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Επιτρέπεται η ανάκτηση ευαίσθητων δεδομένων</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Επιλογές</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Διαγραφή υποδοχής πρόσβασης</target>
+      </segment>
+    </unit>
     <unit id="delete_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>

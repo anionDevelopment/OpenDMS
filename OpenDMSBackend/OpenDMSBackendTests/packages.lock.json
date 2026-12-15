@@ -27,9 +27,9 @@
       },
       "GRYLibrary": {
         "type": "Direct",
-        "requested": "[2.1.17, 2.1.17]",
-        "resolved": "2.1.17",
-        "contentHash": "M6ytNbxkccmS4pc8vwKHT1hUQ4pkNupNstJ+gtmrRC3ZejPLhkGPKwYhXVlhgp531ZRM9780FMdRmTBGAx/LMw=="
+        "requested": "[2.1.18, 2.1.18]",
+        "resolved": "2.1.18",
+        "contentHash": "JdBxlNLzKn1hRM5/mszecknnCARvZxsGpSxCTTtoyo9s9zk6WY29/trXKzjO1/QpY18Chlmfw7Ami97uuW2tSg=="
       },
       "Microsoft.AspNetCore.Http": {
         "type": "Direct",
@@ -711,7 +711,7 @@
         "dependencies": {
           "CommandLineParser": "[2.9.1, 2.9.1]",
           "ExtendedXmlSerializer": "[3.10.0, 3.10.0]",
-          "GRYLibrary": "[2.1.17, 2.1.17]",
+          "GRYLibrary": "[2.1.18, 2.1.18]",
           "HtmlAgilityPack": "[1.12.4, 1.12.4]",
           "Microsoft.AspNetCore.Http": "[2.3.9, 2.3.9]",
           "Microsoft.CSharp": "[4.7.0, 4.7.0]",

@@ -18,6 +18,8 @@ model/documentDTO.ts
 model/documentPreviewDTO.ts
 model/folderDTO.ts
 model/generalSettingsDTO.ts
+model/generateUserAccessTokenDTO.ts
+model/generatedUserAccessTokenDTO.ts
 model/metadataFieldDefinitionCreationDTO.ts
 model/metadataFieldDefinitionDTO.ts
 model/models.ts
@@ -33,6 +35,7 @@ model/stringValueDTO.ts
 model/tagCreationDTO.ts
 model/tagDTO.ts
 model/tagUpdateDTO.ts
+model/userAccessTokenDTO.ts
 model/userInformationDTO.ts
 model/userOverviewDTO.ts
 model/userPreferencesDTO.ts

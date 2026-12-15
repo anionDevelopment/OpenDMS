@@ -4,6 +4,7 @@ using GRYLibrary.Core.APIServer.Services.Interfaces;
 using GRYLibrary.Core.APIServer.Services.Logger;
 using GRYLibrary.Core.APIServer.Services.Res;
 using GRYLibrary.Core.APIServer.Settings;
+using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.Exceptions;
 using GRYLibrary.Core.Logging.GeneralPurposeLogger;
@@ -628,6 +629,63 @@ namespace OpenDMSBackend.Core.Services
             }
             this._Persistence.SetSetting(CodeUnitSpecificConstants.SettingKeySelfRegistrationIsEnabled, enabled.ToString());
             this._AuditLog.Logger.Log($"Setting '{CodeUnitSpecificConstants.SettingKeySelfRegistrationIsEnabled}' set to '{enabled}' by user '{requesterUserId}'.", Microsoft.Extensions.Logging.LogLevel.Information);
+        }
+
+        /// <inheritdoc />
+        public GeneratedUserAccessToken GenerateUserAccessToken(string userId, string? name, DateTimeOffset? expiredMoment, AccessTokenPermissions permissions)
+        {
+            string? trimmedName = string.IsNullOrWhiteSpace(name) ? null : name.Trim();
+            if (trimmedName != null && CodeUnitSpecificConstants.UserAccessTokenMaximalNameLength < trimmedName.Length)
+            {
+                throw new BadRequestException($"The name of an access-token must not be longer than {CodeUnitSpecificConstants.UserAccessTokenMaximalNameLength} characters.");
+            }
+            if (expiredMoment.HasValue && expiredMoment.Value <= this._TimeService.GetCurrentTimeInUTCAsDateTimeOffset())
+            {
+                throw new BadRequestException("The expiration-moment of an access-token must be in the future.");
+            }
+            string value = GRYLibrary.Core.Misc.Utilities.GenerateSecureRandomValue(CodeUnitSpecificConstants.UserAccessTokenPrefix, CodeUnitSpecificConstants.UserAccessTokenAmountOfRandomCharacters);
+            UserAccessToken token = new UserAccessToken(GRYLibrary.Core.Misc.Utilities.GenerateSecureRandomValue(), userId, trimmedName, HashUserAccessTokenValue(value), expiredMoment, permissions);
+            this._Persistence.AddUserAccessToken(token);
+            this._AuditLog.Logger.Log($"User with id {userId} generated the access-token with id {token.Id} (allowed to modify: {permissions.IsAllowedToModify}, allowed to retrieve sensitive data: {permissions.IsAllowedToRetrieveSensitiveData}).", Microsoft.Extensions.Logging.LogLevel.Information);
+            return new GeneratedUserAccessToken(token, value);
+        }
+
+        /// <inheritdoc />
+        public IList<UserAccessToken> GetUserAccessTokensOfUser(string userId)
+        {
+            return this._Persistence.GetUserAccessTokensOfUser(userId);
+        }
+
+        /// <inheritdoc />
+        public void DeleteUserAccessToken(string userId, string userAccessTokenId)
+        {
+            if (!this._Persistence.DeleteUserAccessToken(userId, userAccessTokenId))
+            {
+                throw new KeyNotFoundException($"The user has no access-token with id '{userAccessTokenId}'.");
+            }
+            this._AuditLog.Logger.Log($"User with id {userId} deleted the access-token with id {userAccessTokenId}.", Microsoft.Extensions.Logging.LogLevel.Information);
+        }
+
+        /// <inheritdoc />
+        public UserAccessToken? GetUsableUserAccessToken(string value)
+        {
+            if (!value.StartsWith(CodeUnitSpecificConstants.UserAccessTokenPrefix + "_", StringComparison.Ordinal))
+            {
+                return null;
+            }
+            UserAccessToken? token = this._Persistence.GetUserAccessTokenByValueHash(HashUserAccessTokenValue(value));
+            if (token == null || token.IsExpiredAt(this._TimeService.GetCurrentTimeInUTCAsDateTimeOffset()))
+            {
+                return null;
+            }
+            return token;
+        }
+
+        /// <summary>Returns the hex-encoded sha256-hash of the value of an access-token, which is the only thing about the value which is stored.</summary>
+        /// <remarks>A salt is not required because the value is a long random value and not a password chosen by a person.</remarks>
+        private static string HashUserAccessTokenValue(string value)
+        {
+            return GRYLibrary.Core.Misc.Utilities.ByteArrayToHexString(new GRYLibrary.Core.Crypto.SHA256().Hash(GRYLibrary.Core.Misc.Utilities.StringToByteArray(value)));
         }
 
         /// <inheritdoc />

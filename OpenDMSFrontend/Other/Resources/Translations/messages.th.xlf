@@ -218,6 +218,198 @@
         <target>การล็อกอินล้มเหลว กรุณาลองอีกครั้ง.</target>
       </segment>
     </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>สัญลักษณ์เข้าใช้</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>สัญลักษณ์เข้าใช้จะทําให้โปรแกรมลูกข่ายเช่นสคริปต์ หรือการกระทํากับโปรแกรมในนามของคุณ โดยไม่ต้องใช้ชื่อผู้ใช้และรหัสผ่านของคุณ มันสามารถอ่านข้อมูลที่ไม่ละเอียดอ่อน จะทําการแก้ไขและดึงข้อมูลสําคัญต่างๆ เช่น เนื้อหาของเอกสารถูกเลือกไว้หรือไม่ เมื่อสร้างและไม่สามารถเปลี่ยนแปลงได้ในภายหลัง ไม่สามารถล็อกอินได้ เปลี่ยนบัญชีผู้ใช้ หรือจัดการการเข้าใช้.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>ชื่อ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>ใช้ได้จนถึง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>อนุญาตให้แก้ไข</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>อนุญาตให้รับข้อมูลสําคัญได้</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>สร้างสัญลักษณ์เข้าใช้</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>คัดลอกเครื่องหมายเข้าใหม่เดี๋ยวนี้ มันไม่ได้แสดงอีกครั้ง โปรด สังเกต บัตร ประจํา ตัว มัน ด้วย เช่น กัน รายการ ข้าง ล่าง นี้ ระบุ เครื่องหมาย เฉพาะ แต่ โดย บัตร.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>หมายเลข</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>ตั๋วเข้าใช้</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>คุณยังไม่ได้สร้างสัญลักษณ์เข้าใช้.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>ชื่อ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>หมายเลข</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>หมดอายุ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>ไม่เลย</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>อนุญาตให้แก้ไข</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>ใช่</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>ไม่</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>อนุญาตให้รับข้อมูลสําคัญได้</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>ตัวเลือก</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>ลบสัญลักษณ์เข้าใช้</target>
+      </segment>
+    </unit>
     <unit id="delete_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>

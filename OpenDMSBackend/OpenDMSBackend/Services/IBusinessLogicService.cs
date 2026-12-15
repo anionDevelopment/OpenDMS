@@ -1,7 +1,9 @@
 using GRYLibrary.Core.APIServer.CommonAuthenticationTypes;
+using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.Misc;
 using OpenDMSBackend.Core.Model.BusinessTypes;
 using OpenDMSBackend.Core.Model.DTOs;
+using System;
 using System.Collections.Generic;
 using System.Net;
 
@@ -90,6 +92,30 @@ namespace OpenDMSBackend.Core.Services
         /// <param name="requesterUserId">The id of the user requesting the operation.</param>
         /// <param name="enabled">Whether self-registration should be enabled.</param>
         public void SetSelfRegistrationIsEnabled(string requesterUserId, bool enabled);
+
+        /// <summary>Generates a new access-token for the given user. Only the hash of its value is stored.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="name">The optional name of the token. It is trimmed; an empty name is treated as no name.</param>
+        /// <param name="expiredMoment">The optional moment from which on the token is rejected. It must be in the future.</param>
+        /// <param name="permissions">The permissions of the token. They can not be changed afterwards.</param>
+        /// <returns>The stored token and its value, which is available only now.</returns>
+        public GeneratedUserAccessToken GenerateUserAccessToken(string userId, string? name, DateTimeOffset? expiredMoment, AccessTokenPermissions permissions);
+
+        /// <summary>Returns all access-tokens which the given user generated, including the expired ones.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <returns>The tokens, ordered by their id.</returns>
+        public IList<UserAccessToken> GetUserAccessTokensOfUser(string userId);
+
+        /// <summary>Deletes an access-token of the given user.</summary>
+        /// <param name="userId">The id of the user.</param>
+        /// <param name="userAccessTokenId">The id of the token.</param>
+        /// <exception cref="KeyNotFoundException">If the user has no token with this id (also if the token belongs to another user).</exception>
+        public void DeleteUserAccessToken(string userId, string userAccessTokenId);
+
+        /// <summary>Returns the access-token with the given value if it can be used for an authentication.</summary>
+        /// <param name="value">The value which a client sent.</param>
+        /// <returns>The token, or <see langword="null"/> if the value is not the value of a token or if the token is expired.</returns>
+        public UserAccessToken? GetUsableUserAccessToken(string value);
 
         /// <summary>Returns the color-scheme the given user chose.</summary>
         /// <param name="userId">The id of the user.</param>

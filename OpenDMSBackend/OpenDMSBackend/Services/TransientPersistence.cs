@@ -22,6 +22,7 @@ namespace OpenDMSBackend.Core.Services
         private readonly IDictionary<string/*storagelocation-id*/, ISet<string>/*user-ids*/> _StorageLocationEditGrants;
         private readonly IDictionary<string/*key*/, string/*value*/> _Settings;
         private readonly IDictionary<string/*userid*/, string/*theme*/> _ThemesOfUsers;
+        private readonly IDictionary<string/*id*/, UserAccessToken> _UserAccessTokens = new Dictionary<string, UserAccessToken>();
         private readonly IDictionary<string/*userid*/, TimeFormat> _TimeFormatsOfUsers;
         private readonly IDictionary<string/*userid*/, string/*culture*/> _CulturesOfUsers;
         private readonly IDictionary<string/*userid*/, string/*containerid*/> _DefaultContainersOfUsers;
@@ -79,6 +80,7 @@ namespace OpenDMSBackend.Core.Services
             this._StorageLocationEditGrants.Clear();
             this._Settings.Clear();
             this._ThemesOfUsers.Clear();
+            this._UserAccessTokens.Clear();
             this._TimeFormatsOfUsers.Clear();
             this._DefaultContainersOfUsers.Clear();
             this._ProfilePicturesOfUsers.Clear();
@@ -802,6 +804,43 @@ namespace OpenDMSBackend.Core.Services
             {
                 this._Settings[key] = value;
             }
+        }
+
+        /// <inheritdoc />
+        public void AddUserAccessToken(UserAccessToken userAccessToken)
+        {
+            //the same constraints as in the database.
+            if (this._UserAccessTokens.ContainsKey(userAccessToken.Id))
+            {
+                throw new ArgumentException($"An access-token with id '{userAccessToken.Id}' already exists.");
+            }
+            if (this._UserAccessTokens.Values.Any(token => token.ValueHash == userAccessToken.ValueHash))
+            {
+                throw new ArgumentException("An access-token with the same value already exists.");
+            }
+            this._UserAccessTokens[userAccessToken.Id] = userAccessToken;
+        }
+
+        /// <inheritdoc />
+        public IList<UserAccessToken> GetUserAccessTokensOfUser(string userId)
+        {
+            return this._UserAccessTokens.Values.Where(token => token.UserId == userId).OrderBy(token => token.Id, StringComparer.Ordinal).ToList();
+        }
+
+        /// <inheritdoc />
+        public UserAccessToken? GetUserAccessTokenByValueHash(string valueHash)
+        {
+            return this._UserAccessTokens.Values.SingleOrDefault(token => token.ValueHash == valueHash);
+        }
+
+        /// <inheritdoc />
+        public bool DeleteUserAccessToken(string userId, string userAccessTokenId)
+        {
+            if (this._UserAccessTokens.TryGetValue(userAccessTokenId, out UserAccessToken? token) && token.UserId == userId)
+            {
+                return this._UserAccessTokens.Remove(userAccessTokenId);
+            }
+            return false;
         }
 
         /// <inheritdoc />

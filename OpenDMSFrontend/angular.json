@@ -159,7 +159,16 @@
           "uz": "Other/Resources/Translations/messages.uz.xlf",
           "ve": "Other/Resources/Translations/messages.ve.xlf",
           "xh": "Other/Resources/Translations/messages.xh.xlf",
-          "zu": "Other/Resources/Translations/messages.zu.xlf"
+          "zu": "Other/Resources/Translations/messages.zu.xlf",
+          "gu": "Other/Resources/Translations/messages.gu.xlf",
+          "ha": "Other/Resources/Translations/messages.ha.xlf",
+          "jv": "Other/Resources/Translations/messages.jv.xlf",
+          "kn": "Other/Resources/Translations/messages.kn.xlf",
+          "ku": "Other/Resources/Translations/messages.ku.xlf",
+          "mr": "Other/Resources/Translations/messages.mr.xlf",
+          "pa": "Other/Resources/Translations/messages.pa.xlf",
+          "su": "Other/Resources/Translations/messages.su.xlf",
+          "te": "Other/Resources/Translations/messages.te.xlf"
         }
       },
       "architect": {

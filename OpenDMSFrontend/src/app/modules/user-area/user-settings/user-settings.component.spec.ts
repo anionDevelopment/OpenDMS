@@ -47,6 +47,15 @@ class MockUserAreaContainerComponent { }
 })
 class MockTagManagementComponent { }
 
+//the access-tokens are tested by their own testcases; here they are only replaced so that the settings-page can be rendered.
+@Component({
+  selector: 'app-access-tokens',
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
+  template: ''
+})
+class MockAccessTokensComponent { }
+
 describe('UserSettingsComponent', () => {
   let component: UserSettingsComponent;
   let fixture: ComponentFixture<UserSettingsComponent>;
@@ -75,6 +84,7 @@ describe('UserSettingsComponent', () => {
         UserDisplayNameComponent,
         MockUserAreaContainerComponent,
         MockTagManagementComponent,
+        MockAccessTokensComponent,
         UserSettingComponent,
         UserSettingsComponent,
       ],

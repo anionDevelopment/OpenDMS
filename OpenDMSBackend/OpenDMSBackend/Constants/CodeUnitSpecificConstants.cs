@@ -11,6 +11,15 @@ namespace OpenDMSBackend.Core.Constants
         /// </summary>
         internal const string ConfigurationFileMigrationsResourceNamePrefix = "OpenDMSBackend.ConfigurationFileMigrations.";
 
+        /// <summary>The prefix of the value of every access-token which a user generates (see <see cref="Model.BusinessTypes.UserAccessToken"/>). It lets a client and the authentication recognize such a token.</summary>
+        public const string UserAccessTokenPrefix = "opendms";
+
+        /// <summary>The amount of random hex-characters of the value of an access-token which a user generates (256 bit).</summary>
+        public const int UserAccessTokenAmountOfRandomCharacters = 64;
+
+        /// <summary>The maximal length of the name of an access-token which a user generates (the length of the column in the database).</summary>
+        public const int UserAccessTokenMaximalNameLength = 255;
+
         /// <summary>
         /// The rotation-interval of the logfiles: every day (in UTC) gets its own logfile.
         /// </summary>

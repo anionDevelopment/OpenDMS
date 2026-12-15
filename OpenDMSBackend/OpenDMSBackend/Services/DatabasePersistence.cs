@@ -1614,6 +1614,85 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void AddUserAccessToken(UserAccessToken userAccessToken)
+        {
+            this.RunTransaction(nameof(AddUserAccessToken), true, (cmd) =>
+            {
+                cmd.CommandText = this._SQLProvider.GetScriptAddUserAccessToken();
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", userAccessToken.Id));
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userAccessToken.UserId));
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Name", userAccessToken.Name, typeof(string)));
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("ValueHash", userAccessToken.ValueHash));
+                //the moment is stored in utc (see ReadUserAccessToken).
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("ExpiredMoment", userAccessToken.ExpiredMoment?.ToUniversalTime(), typeof(DateTimeOffset)));
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("IsAllowedToModify", userAccessToken.Permissions.IsAllowedToModify));
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("IsAllowedToRetrieveSensitiveData", userAccessToken.Permissions.IsAllowedToRetrieveSensitiveData));
+                cmd.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public IList<UserAccessToken> GetUserAccessTokensOfUser(string userId)
+        {
+            return this.RunTransaction<IList<UserAccessToken>>(nameof(GetUserAccessTokensOfUser), true, (cmd) =>
+            {
+                cmd.CommandText = this._SQLProvider.GetScriptGetUserAccessTokensOfUser();
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                using DbDataReader reader = cmd.ExecuteReader();
+                IList<UserAccessToken> result = new List<UserAccessToken>();
+                while (reader.Read())
+                {
+                    result.Add(ReadUserAccessToken(reader));
+                }
+                return result;
+            })[0]!;
+        }
+
+        /// <inheritdoc />
+        public UserAccessToken? GetUserAccessTokenByValueHash(string valueHash)
+        {
+            return this.RunTransaction<UserAccessToken?>(nameof(GetUserAccessTokenByValueHash), true, (cmd) =>
+            {
+                cmd.CommandText = this._SQLProvider.GetScriptGetUserAccessTokenByValueHash();
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("ValueHash", valueHash));
+                using DbDataReader reader = cmd.ExecuteReader();
+                if (reader.Read())
+                {
+                    return ReadUserAccessToken(reader);
+                }
+                else
+                {
+                    return null;
+                }
+            })[0];
+        }
+
+        /// <inheritdoc />
+        public bool DeleteUserAccessToken(string userId, string userAccessTokenId)
+        {
+            return this.RunTransaction<bool>(nameof(DeleteUserAccessToken), true, (cmd) =>
+            {
+                cmd.CommandText = this._SQLProvider.GetScriptDeleteUserAccessToken();
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", userAccessTokenId));
+                cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("UserId", userId));
+                return 0 < cmd.ExecuteNonQuery();
+            })[0];
+        }
+
+        /// <summary>Reads a row of the statements which select "Id", "UserId", "Name", "ValueHash", "ExpiredMoment", "IsAllowedToModify" and "IsAllowedToRetrieveSensitiveData" of the table "UserAccessTokens".</summary>
+        private static UserAccessToken ReadUserAccessToken(DbDataReader reader)
+        {
+            DateTimeOffset? expiredMoment = null;
+            if (!reader.IsDBNull(4))
+            {
+                //the moment is stored in utc (see AddUserAccessToken).
+                expiredMoment = new DateTimeOffset(DateTime.SpecifyKind(reader.GetDateTime(4), DateTimeKind.Utc));
+            }
+            AccessTokenPermissions permissions = new AccessTokenPermissions(reader.GetBoolean(5), reader.GetBoolean(6));
+            return new UserAccessToken(reader.GetString(0), reader.GetString(1), DBUtilities.GetNullableValue<string>(reader, 2), reader.GetString(3), expiredMoment, permissions);
+        }
+
+        /// <inheritdoc />
         public string? GetThemeOfUser(string userId)
         {
             return this.RunTransaction(nameof(GetThemeOfUser), true, (command) =>

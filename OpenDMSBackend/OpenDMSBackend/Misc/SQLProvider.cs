@@ -70,6 +70,30 @@ namespace OpenDMSBackend.Core.Misc
         }
 
         /// <inheritdoc />
+        public string GetScriptAddUserAccessToken()
+        {
+            return this.LoadSQLScript("AddUserAccessToken");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetUserAccessTokensOfUser()
+        {
+            return this.LoadSQLScript("GetUserAccessTokensOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetUserAccessTokenByValueHash()
+        {
+            return this.LoadSQLScript("GetUserAccessTokenByValueHash");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptDeleteUserAccessToken()
+        {
+            return this.LoadSQLScript("DeleteUserAccessToken");
+        }
+
+        /// <inheritdoc />
         public string GetScriptRemoveThemeOfUser()
         {
             return this.LoadSQLScript("RemoveThemeOfUser");

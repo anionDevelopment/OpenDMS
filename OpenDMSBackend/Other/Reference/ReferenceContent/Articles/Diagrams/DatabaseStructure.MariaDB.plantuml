@@ -121,6 +121,17 @@ entity "Tags" {
   OwnerUserId : varchar
 }
 
+entity "UserAccessTokens" {
+  * Id : varchar <<PK>>
+  --
+  ExpiredMoment : datetime
+  IsAllowedToModify : tinyint <<NOT NULL>>
+  IsAllowedToRetrieveSensitiveData : tinyint <<NOT NULL>>
+  Name : varchar
+  UserId : varchar <<NOT NULL>>
+  ValueHash : varchar <<NOT NULL>>
+}
+
 entity "UserProfilePictures" {
   * UserId : varchar <<PK>>
   --
@@ -180,6 +191,7 @@ entity "Users" {
 "RefreshToken" }o--|| "Users" : UserId
 "Role_InheritedRoles" }o--|| "Roles" : InheritedRoleId
 "Role_InheritedRoles" }o--|| "Roles" : RoleId
+"UserAccessTokens" }o--|| "Users" : UserId
 "UserProfilePictures" }o--|| "Users" : UserId
 "UserSettingsCulture" }o--|| "Users" : UserId
 "UserSettingsDefaultContainer" }o--|| "Users" : UserId

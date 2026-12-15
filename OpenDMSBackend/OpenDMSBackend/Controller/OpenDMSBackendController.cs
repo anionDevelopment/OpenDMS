@@ -80,6 +80,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [ProducesResponseType(typeof(DocumentPreviewDTO[]), StatusCodes.Status200OK)]
         [Route(nameof(GetVersionHistory))]
+        [ReadOnlyOperation]
+        [RetrievesSensitiveData]
         public IActionResult GetVersionHistory([FromQuery] string documentId)
         {
             return this.Ok(this._BusinessLogicService.GetVersionHistory(this.GetUser().Id, documentId).Select(preview => preview.ToDTO()));
@@ -249,6 +251,7 @@ namespace OpenDMSBackend.Core.Controller
         [Authorize(CodeUnitSpecificConstants.RolenameUsers)]
         [Route($"{nameof(GetModerators)}/{{{nameof(contentId)}}}")]
         [ProducesResponseType(typeof(string[]), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
         public IActionResult GetModerators([FromRoute] string contentId)
         {
             return this.Ok(this._BusinessLogicService.GetModerators(this.GetUser().Id, contentId));
@@ -275,6 +278,7 @@ namespace OpenDMSBackend.Core.Controller
         [Authorize(CodeUnitSpecificConstants.RolenameUsers)]
         [Route($"{nameof(GetStorageLocation)}/{{{nameof(id)}}}")]
         [ProducesResponseType(typeof(StorageLocationDTO), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
         public IActionResult GetStorageLocation(string id)
         {
             return this.Ok(this._BusinessLogicService.GetStorageLocation(this.GetUser().Id, id).ToDTO());
@@ -287,6 +291,7 @@ namespace OpenDMSBackend.Core.Controller
         [Authorize(CodeUnitSpecificConstants.RolenameUsers)]
         [Route($"{nameof(GetAllViewableStorageLocations)}")]
         [ProducesResponseType(typeof(StorageLocationDTO[]), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
         public IActionResult GetAllViewableStorageLocations()
         {
             return this.Ok(this._BusinessLogicService.GetAllViewableStorageLocations(this.GetUser().Id).Select(sl => sl.ToDTO()));
@@ -300,6 +305,7 @@ namespace OpenDMSBackend.Core.Controller
         [Authorize(CodeUnitSpecificConstants.RolenameUsers)]
         [Route($"{nameof(GetFolder)}/{{{nameof(id)}}}")]
         [ProducesResponseType(typeof(FolderDTO), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
         public IActionResult GetFolder(string id)
         {
             return this.Ok(this._BusinessLogicService.GetFolder(this.GetUser().Id, id).ToDTO());
@@ -313,6 +319,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [ProducesResponseType(typeof(DocumentPreviewDTO[]), StatusCodes.Status200OK)]
         [Route(nameof(Search))]
+        [ReadOnlyOperation]
+        [RetrievesSensitiveData]
         public IActionResult Search([FromQuery] string searchTerm)
         {
             return this.Ok(this._BusinessLogicService.Search(this.GetUser().Id, searchTerm).Select(searchResult => searchResult.ToDTO()));
@@ -326,6 +334,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [Route(nameof(GetDocument))]
         [ProducesResponseType(typeof(DocumentDTO), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
+        [RetrievesSensitiveData]
         public IActionResult GetDocument([FromQuery] string id)
         {
             return this.Ok(this._BusinessLogicService.GetDocument(this.GetUser().Id, id).ToDTO());
@@ -339,6 +349,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [Route(nameof(GetDocumentFromReadableId))]
         [ProducesResponseType(typeof(DocumentDTO), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
+        [RetrievesSensitiveData]
         public IActionResult GetDocumentFromReadableId([FromQuery] uint readableId)
         {
             return this.Ok(this._BusinessLogicService.GetDocumentFromReadableId(this.GetUser().Id, readableId).ToDTO());
@@ -352,6 +364,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [Route(nameof(GetDocumentPreview))]
         [ProducesResponseType(typeof(DocumentPreviewDTO), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
+        [RetrievesSensitiveData]
         public IActionResult GetDocumentPreview([FromQuery] string id)
         {
             return this.Ok(this._BusinessLogicService.GetDocumentPreview(this.GetUser().Id, id).ToDTO());
@@ -364,6 +378,8 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [ProducesResponseType(typeof(DocumentPreviewDTO[]), StatusCodes.Status200OK)]
         [Route(nameof(GetLatestDocuments))]
+        [ReadOnlyOperation]
+        [RetrievesSensitiveData]
         public IActionResult GetLatestDocuments()
         {
             return this.Ok(this._BusinessLogicService.GetLatestDocuments(this.GetUser().Id).Select(preview => preview.ToDTO()));
@@ -376,6 +392,7 @@ namespace OpenDMSBackend.Core.Controller
         [HttpPut]
         [ProducesResponseType(typeof(TagDTO[]), StatusCodes.Status200OK)]
         [Route(nameof(GetTags))]
+        [ReadOnlyOperation]
         public IActionResult GetTags()
         {
             return this.Ok(this._BusinessLogicService.GetTags(this.GetUser().Id));
@@ -504,6 +521,7 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [ProducesResponseType(typeof(GeneralSettingsDTO), StatusCodes.Status200OK)]
         [Route(nameof(GetGeneralSettings))]
+        [ReadOnlyOperation]
         public IActionResult GetGeneralSettings()
         {
             return this.Ok(new GeneralSettingsDTO(this._BusinessLogicService.GetAutoGenerateAISummary()));
@@ -574,6 +592,7 @@ namespace OpenDMSBackend.Core.Controller
         [Authorize(CodeUnitSpecificConstants.RolenameUsers)]
         [Route($"{nameof(GetMetadataFields)}/{{{nameof(storageLocationId)}}}")]
         [ProducesResponseType(typeof(MetadataFieldDefinitionDTO[]), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
         public IActionResult GetMetadataFields([FromRoute] string storageLocationId)
         {
             return this.Ok(this._BusinessLogicService.GetMetadataFields(this.GetUser().Id, storageLocationId).Select(field => field.ToDTO()));
@@ -587,6 +606,7 @@ namespace OpenDMSBackend.Core.Controller
         [Authorize(CodeUnitSpecificConstants.RolenameUsers)]
         [Route($"{nameof(GetMetadataFieldsOfDocument)}/{{{nameof(documentId)}}}")]
         [ProducesResponseType(typeof(MetadataFieldDefinitionDTO[]), StatusCodes.Status200OK)]
+        [ReadOnlyOperation]
         public IActionResult GetMetadataFieldsOfDocument([FromRoute] string documentId)
         {
             return this.Ok(this._BusinessLogicService.GetMetadataFieldsOfDocument(this.GetUser().Id, documentId).Select(field => field.ToDTO()));

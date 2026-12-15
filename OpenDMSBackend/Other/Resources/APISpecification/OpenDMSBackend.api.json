@@ -3258,6 +3258,170 @@
           }
         }
       }
+    },
+    "/API/v4/UserController/GenerateAccessToken": {
+      "post": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Generates a new access-token for the currently authenticated user. A client can send its value instead of the access-token of a login and can then do\neverything the user can do, except the actions of this controller.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "The optional name and the optional expiration-moment of the token.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GenerateUserAccessTokenDTO"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GenerateUserAccessTokenDTO"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/GenerateUserAccessTokenDTO"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeneratedUserAccessTokenDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeneratedUserAccessTokenDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GeneratedUserAccessTokenDTO"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/API/v4/UserController/GetAccessTokens": {
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Returns the access-tokens which the currently authenticated user generated, including the expired ones. The values of the tokens are not returned.",
+        "parameters": [
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UserAccessTokenDTO"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UserAccessTokenDTO"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UserAccessTokenDTO"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/API/v4/UserController/DeleteAccessToken/{accessTokenId}": {
+      "delete": {
+        "tags": [
+          "User"
+        ],
+        "summary": "Deletes an access-token of the currently authenticated user. A client which uses it is rejected from then on.",
+        "parameters": [
+          {
+            "name": "accessTokenId",
+            "in": "path",
+            "description": "The id of the token.",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "X-AccessToken",
+            "in": "header",
+            "description": "Access Token",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -3505,6 +3669,47 @@
         },
         "additionalProperties": false,
         "description": "Data transfer object for the general (admin-configurable) OpenDMS-settings."
+      },
+      "GenerateUserAccessTokenDTO": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The optional name of the token.",
+            "nullable": true
+          },
+          "expiredMoment": {
+            "type": "string",
+            "description": "The optional moment from which on the token is rejected. It must be in the future.",
+            "format": "date-time",
+            "nullable": true
+          },
+          "isAllowedToModify": {
+            "type": "boolean",
+            "description": "Whether the access-token can be used for operations which modify data. It can not be changed after the token was generated."
+          },
+          "isAllowedToRetrieveSensitiveData": {
+            "type": "boolean",
+            "description": "Whether the access-token can be used for operations which return sensitive data. It can not be changed after the token was generated."
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for the request to generate an access-token."
+      },
+      "GeneratedUserAccessTokenDTO": {
+        "type": "object",
+        "properties": {
+          "token": {
+            "$ref": "#/components/schemas/UserAccessTokenDTO"
+          },
+          "value": {
+            "type": "string",
+            "description": "The value of the token, which a client sends in the header \"X-AccessToken\". It is not stored, so it can not be retrieved again.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for a newly generated access-token. It is the only response which contains the value of a token."
       },
       "MetadataFieldDefinitionCreationDTO": {
         "type": "object",
@@ -3774,6 +3979,37 @@
         },
         "additionalProperties": false,
         "description": "Data transfer object used to change the name and the color of an existing tag."
+      },
+      "UserAccessTokenDTO": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "The id of the token.",
+            "nullable": true
+          },
+          "name": {
+            "type": "string",
+            "description": "The name of the token, or null if it has no name.",
+            "nullable": true
+          },
+          "expiredMoment": {
+            "type": "string",
+            "description": "The moment from which on the token is rejected, or null if it never expires.",
+            "format": "date-time",
+            "nullable": true
+          },
+          "isAllowedToModify": {
+            "type": "boolean",
+            "description": "Whether the access-token can be used for operations which modify data."
+          },
+          "isAllowedToRetrieveSensitiveData": {
+            "type": "boolean",
+            "description": "Whether the access-token can be used for operations which return sensitive data."
+          }
+        },
+        "additionalProperties": false,
+        "description": "Data transfer object for an access-token which a user generated. It never contains the value of the token."
       },
       "UserInformationDTO": {
         "type": "object",

@@ -59,6 +59,8 @@ fr
 fr-CA
 ga
 gn
+gu
+ha
 he
 hi
 ho
@@ -71,11 +73,14 @@ id
 is
 it
 ja
+jv
 ka
 kg
 kk
 km
+kn
 ko
+ku
 ky
 la
 lb
@@ -88,6 +93,7 @@ mh
 mi
 mk
 mn
+mr
 ms
 mt
 my
@@ -100,6 +106,7 @@ nl
 nn
 nr
 ny
+pa
 pl
 ps
 pt
@@ -123,9 +130,11 @@ sq
 sr
 ss
 st
+su
 sv
 sw
 ta
+te
 tg
 th
 ti
