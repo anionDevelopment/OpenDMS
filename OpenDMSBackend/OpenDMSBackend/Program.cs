@@ -32,6 +32,7 @@ using Microsoft.Extensions.Logging;
 using OpenDMSBackend.Core.BackgroundServices;
 using OpenDMSBackend.Core.Configuration;
 using OpenDMSBackend.Core.Constants;
+using OpenDMSBackend.Core.MCP;
 using OpenDMSBackend.Core.Middleware;
 using OpenDMSBackend.Core.Misc;
 using OpenDMSBackend.Core.Misc.Logger;
@@ -103,6 +104,7 @@ namespace OpenDMSBackend.Core
                     initializationInformation.ApplicationConstants.AuthenticationMiddleware = typeof(OpenDMSAuthenticationMiddleware);
                     initializationInformation.ApplicationConstants.AuthorizationMiddleware = typeof(OpenDMSAuthorizationMiddleware);
                     initializationInformation.ApplicationConstants.LoggingMiddleware = typeof(DRequestLoggingMiddleware);
+                    initializationInformation.ApplicationConstants.CustomMiddlewares1.Add(typeof(InternalRequestPipelineMiddleware));
                     initializationInformation.ApplicationConstants.ExceptionManagerMiddleware = typeof(DefaultExceptionHandlerMiddleware);
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.RegistrationIsEnabled = true;
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.LoginIsEnabled = true;
@@ -188,6 +190,13 @@ namespace OpenDMSBackend.Core
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.ConfigurationForLoggingMiddleware);
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.ConfigurationForDLoggingMiddleware);
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.DatabasePersistenceConfiguration);
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IInternalRequestPipeline, InternalRequestPipeline>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IActionDocumentation, ActionDocumentation>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPToolFactory, MCPToolFactory>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPToolCatalog, MCPToolCatalog>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPToolResultFactory, MCPToolResultFactory>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IControllerActionCaller, ControllerActionCaller>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPServer, MCPServer>();
                         IGRYLog logger = functionalInformation.Logger;
 
                         AuditLog auditLog = new AuditLog(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.AuditLogConfiguration, functionalInformation.InitializationInformation.ApplicationConstants.GetLogFolder());

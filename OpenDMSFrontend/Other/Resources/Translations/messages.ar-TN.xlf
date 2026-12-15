@@ -233,7 +233,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>الدخول إلى (كين) يسمح لزبون مثل النص أو التفعيل نيابةً عنك بدون اسم مستعملك وكلمة سرك ويمكنها قراءة بيانات غير حساسة. ويُختار ما إذا كان بإمكانه أيضاً تعديل واسترجاع بيانات حساسة مثل محتوى الوثائق عندما يتم توليدها ولا يمكن تغييرها بعد ذلك. لا يمكنه الدخول أو تغيير حسابك أو إدارة الوصول إلى المكسور.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Name</source>
-        <target>Name</target>
+        <target>الاسم</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>حتى</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>مسموح بتعديله</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>يسمح باسترجاع البيانات الحساسة</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>الوصول إلى الأجيال</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>عُلم الدخول الجديد الآن لم يظهر ثانية وتجدر الإشارة أيضا إلى أن القائمة الواردة أدناه لا تحدد هوية المكسور إلا حسب خطه.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>أنت لم تولّد إمكانية الوصول بعد.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Name</source>
-        <target>Name</target>
+        <target>الاسم</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>النفقات</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Never</source>
-        <target>Never</target>
+        <target>أبداً</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>مسموح بتعديله</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>نعم</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>No</source>
-        <target>No</target>
+        <target>لا</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>يسمح باسترجاع البيانات الحساسة</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Options</source>
-        <target>Options</target>
+        <target>الخيارات</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>يحذف الوصول إلى المعلومات</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">

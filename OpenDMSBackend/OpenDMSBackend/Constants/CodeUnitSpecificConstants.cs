@@ -20,6 +20,12 @@ namespace OpenDMSBackend.Core.Constants
         /// <summary>The maximal length of the name of an access-token which a user generates (the length of the column in the database).</summary>
         public const int UserAccessTokenMaximalNameLength = 255;
 
+        /// <summary>The maximal size of a binary result (for example a file) which a tool of the MCP-server returns (10 MiB). A result is transferred as base64 into the context of an AI, so a larger one would only exhaust it.</summary>
+        public const int MCPMaximalSizeOfBinaryToolResultInBytes = 10 * 1024 * 1024;
+
+        /// <summary>The scheme of the uri which identifies a binary result of a tool of the MCP-server.</summary>
+        public const string MCPResourceScheme = "opendms";
+
         /// <summary>
         /// The rotation-interval of the logfiles: every day (in UTC) gets its own logfile.
         /// </summary>

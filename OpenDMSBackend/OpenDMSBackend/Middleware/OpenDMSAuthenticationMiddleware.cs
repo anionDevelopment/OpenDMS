@@ -90,6 +90,14 @@ namespace OpenDMSBackend.Core.Middleware
             {
                 return false;
             }
+            return UserAccessTokensAreAccepted(action);
+        }
+
+        /// <summary>Returns whether the action can be used with an access-token which a user generated.</summary>
+        /// <param name="action">The action of a controller.</param>
+        /// <returns><see langword="false"/> if the action belongs to a controller which is marked with <see cref="NotAccessibleWithUserAccessTokenAttribute"/>.</returns>
+        public static bool UserAccessTokensAreAccepted(ControllerActionDescriptor action)
+        {
             return action.ControllerTypeInfo.GetCustomAttribute<NotAccessibleWithUserAccessTokenAttribute>(true) == null;
         }
     }

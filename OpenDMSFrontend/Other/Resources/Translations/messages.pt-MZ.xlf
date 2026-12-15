@@ -224,7 +224,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Access tokens</source>
-        <target>Access tokens</target>
+        <target>Tokens de acesso</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>Um token de acesso permite que um cliente como um script ou um aplicativo atue em seu nome sem seu nome de usuário e sua senha. Pode ler dados que não são sensíveis. Se ele também pode modificar e recuperar dados sensíveis como o conteúdo de documentos é escolhido quando ele é gerado e não pode ser alterado depois. Ele não pode fazer login, alterar sua conta ou gerenciar tokens de acesso.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Name</source>
-        <target>Name</target>
+        <target>Nome</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>Válido até</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Permitido modificar</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Permitido recuperar dados sensíveis</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>Gerar o token de acesso</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>Copie o novo token de acesso agora. Não é mostrado novamente. Observe também seu id, a lista abaixo identifica o token apenas pelo seu id.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Access token</source>
-        <target>Access token</target>
+        <target>Token de acesso</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>Você ainda não gerou um token de acesso.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Name</source>
-        <target>Name</target>
+        <target>Nome</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>Validade</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Never</source>
-        <target>Never</target>
+        <target>Nunca</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Permitido modificar</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>Sim</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>No</source>
-        <target>No</target>
+        <target>Não</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Permitido recuperar dados sensíveis</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Options</source>
-        <target>Options</target>
+        <target>Opções</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>Apagar o token de acesso</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">

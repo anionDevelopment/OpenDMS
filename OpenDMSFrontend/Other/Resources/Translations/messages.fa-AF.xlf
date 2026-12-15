@@ -224,7 +224,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Access tokens</source>
-        <target>Access tokens</target>
+        <target>توکن های دسترسی</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>یک توکن دسترسی اجازه می دهد تا یک مشتری مانند یک اسکریپت یا یک برنامه بدون نام کاربری و رمز عبور شما عمل کند. می تواند داده هایی را بخواند که حساس نیستند. این که آیا می تواند داده های حساس مانند محتوای اسناد را اصلاح و بازیابی کند، زمانی که تولید می شود انتخاب می شود و پس از آن نمی تواند تغییر کند. نمی تواند وارد شود، حساب خود را تغییر دهید یا توکن های دسترسی را مدیریت کنید.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Name</source>
-        <target>Name</target>
+        <target>نام</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>اعتبار تا</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>اجازه تغییر</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>امکان بازیابی داده های حساس</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>توکن دسترسی ژنتیکی</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>اکنون توکن دسترسی جدید را کپی کنید. دوباره نشان داده نمی شود. همچنین توجه داشته باشید که لیست زیر تنها توسط شناسه آن مشخص می شود.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Access token</source>
-        <target>Access token</target>
+        <target>دسترسی به توکن</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>هنوز یک توکن دسترسی ایجاد نکرده اید.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Name</source>
-        <target>Name</target>
+        <target>نام</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>انقضای</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Never</source>
-        <target>Never</target>
+        <target>هرگز</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>اجازه تغییر</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>بله</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>No</source>
-        <target>No</target>
+        <target>هیچ</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>امکان بازیابی داده های حساس</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Options</source>
-        <target>Options</target>
+        <target>گزینه های Options</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>حذف توکن دسترسی</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
