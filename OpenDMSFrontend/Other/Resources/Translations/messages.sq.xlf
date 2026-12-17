@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>Menyja e administratorit:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Shënim</target>
+        <target>Paneli i administratorit</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Vetë-regjistrimi është aktivizuar</target>
+        <target>Vetëregjistrimi është i aktivizuar</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Përdor figurat e profilit të përdoruesve nga Gravatar kur është në dispozicion</target>
+        <target>Përdor fotot e profilit të përdoruesve nga Gravatar kur janë të disponueshme</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>rregullimet</target>
+        <target>cilësimet</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Krijon automatikisht një AI-summary sa herë që shtohet apo ndryshohet një dokument</target>
+        <target>Gjenero automatikisht një përmbledhje me AI sa herë që shtohet ose ndryshohet një dokument</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>përdoruesi punon!</target>
+        <target>përdoruesi funksionon!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>Përdorues</target>
+        <target>Përdoruesit</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Çdo përdorues është i listuar. Një kuti e kontrolluar do të thotë se përdoruesi është anëtar i atij grupi.</target>
+        <target>Janë listuar të gjithë përdoruesit. Një kuti e shënuar do të thotë se përdoruesi është anëtar i atij grupi.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -98,7 +98,7 @@
       </notes>
       <segment state="translated">
         <source>Groups</source>
-        <target>Grupi</target>
+        <target>Grupet</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Duhet të identifikoheni për këtë veprim.</target>
+        <target>Duhet të jeni të identifikuar për këtë veprim.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Ti nuk je i autorizuar për këtë veprim.</target>
+        <target>Nuk jeni i autorizuar për këtë veprim.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Nuk</target>
+        <target>Faqja nuk u gjet</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Përdoruesi</target>
+        <target>Emri i përdoruesit</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Shembull: Johndoe</target>
+        <target>Shembull: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Futu</target>
+        <target>Hyr</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Futu</target>
+        <target>Hyr me</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Hyrje me furnizuesin e zgjedhur</target>
+        <target>Hyr me ofruesin e zgjedhur</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Duke u futur, ju lutem prisni...</target>
+        <target>Po përfundon identifikimi, ju lutemi prisni...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Mungon OIDC parametrat.</target>
+        <target>Mungojnë parametrat e kthimit OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Shteti OIDC i pavlefshëm. Provo të futesh përsëri.</target>
+        <target>Gjendje OIDC e pavlefshme. Ju lutemi provoni të hyni përsëri.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Hyrja dështoi. Ju lutem provoni përsëri.</target>
+        <target>Identifikimi dështoi. Ju lutemi provoni përsëri.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Shenjat e hyrjes</target>
+        <target>Tokenë qasjeje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Një shenjë hyrjeje lejon një klient si një skenar apo një veprim aplikacion në emrin tuaj pa emrin e përdoruesit dhe fjalëkalimin tuaj. Mund të lexojë të dhëna që nuk janë të ndjeshme. Nëse ai mund të ndryshojë dhe të marrë të dhëna të ndjeshme si përmbajtja e dokumenteve është zgjedhur kur është krijuar dhe nuk mund të ndryshohet më pas. Nuk mund të futet, të ndryshojë llogarinë tuaj ose të menaxhojë shenjat e hyrjes.</target>
+        <target>Një token qasjeje i lejon një klienti, si një skript ose një aplikacion, të veprojë në emrin tuaj pa emrin tuaj të përdoruesit dhe fjalëkalimin. Ai mund të lexojë të dhëna jo të ndjeshme. Nëse mund të ndryshojë dhe të marrë edhe të dhëna të ndjeshme, si përmbajtja e dokumenteve, zgjidhet gjatë gjenerimit dhe nuk mund të ndryshohet më pas. Ai nuk mund të identifikohet, të ndryshojë llogarinë tuaj ose të menaxhojë tokenë qasjeje.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Deri më</target>
+        <target>I vlefshëm deri më</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Lejohet të ndryshohet</target>
+        <target>Lejohet të ndryshojë</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>I lejuar të marrë të dhëna të ndjeshme</target>
+        <target>Lejohet të marrë të dhëna të ndjeshme</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Krijo</target>
+        <target>Gjenero token qasjeje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Kopjoni shenjën e re të hyrjes tani. Nuk tregohet më. Vini re edhe ID-në e tij, lista e mëposhtme identifikon shenjën vetëm me ID-në e saj.</target>
+        <target>Kopjojeni tokenin e ri të qasjes tani. Nuk shfaqet më. Shënoni edhe ID-në e tij, sepse lista më poshtë e identifikon tokenin vetëm me ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Sinj</target>
+        <target>Token qasjeje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Nuk keni krijuar akoma një shenjë hyrjeje.</target>
+        <target>Nuk keni gjeneruar ende asnjë token qasjeje.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Skadimi</target>
+        <target>Skadon</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>Asnjëherë</target>
+        <target>Kurrë</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Lejohet të ndryshohet</target>
+        <target>Lejohet të ndryshojë</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>I lejuar të marrë të dhëna të ndjeshme</target>
+        <target>Lejohet të marrë të dhëna të ndjeshme</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Mundësitë</target>
+        <target>Opsionet</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Elemino</target>
+        <target>Fshi tokenin e qasjes</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Elemino</target>
+        <target>Fshi</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Dëshiron të eleminosh këtë element?</target>
+        <target>Dëshironi ta fshini këtë element?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>kornizë dokumenti</target>
+        <target>dokument(e)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Nuk janë përcaktuar fusha të personalizuara metadata për ruajtjen e këtij dokumenti.</target>
+        <target>Për vendndodhjen e ruajtjes së këtij dokumenti nuk janë përcaktuar fusha metadata të personalizuara.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Jo i caktuar</target>
+        <target>Nuk është caktuar</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Metadata e këtij dokumenti nuk mund të ndryshohet.</target>
+        <target>Metadata e këtij dokumenti nuk mund të ndryshohej.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -515,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>pamja e parë</target>
+        <target>pamje paraprake</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>shikoje</target>
+        <target>pamje paraprake e madhe</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Riemërtimi</target>
+        <target>Ruajtja</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Për sa kohë që data para së cilës dokumenti nuk duhet fshirë është në të ardhmen, dokumenti nuk mund të eleminohet. Kur data pas së cilës duhet fshirë, është fshirë automatikisht.</target>
+        <target>Për sa kohë data përpara së cilës dokumenti nuk duhet të fshihet është në të ardhmen, dokumenti nuk mund të fshihet. Kur arrihet data pas së cilës duhet të fshihet, ai fshihet automatikisht.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Nuk duhet fshirë më parë</target>
+        <target>Nuk duhet të fshihet para</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Duhet fshirë mbas</target>
+        <target>Duhet të fshihet pas</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Ruaj</target>
+        <target>Ruaj afatin e ruajtjes</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Ruajtja e këtij dokumenti nuk mund të ndryshohet.</target>
+        <target>Afati i ruajtjes së këtij dokumenti nuk mund të ndryshohej.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Pamja e parë</target>
+        <target>Pamja paraprake</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Krijuar tek</target>
+        <target>Krijuar më</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>E fundit</target>
+        <target>Ndryshuar së fundmi</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Mundësitë</target>
+        <target>Opsionet</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>Etiketat</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Jo në këtë dokument.</target>
+        <target>Këtij dokumenti ende nuk i është caktuar asnjë etiketë.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -660,7 +660,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Hiq</target>
+        <target>Hiq etiketën nga dokumenti</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -687,7 +687,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>E re</target>
+        <target>Etiketë e re</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -714,7 +714,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Tags nuk.</target>
+        <target>Etiketat e këtij dokumenti nuk mund të ndryshoheshin.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -723,7 +723,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Dokumentet aktuale</target>
+        <target>Dokumentet e fundit</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -735,7 +735,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Ngarko dokumentin</target>
+        <target>Ngarko dokument</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -744,7 +744,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>Të gjithë dokumentët</target>
+        <target>Të gjitha dokumentet</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -762,7 +762,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Ndrysho përmbajtësin</target>
+        <target>Ndrysho kontejnerin</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -781,7 +781,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Anullo</target>
+        <target>Ndërprit</target>
       </segment>
     </unit>
     <unit id="save">
@@ -801,7 +801,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Shto kartelën</target>
+        <target>Shto dosje</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Elemino</target>
+        <target>Fshi</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -863,7 +863,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Shkarkimi</target>
+        <target>Shkarko</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -873,7 +873,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Shto pozicioni</target>
+        <target>Shto vendndodhje ruajtjeje</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Fusha të personalizuara metadata</target>
+        <target>Fusha metadata të personalizuara</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Nuk janë përcaktuar ende fusha të personalizuara metadata për këtë depozitim.</target>
+        <target>Për këtë vendndodhje ruajtjeje ende nuk janë përcaktuar fusha metadata të personalizuara.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -910,7 +910,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>Ruaj</target>
+        <target>Ruaj emrin</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -919,7 +919,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Anullo</target>
+        <target>Anulo</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Riemërto fushën e metadata</target>
+        <target>Riemërto fushën metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -939,7 +939,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Hiq fushën e metadata</target>
+        <target>Hiq fushën metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -957,7 +957,7 @@
       </notes>
       <segment state="translated">
         <source>Text</source>
-        <target>Teksti</target>
+        <target>Tekst</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
@@ -975,7 +975,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Numri</target>
+        <target>Numër</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -993,7 +993,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Shto fushën</target>
+        <target>Shto fushë</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Vetëm një ndërmjetës i depozitimit mund të ndryshojë fushat e saj të metadatës.</target>
+        <target>Vetëm një moderator i vendndodhjes së ruajtjes mund të ndryshojë fushat e saj metadata.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1011,7 +1011,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Kërko</target>
+        <target>Termi i kërkimit</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1030,7 +1030,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>Etiketat</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1039,7 +1039,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Nuk ka akoma asnjë etiketë.</target>
+        <target>Ende nuk ka etiketa.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1067,7 +1067,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Ruaj</target>
+        <target>Ruaj etiketën</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1076,7 +1076,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Anullo</target>
+        <target>Anulo</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>vetvetja</target>
+        <target>e vetja</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Ndrysho elementët</target>
+        <target>Ndrysho etiketën</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1114,7 +1114,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Elemino Të dhëna</target>
+        <target>Fshi etiketën</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1123,7 +1123,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>E re</target>
+        <target>Etiketë e re</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1132,7 +1132,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Krijo Tag</target>
+        <target>Krijo etiketë</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1141,7 +1141,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Etiketa nuk mund të ndryshohet.</target>
+        <target>Etiketa nuk mund të ndryshohej.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1150,7 +1150,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Përdoruesi:</target>
+        <target>Menyja e përdoruesit:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1159,7 +1159,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Dokumentet ku keni qasje</target>
+        <target>Dokumentet me të cilat keni qasje</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Pozicioni i ruajtjes ku keni hyrje</target>
+        <target>Vendndodhjet e ruajtjes me të cilat keni qasje</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Ruaj pozicionet që zotëron</target>
+        <target>Vendndodhjet e ruajtjes që zotëroni</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>Dil</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>anullo</target>
+        <target>e pacaktuar</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Nuk është vendosur. E paracaktuar:</target>
+        <target>Nuk është caktuar. Parazgjedhja:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1250,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Formati i orës</target>
+        <target>Formati i kohës</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1277,7 +1277,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Europa</target>
+        <target>Evropian</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Kartela e prezgjedhur për dokumente të rinj</target>
+        <target>Dosja e parazgjedhur për dokumentet e reja</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Dokumenti:</target>
+        <target>Metadata e dokumentit:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Emri i file:</target>
+        <target>Emri i skedarit:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Emri i file origjinal:</target>
+        <target>Emri origjinal i skedarit:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Importo data:</target>
+        <target>Data e importimit:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Versioni:</target>
+        <target>Data e versionit:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-Summery:</target>
+        <target>Përmbledhja me AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Krijo</target>
+        <target>Gjenero përmbledhje me AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Të krijoj AI-Summery..</target>
+        <target>Po gjenerohet përmbledhja me AI…</target>
       </segment>
     </unit>
   </file>

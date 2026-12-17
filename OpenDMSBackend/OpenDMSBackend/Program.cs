@@ -64,8 +64,8 @@ namespace OpenDMSBackend.Core
         private readonly IList<IIteratingBackgroundService> _BackgroundServices = new List<IIteratingBackgroundService>();
         internal IGRYLog _Log;
         internal IHostApplicationLifetime? _HostApplicationLifetime;
-        internal APIServerConfiguration<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter> _Constants;
-        internal Action<FunctionalInformation<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter>> SetupMocks { get; set; }
+        internal APIServerConfiguration<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter>? _Constants;
+        internal Action<FunctionalInformation<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter>>? SetupMocks { get; set; }
         public Program()
         {
             this._Log = new InitialLog().Logger;
@@ -319,7 +319,7 @@ namespace OpenDMSBackend.Core
                 apiServerConfiguration.ConfigureWebApplication = (functionalInformationForWebApplication) =>
                 {
                     this._Constants = apiServerConfiguration;
-                    this._Log = functionalInformationForWebApplication.WebApplication.Services.GetService<IGRYLog>();
+                    this._Log = functionalInformationForWebApplication.WebApplication.Services.GetRequiredService<IServerLog>().Logger;
                     try
                     {
                         if (runBusinessLogic)
@@ -344,10 +344,8 @@ namespace OpenDMSBackend.Core
                             {
                                 metricsService.Stop().Wait();
                                 managementScheduler.Stop().Wait();
-                                int i = 0;
                             };
                         }
-                        int j = 0;
                     }
                     catch (Exception e)
                     {

@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>অ্যাডমিন-menu:</target>
+        <target>অ্যাডমিন মেনু:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>স্ব-বিশ্লেষণ সক্রিয় করা হয়েছে</target>
+        <target>স্ব-নিবন্ধন চালু আছে</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>উপলব্ধ থাকলে, চিহ্নিত ব্যবহারকারীর প্রোফাইলের ছবি প্রদর্শন করা হবে</target>
+        <target>উপলব্ধ থাকলে ব্যবহারকারীদের প্রোফাইল ছবি Gravatar থেকে ব্যবহার করুন</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>বৈশিষ্ট্য</target>
+        <target>সেটিংস</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>ডকুমেন্ট যোগ অথবা অপসারণ করার সময় স্বয়ংক্রিয়ভাবে AI- ঈশ্বরের নাম পরিবর্তন করা হবে</target>
+        <target>নথি যোগ বা পরিবর্তন হলেই স্বয়ংক্রিয়ভাবে একটি AI সারসংক্ষেপ তৈরি করুন</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>ব্যবহারকারী কাজ করেছে!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>প্রত্যেক ব্যবহারকারীকে তালিকাভুক্ত করা হয়েছে। একটি চেক বাক্সের মানে হল যে ব্যবহারকারী সেই দলের সদস্য ।.</target>
+        <target>প্রত্যেক ব্যবহারকারী তালিকাভুক্ত আছেন। টিক চিহ্ন থাকলে ব্যবহারকারী ওই গ্রুপের সদস্য।</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -98,7 +98,7 @@
       </notes>
       <segment state="translated">
         <source>Groups</source>
-        <target>দল</target>
+        <target>গ্রুপ</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>এই কাজের জন্য অনুমোদিত হওয়া আবশ্যক।.</target>
+        <target>এই কাজের জন্য আপনাকে প্রমাণীকৃত হতে হবে।</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>এই কাজের অনুমতি আপনার নেই।.</target>
+        <target>এই কাজের জন্য আপনার অনুমতি নেই।</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>অবস্থান পাওয়া যায়নি</target>
+        <target>পাতা পাওয়া যায়নি</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>উদাহরণস্বরূপ: জনডো</target>
+        <target>উদাহরণ: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>লগ-ইন করুন</target>
+        <target>লগইন</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>লগ-ইন</target>
+        <target>এর মাধ্যমে লগইন করুন</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>নির্বাচিত পরিসেবা উপলব্ধকারীর সাথে লগ-ইন</target>
+        <target>নির্বাচিত প্রদানকারীর মাধ্যমে লগইন করুন</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>লগ- ইন সম্পূর্ণ করা হচ্ছে, দয়া করে অপেক্ষা করুন...</target>
+        <target>লগইন সম্পন্ন হচ্ছে, অনুগ্রহ করে অপেক্ষা করুন...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>অনুপস্থিত OIDC- র পরামিতি পাওয়া যায়নি ।.</target>
+        <target>OIDC কলব্যাকের প্যারামিটার পাওয়া যায়নি।</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>অবৈধ OIDC অবস্থা। অনুগ্রহ করে পুনরায় লগ-ইন করার প্রচেষ্টা করুন।.</target>
+        <target>OIDC স্টেট অবৈধ। অনুগ্রহ করে আবার লগইন করার চেষ্টা করুন।</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>লগ- ইন ব্যর্থ অনুগ্রহ করে পুনরায় প্রচেষ্টা করুন।.</target>
+        <target>লগইন ব্যর্থ হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>টোকেন অ্যাক্সেস ব্যবস্থা</target>
+        <target>অ্যাক্সেস টোকেন</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>আপনার নাম এবং পাসওয়ার্ড বিনা অনুমোদনকারী ক্লায়েন্টকে আপনার পরিচয় করিয়ে দিতে দেয়। এটি সংবেদনশীল নয় এমন তথ্য পড়তে পারে। এর ফলে, ডকুমেন্টের মধ্যে অন্তর্ভুক্ত তথ্যের বিষয়বস্তু পরিবর্তিত হবে ও পরে পরিবর্তন করা হবে না। এই অ্যাকাউন্টের মধ্যে লগ-ইন করা সম্ভব নয়, আপনার অ্যাকাউন্টের পাসওয়ার্ড পরিবর্তন অথবা টোকেনগুলি পরিচালনা করা সম্ভব নয়।.</target>
+        <target>অ্যাক্সেস টোকেন কোনো স্ক্রিপ্ট বা অ্যাপের মতো ক্লায়েন্টকে আপনার ব্যবহারকারীর নাম ও পাসওয়ার্ড ছাড়াই আপনার পক্ষে কাজ করতে দেয়। এটি সংবেদনশীল নয় এমন তথ্য পড়তে পারে। নথির বিষয়বস্তুর মতো সংবেদনশীল তথ্য পরিবর্তন ও সংগ্রহ করতে পারবে কি না তা তৈরির সময় ঠিক করা হয় এবং পরে আর বদলানো যায় না। এটি দিয়ে লগইন করা, আপনার অ্যাকাউন্ট পরিবর্তন করা বা অ্যাক্সেস টোকেন পরিচালনা করা যায় না।</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>চিহ্নিত সময়ের অবধি বৈধ</target>
+        <target>বৈধ থাকবে</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>পরিবর্তন করার জন্য অনুমোদিত</target>
+        <target>পরিবর্তনের অনুমতি আছে</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>সংবেদনশীল তথ্য থেকে প্রাপ্ত করার অনুমতি</target>
+        <target>সংবেদনশীল তথ্য সংগ্রহের অনুমতি আছে</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>নতুন টোকেনটা কপি করো। পুনরায় প্রদর্শন করা হবে না। নীচে তার আইডিও লক্ষ করুন।.</target>
+        <target>এখনই নতুন অ্যাক্সেস টোকেনটি কপি করুন। এটি আর দেখানো হবে না। এর আইডিও লিখে রাখুন, কারণ নিচের তালিকায় টোকেনটি শুধু আইডি দিয়ে চেনা যায়।</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>আই. ডি</target>
+        <target>আইডি</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>টোকেন অ্যাক্সেস</target>
+        <target>অ্যাক্সেস টোকেন</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>আপনার এখনো পরিচয় প্রমাণ করা হয়নি।.</target>
+        <target>আপনি এখনও কোনো অ্যাক্সেস টোকেন তৈরি করেননি।</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>আই. ডি</target>
+        <target>আইডি</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>মেয়াদ পূর্ণ হবে</target>
+        <target>মেয়াদ শেষ</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>কখনো নয়</target>
+        <target>কখনো না</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>পরিবর্তন করার জন্য অনুমোদিত</target>
+        <target>পরিবর্তনের অনুমতি আছে</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>সংবেদনশীল তথ্য থেকে প্রাপ্ত করার অনুমতি</target>
+        <target>সংবেদনশীল তথ্য সংগ্রহের অনুমতি আছে</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>অপশন</target>
+        <target>বিকল্প</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>টোকেন অ্যাক্সেস করো</target>
+        <target>অ্যাক্সেস টোকেন মুছুন</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>মুছে ফেলুন</target>
+        <target>মুছুন</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>আপনি কি এই বস্তু মুছে ফেলতে ইচ্ছুক?</target>
+        <target>আপনি কি এই আইটেমটি মুছতে চান?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>ডকুমেন্ট</target>
+        <target>টি নথি</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -461,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>চিত্রটি ছাপা হোক এই প্রিন্টারে</target>
+        <target>মেটাডেটা</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>এই ডকুমেন্টের স্থাপনার জন্য কোনো স্বনির্ধারিত মিটা-ফিল্ড নির্ধারণ করা হয় না ।.</target>
+        <target>এই নথির সংরক্ষণস্থানের জন্য কোনো কাস্টম মেটাডেটা ক্ষেত্র নির্ধারিত নেই।</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>এই ডকুমেন্টের মিটা-ডাটা পরিবর্তন করা যায়নি।.</target>
+        <target>এই নথির মেটাডেটা পরিবর্তন করা যায়নি।</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -515,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>প্রাকদর্শন</target>
+        <target>প্রিভিউ</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>প্রাকদর্শন</target>
+        <target>বড় প্রিভিউ</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>স্থগিত</target>
+        <target>সংরক্ষণকাল</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>ডকুমেন্ট মুছে ফেলার পূর্বে এটি পুনরায় মুছে ফেলা হবে না । মুছে ফেলার পরে, এটি স্বয়ংক্রিয়ভাবে মুছে ফেলা হবে ।.</target>
+        <target>যে তারিখের আগে নথিটি মোছা যাবে না সেই তারিখ ভবিষ্যতে থাকলে নথিটি মোছা যায় না। যে তারিখের পরে এটি মুছে ফেলতে হবে সেই তারিখ এলে এটি স্বয়ংক্রিয়ভাবে মুছে যায়।</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>মুছে ফেলার পূর্বে আবর্জনার বাক্সে স্থানান্তর করা হবে না</target>
+        <target>এর আগে মোছা যাবে না</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>মুছে ফেলা হতে পারে</target>
+        <target>এর পরে অবশ্যই মুছতে হবে</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>স্থগিত রাখো</target>
+        <target>সংরক্ষণকাল সংরক্ষণ করুন</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>এই নথিটি পুনরায় লোড করা যায়নি ।.</target>
+        <target>এই নথির সংরক্ষণকাল পরিবর্তন করা যায়নি।</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>আই. ডি</target>
+        <target>আইডি</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>প্রাকদর্শন</target>
+        <target>প্রিভিউ</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>নির্মাণের সময়</target>
+        <target>তৈরির সময়</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>অপশন</target>
+        <target>বিকল্প</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>এই ডকুমেন্টের কোনো ট্যাগ চিহ্নিত করা হয়নি।.</target>
+        <target>এই নথিতে এখনও কোনো ট্যাগ দেওয়া হয়নি।</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>ডকুমেন্ট থেকে ট্যাগ মুছে ফেলুন</target>
+        <target>নথি থেকে ট্যাগ সরান</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>উপস্থিত ট্যাগ</target>
+        <target>বিদ্যমান ট্যাগ</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>ট্যাগ নির্ধারণ করুন</target>
+        <target>ট্যাগ দিন</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>নির্মাণ ও প্রস্তুত করুন</target>
+        <target>তৈরি করে দিন</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>এই ডকুমেন্টের ট্যাগ পরিবর্তন করা যায়নি।.</target>
+        <target>এই নথির ট্যাগ পরিবর্তন করা যায়নি।</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>ডকুমেন্ট আপলোড করুন</target>
+        <target>নথি আপলোড করুন</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -740,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>সর্বধরনের ডকুমেন্ট</target>
+        <target>সব নথি</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>পরিচিতি সম্পাদন করুন</target>
+        <target>কন্টেইনার সম্পাদনা করুন</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>থামাও</target>
+        <target>বাতিল করুন</target>
       </segment>
     </unit>
     <unit id="save">
@@ -816,7 +816,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>মুছে ফেলুন</target>
+        <target>মুছুন</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>ডকুমেন্ট সম্পাদনা করুন</target>
+        <target>নথি সম্পাদনা করুন</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -843,7 +843,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>ডকুমেন্ট অনুসারে প্রদর্শন</target>
+        <target>নথি দেখুন</target>
       </segment>
     </unit>
     <unit id="download">
@@ -852,7 +852,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>ডাউনলোড করা হয়েছে</target>
+        <target>ডাউনলোড</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -861,7 +861,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>অবস্থান যোগ করুন</target>
+        <target>সংরক্ষণস্থান যোগ করুন</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -870,7 +870,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>স্বনির্বাচিত মিটা-ডাটাফিল্ড</target>
+        <target>কাস্টম মেটাডেটা ক্ষেত্র</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>অপসারণের উদ্দেশ্যে কোনো স্বনির্ধারিত মিটা-ফিল্ড নির্ধারণ করা হয়নি ।.</target>
+        <target>এই সংরক্ষণস্থানের জন্য এখনও কোনো কাস্টম মেটাডেটা ক্ষেত্র নির্ধারিত নেই।</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -915,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>মেটাডাটা-ফিল্ড</target>
+        <target>মেটাডেটা ক্ষেত্রের নাম পরিবর্তন করুন</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -924,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>মিটা-ডাটাফিল্ড</target>
+        <target>মেটাডেটা ক্ষেত্র সরান</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -951,7 +951,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>হ্যাঁ/ না</target>
+        <target>হ্যাঁ/না</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -978,7 +978,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>ক্ষেত্র যোগ করো</target>
+        <target>ক্ষেত্র যোগ করুন</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>শুধু সংগ্রহস্থলের মডারেটর তার মিটা-ফিল্ড পরিবর্তন করতে পারে।.</target>
+        <target>শুধু সংরক্ষণস্থানের মডারেটর এর মেটাডেটা ক্ষেত্র পরিবর্তন করতে পারেন।</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -996,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>শব্দ অনুসন্ধান করুন</target>
+        <target>অনুসন্ধানের শব্দ</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1024,7 +1024,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>এখনো ট্যাগ অনুপস্থিত।.</target>
+        <target>এখনও কোনো ট্যাগ নেই।</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1070,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>গ্রোবাল</target>
+        <target>সর্বজনীন</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1088,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>ট্যাগ পরিবর্তন করো</target>
+        <target>ট্যাগ পরিবর্তন করুন</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1097,7 +1097,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>ট্যাগ মুছে ফেলুন@ action: inmenu</target>
+        <target>ট্যাগ মুছুন</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1115,7 +1115,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>ট্যাগ প্রস্তুত করুন</target>
+        <target>ট্যাগ তৈরি করুন</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>ট্যাগ পরিবর্তন করতে ব্যর্থ।.</target>
+        <target>ট্যাগ পরিবর্তন করা যায়নি।</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1133,7 +1133,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>ব্যবহারকারী:</target>
+        <target>ব্যবহারকারী মেনু:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1142,7 +1142,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>আপনার ব্যবহৃত ডকুমেন্টটি ব্যবহার করতে ইচ্ছুক</target>
+        <target>আপনার অ্যাক্সেস আছে এমন নথি</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1151,7 +1151,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>সংরক্ষণ করার উদ্দেশ্যে চিহ্নিত অবস্থান</target>
+        <target>আপনার অ্যাক্সেস আছে এমন সংরক্ষণস্থান</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1160,7 +1160,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>অবস্থানের লেখা শুধুমাত্র আপনারই আছে</target>
+        <target>আপনার মালিকানাধীন সংরক্ষণস্থান</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1170,7 +1170,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>হ্যালো</target>
+        <target>নমস্কার</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1179,7 +1179,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>লগ-আউট করুন</target>
+        <target>লগআউট</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>বাতিল</target>
+        <target>অনির্ধারিত</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>নির্ধারিত নয়। পূর্বনির্ধারিত:</target>
+        <target>নির্ধারিত নয়। ডিফল্ট:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1206,7 +1206,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>রংয়ের বিন্যাস</target>
+        <target>রঙের স্কিম</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1234,7 +1234,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>সময় বিন্যাস</target>
+        <target>সময়ের ফরম্যাট</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1243,7 +1243,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>ISO 86011</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1261,7 +1261,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>ইউরোপিয়ান</target>
+        <target>ইউরোপীয়</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1271,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>নতুন ডকুমেন্টের জন্য ডিফল্ট ফোল্ডার</target>
+        <target>নতুন নথির ডিফল্ট ফোল্ডার</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>শূণ্য</target>
+        <target>কোনোটি নয়</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1289,7 +1289,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>ডকুমেন্ট- মিটা-ডাটা:</target>
+        <target>নথির মেটাডেটা:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1307,7 +1307,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>ID:</target>
+        <target>আইডি:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1316,7 +1316,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>প্রযুক্তি ID:</target>
+        <target>প্রযুক্তিগত আইডি:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1334,7 +1334,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>ফাইলের নাম:</target>
+        <target>মূল ফাইলের নাম:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1343,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>ইম্পোর্ট করা রোল</target>
+        <target>ইম্পোর্টের তারিখ:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1361,7 +1361,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>সংস্করণ:</target>
+        <target>সংস্করণের তারিখ:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1370,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-পিয়ের:</target>
+        <target>AI সারসংক্ষেপ:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1379,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>AI- জীবিত নয়</target>
+        <target>AI সারসংক্ষেপ তৈরি করুন</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>দেব-হক করা হচ্ছে..</target>
+        <target>AI সারসংক্ষেপ তৈরি হচ্ছে…</target>
       </segment>
     </unit>
   </file>

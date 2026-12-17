@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Þú verður að vera auðkennd(ur) fyrir þessa aðgerð.</target>
+        <target>Þú verður að vera innskráð(ur) til að framkvæma þessa aðgerð.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Innskráning</target>
+        <target>Skrá inn</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -222,144 +222,144 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access tokens</source>
-        <target>Access tokens</target>
+        <target>Aðgangslyklar</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>Aðgangslykill leyfir biðlara, til dæmis skriftu eða forriti, að starfa fyrir þína hönd án notandanafns og lykilorðs. Hann getur lesið gögn sem eru ekki viðkvæm. Hvort hann getur einnig breytt viðkvæmum gögnum, svo sem innihaldi skjala, og sótt þau er ákveðið þegar hann er búinn til og er ekki hægt að breyta því síðar. Hann getur ekki skráð sig inn, breytt aðganginum þínum eða stjórnað aðgangslyklum.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Heiti</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>Gildir til</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Má breyta</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Má sækja viðkvæm gögn</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>Búa til aðgangslykil</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>Afritaðu nýja aðgangslykilinn núna. Hann birtist ekki aftur. Skráðu einnig auðkenni hans, því listinn hér fyrir neðan auðkennir lykilinn aðeins með auðkenninu.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Auðkenni</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access token</source>
-        <target>Access token</target>
+        <target>Aðgangslykill</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>Þú hefur ekki búið til aðgangslykil ennþá.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Heiti</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Auðkenni</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>Rennur út</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Never</source>
-        <target>Never</target>
+        <target>Aldrei</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Má breyta</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -367,9 +367,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>Já</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -377,27 +377,27 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>Nei</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Má sækja viðkvæm gögn</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
-        <target>Options</target>
+        <target>Valkostir</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -405,9 +405,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>Eyða aðgangslykli</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Stöðva</target>
+        <target>Hætta við</target>
       </segment>
     </unit>
     <unit id="save">
@@ -1033,7 +1033,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Nafn</target>
+        <target>Heiti</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1179,25 +1179,25 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Útskráning</target>
+        <target>Skrá út</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>óstillt</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Not set. Default:</target>
+        <target>Ekki stillt. Sjálfgefið:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1213,9 +1213,9 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>System</source>
-        <target>System</target>
+        <target>Kerfið</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Ekkert</target>
+        <target>Engin</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">

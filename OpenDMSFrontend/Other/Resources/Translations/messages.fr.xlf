@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Tableau de bord Admin</target>
+        <target>Tableau de bord d'administration</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>L'auto-enregistrement est activé</target>
+        <target>L'inscription autonome est activée</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Utiliser les images de profil des utilisateurs de Gravatar lorsque disponible</target>
+        <target>Utiliser les photos de profil des utilisateurs depuis Gravatar lorsqu'elles sont disponibles</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>paramètres</target>
+        <target>Paramètres</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Générer automatiquement un résumé d'IA chaque fois qu'un document est ajouté ou modifié</target>
+        <target>Générer automatiquement un résumé par IA chaque fois qu'un document est ajouté ou modifié</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>l'utilisateur fonctionne!</target>
+        <target>L'utilisateur fonctionne !</target>
       </segment>
     </unit>
     <unit id="users">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>utilisateurs</target>
+        <target>Utilisateurs</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Chaque utilisateur est listé. Une case cochée signifie que l'utilisateur est membre de ce groupe.</target>
+        <target>Tous les utilisateurs sont listés. Une case cochée signifie que l'utilisateur est membre de ce groupe.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Vous n'êtes pas autorisé pour cette action.</target>
+        <target>Vous n'êtes pas autorisé à effectuer cette action.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Site introuvable</target>
+        <target>Page introuvable</target>
       </segment>
     </unit>
     <unit id="username">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Connexion avec</target>
+        <target>Se connecter avec</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Connexion avec le fournisseur sélectionné</target>
+        <target>Se connecter avec le fournisseur sélectionné</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Connexion complète, veuillez patienter...</target>
+        <target>Finalisation de la connexion, veuillez patienter...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Paramètres manquants du rappel OIDC.</target>
+        <target>Paramètres du rappel OIDC manquants.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>État OIDC non valide. Essayez de vous connecter à nouveau.</target>
+        <target>État OIDC non valide. Veuillez réessayer de vous connecter.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Un jeton d'accès permet à un client comme un script ou une application d'agir en votre nom sans votre nom d'utilisateur et votre mot de passe. Il peut lire des données qui ne sont pas sensibles. Si elle peut également modifier et récupérer des données sensibles comme le contenu des documents est choisi quand il est généré et ne peut pas être modifié par la suite. Il ne peut pas se connecter, modifier votre compte ou gérer les jetons d'accès.</target>
+        <target>Un jeton d'accès permet à un client, comme un script ou une application, d'agir en votre nom sans votre nom d'utilisateur ni votre mot de passe. Il peut lire des données non sensibles. La possibilité de modifier et de récupérer également des données sensibles, comme le contenu des documents, est choisie lors de sa génération et ne peut plus être changée par la suite. Il ne peut pas se connecter, modifier votre compte ni gérer des jetons d'accès.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Valable jusqu'à</target>
+        <target>Valable jusqu'au</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Permet de modifier</target>
+        <target>Autorisé à modifier</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Permet de récupérer des données sensibles</target>
+        <target>Autorisé à récupérer des données sensibles</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copiez le nouveau jeton d'accès maintenant. Il n'est plus montré. Notez également son id, la liste ci-dessous identifie le jeton uniquement par son id.</target>
+        <target>Copiez dès maintenant le nouveau jeton d'accès. Il ne sera plus affiché. Notez aussi son ID : la liste ci-dessous n'identifie le jeton que par son ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Permet de modifier</target>
+        <target>Autorisé à modifier</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Numéro</target>
+        <target>Non</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Permet de récupérer des données sensibles</target>
+        <target>Autorisé à récupérer des données sensibles</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Voulez-vous supprimer cet article?</target>
+        <target>Voulez-vous supprimer cet élément ?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Numéro</target>
+        <target>Non</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Aucun champ de métadonnées personnalisé n'est défini pour la localisation de stockage de ce document.</target>
+        <target>Aucun champ de métadonnées personnalisé n'est défini pour l'emplacement de stockage de ce document.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Numéro</target>
+        <target>Non</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Les métadonnées de ce document n'ont pu être modifiées.</target>
+        <target>Les métadonnées de ce document n'ont pas pu être modifiées.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>aperçu général</target>
+        <target>grand aperçu</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Tant que la date avant laquelle le document ne doit pas être supprimé est à l'avenir, le document ne peut pas être supprimé. Lorsque la date après laquelle elle doit être supprimée est atteinte, elle est supprimée automatiquement.</target>
+        <target>Tant que la date avant laquelle le document ne doit pas être supprimé n'est pas passée, le document ne peut pas être supprimé. Lorsque la date après laquelle il doit être supprimé est atteinte, il est supprimé automatiquement.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Ne doit pas être supprimé avant</target>
+        <target>Ne doit pas être supprimé avant le</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Doit être supprimé après</target>
+        <target>Doit être supprimé après le</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Création à</target>
+        <target>Créé le</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Dernière édition</target>
+        <target>Dernière modification</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Aucune balise n'est encore attribuée à ce document.</target>
+        <target>Aucune étiquette n'est encore attribuée à ce document.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Supprimer l'étiquette du document</target>
+        <target>Retirer l'étiquette du document</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Tag existant</target>
+        <target>Étiquette existante</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Étiquette d'attribution</target>
+        <target>Attribuer l'étiquette</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -686,7 +686,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Nouvelle balise</target>
+        <target>Nouvelle étiquette</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Créer et assigner</target>
+        <target>Créer et attribuer</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Télécharger le document</target>
+        <target>Téléverser un document</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -749,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Rechercher</target>
+        <target>Recherche</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -776,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Avorter</target>
+        <target>Annuler</target>
       </segment>
     </unit>
     <unit id="save">
@@ -877,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Aucun champ de métadonnées personnalisé n'est encore défini pour cette localisation de stockage.</target>
+        <target>Aucun champ de métadonnées personnalisé n'est encore défini pour cet emplacement de stockage.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -913,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Renommer le champ métadonnées</target>
+        <target>Renommer le champ de métadonnées</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -922,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Supprimer le champ métadonnées</target>
+        <target>Supprimer le champ de métadonnées</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -958,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Numéro</target>
+        <target>Nombre</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -1068,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>mondial</target>
+        <target>global</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1077,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>propres</target>
+        <target>personnel</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Nouvelle balise</target>
+        <target>Nouvelle étiquette</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1113,7 +1113,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Créer une balise</target>
+        <target>Créer une étiquette</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1122,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Le tag n'a pas pu être changé.</target>
+        <target>L'étiquette n'a pas pu être modifiée.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>non réglé</target>
+        <target>non défini</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Pas prêt. Par défaut &amp; #160;:</target>
+        <target>Non défini. Par défaut :</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Schéma de couleur</target>
+        <target>Jeu de couleurs</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1232,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Format horaire</target>
+        <target>Format de l'heure</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1259,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Communauté européenne</target>
+        <target>Européen</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1278,7 +1278,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Aucune</target>
+        <target>Aucun</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Métadonnées des documents :</target>
+        <target>Métadonnées du document :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1296,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>Titre:</target>
+        <target>Titre :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>NUMÉRO D'IDENTIFICATION:</target>
+        <target>ID :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1314,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Numéro technique:</target>
+        <target>ID technique :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1323,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Nom du fichier &amp; #160;:</target>
+        <target>Nom du fichier :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1332,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Nom du fichier original :</target>
+        <target>Nom de fichier d'origine :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Date d'importation:</target>
+        <target>Date d'importation :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>Version:</target>
+        <target>Version :</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Date de version :</target>
+        <target>Date de la version :</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1368,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Résumé de l'IA:</target>
+        <target>Résumé par IA :</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Générer un résumé de l'IA</target>
+        <target>Générer un résumé par IA</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Générer un résumé de l'IA..</target>
+        <target>Génération du résumé par IA…</target>
       </segment>
     </unit>
   </file>

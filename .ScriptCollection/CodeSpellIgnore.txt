@@ -1,0 +1,6 @@
+# Folders which are not checked for typos, relative to the repository-folder, one per line.
+# The translation-resources contain intentional non-English words.
+OpenDMSFrontend/Other/Resources/Translations
+# The translation-state and the list of languages contain two-letter language-codes.
+OpenDMSFrontend/Other/Resources/TranslationState
+OpenDMSFrontend/Other/Resources/Languages

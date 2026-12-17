@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menüü:</target>
+        <target>Administraatori menüü:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin armatuurlaud</target>
+        <target>Administraatori töölaud</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Gravatari kasutajate profiilipiltide kasutamine, kui need on kättesaadavad</target>
+        <target>Kasuta kasutajate profiilipilte Gravatarist, kui need on saadaval</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>seaded</target>
+        <target>Seaded</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Tehisintellekti kokkuvõtte automaatne genereerimine iga kord, kui dokumenti lisatakse või muudetakse</target>
+        <target>Loo tehisintellekti kokkuvõte automaatselt, kui dokument lisatakse või muudetakse</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>kasutajatöö!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Kõik kasutajad on loetletud. Märgitud kastike tähendab, et kasutaja on selle rühma liige.</target>
+        <target>Loetletud on kõik kasutajad. Märgitud ruut tähendab, et kasutaja kuulub sellesse gruppi.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Sa pead olema autenditud selle tegevuse eest.</target>
+        <target>Selle toimingu jaoks pead olema autenditud.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Teil ei ole selle tegevuse jaoks volitusi.</target>
+        <target>Sul pole selle toimingu jaoks luba.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Sait ei leitud</target>
+        <target>Lehte ei leitud</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Näide: johndoe</target>
+        <target>Näiteks: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Sisselogimine</target>
+        <target>Logi sisse</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Login</target>
+        <target>Logi sisse kasutades</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Sisselogimine valitud teenusepakkujaga</target>
+        <target>Logi sisse valitud pakkujaga</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Sisselogimise lõpetamine, palun oota...</target>
+        <target>Sisselogimine lõpetatakse, palun oota …</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>OIDC tagasihelistamisparameetrid puuduvad.</target>
+        <target>OIDC tagasikutse parameetrid puuduvad.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Vigane OIDC olek. Palun proovi uuesti sisse logida.</target>
+        <target>Kehtetu OIDC olek. Proovi uuesti sisse logida.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Sisselogimine nurjus. Palun proovi uuesti.</target>
+        <target>Sisselogimine ebaõnnestus. Proovi uuesti.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Juurdepääsumärgid</target>
+        <target>Juurdepääsutõendid</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Juurdepääsumärk võimaldab kliendil nagu skript või rakendus tegutseda teie nimel ilma teie kasutajanime ja paroolita. See võib lugeda andmeid, mis ei ole tundlikud. Kas see suudab ka muuta ja hankida tundlikke andmeid, näiteks dokumentide sisu, valitakse selle loomisel ja seda ei saa hiljem muuta. See ei saa sisse logida, muuta teie kontot ega hallata juurdepääsumärke.</target>
+        <target>Juurdepääsutõend võimaldab kliendil, näiteks skriptil või rakendusel, tegutseda sinu nimel ilma sinu kasutajanime ja paroolita. See saab lugeda andmeid, mis ei ole tundlikud. Kas see tohib ka tundlikke andmeid, näiteks dokumentide sisu, muuta ja pärida, valitakse selle loomisel ning seda ei saa hiljem muuta. See ei saa sisse logida, sinu kontot muuta ega juurdepääsutõendeid hallata.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Kehtiv kuni</target>
+        <target>Kehtib kuni</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Lubatud muuta</target>
+        <target>Muutmine lubatud</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Lubatud delikaatsete andmete hankimiseks</target>
+        <target>Tundlike andmete pärimine lubatud</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Juurdepääsu märgi genereerimine</target>
+        <target>Loo juurdepääsutõend</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Kopeeri uus ligipääsumärk. Seda ei näidata uuesti. Pange tähele ka selle ID-d, allpool olev loend tuvastab märgi ainult selle ID-ga.</target>
+        <target>Kopeeri uus juurdepääsutõend kohe. Seda ei näidata enam uuesti. Märgi üles ka selle ID, allolev loend tuvastab tõendi ainult ID järgi.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Juurdepääsumärk</target>
+        <target>Juurdepääsutõend</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Sa ei ole veel sisse loginud.</target>
+        <target>Sa pole veel ühtegi juurdepääsutõendit loonud.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Lubatud muuta</target>
+        <target>Muutmine lubatud</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Lubatud delikaatsete andmete hankimiseks</target>
+        <target>Tundlike andmete pärimine lubatud</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Kustuta juurdepääsumärk</target>
+        <target>Kustuta juurdepääsutõend</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Kas soovite selle kirje kustutada?</target>
+        <target>Kas soovid selle üksuse kustutada?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>dokument(id)</target>
+        <target>dokument(i)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Selle dokumendi salvestamise asukoha jaoks ei ole määratud kohandatud metaandmevälju.</target>
+        <target>Selle dokumendi salvestuskohale pole kohandatud metaandmete välju määratud.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Seadmata</target>
+        <target>Määramata</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Selle dokumendi metaandmeid ei saa muuta.</target>
+        <target>Selle dokumendi metaandmeid ei õnnestunud muuta.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>eelvaade</target>
+        <target>suur eelvaade</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Niikaua kui kuupäev, enne mida ei tohi dokumenti kustutada, ei saa dokumenti kustutada. Kui saabub kuupäev, mille järel tuleb see kustutada, kustutatakse see automaatselt.</target>
+        <target>Kuni kuupäev, enne mida dokumenti ei tohi kustutada, on tulevikus, ei saa dokumenti kustutada. Kui kuupäev, mille järel see tuleb kustutada, on käes, kustutatakse see automaatselt.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Ei tohi enne kustutada</target>
+        <target>Ei tohi kustutada enne</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Tuleb välja jätta pärast</target>
+        <target>Tuleb kustutada pärast</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Selle dokumendi säilitamist ei saanud muuta.</target>
+        <target>Selle dokumendi säilitamist ei õnnestunud muuta.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Viimati redigeeritud</target>
+        <target>Viimati muudetud</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>Sildid</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Sellele dokumendile ei ole veel silte omistatud.</target>
+        <target>Sellele dokumendile pole veel silte määratud.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Sildi eemaldamine dokumendist</target>
+        <target>Eemalda silt dokumendilt</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Anna silt</target>
+        <target>Määra silt</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Selle dokumendi silte ei saanud muuta.</target>
+        <target>Selle dokumendi silte ei õnnestunud muuta.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Viimased dokumendid</target>
+        <target>Uusimad dokumendid</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Dokumendi üleslaadimine</target>
+        <target>Laadi dokument üles</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -749,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Otsi</target>
+        <target>Otsing</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Katkestage</target>
+        <target>Katkesta</target>
       </segment>
     </unit>
     <unit id="save">
@@ -787,7 +787,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>Päästa</target>
+        <target>Salvesta</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -796,7 +796,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Kataloogi</target>
+        <target>Lisa kaust</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -806,7 +806,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Edit</target>
+        <target>Muuda</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Dokumendi redigeerimine</target>
+        <target>Muuda dokumenti</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -843,7 +843,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>Vaade dokument</target>
+        <target>Vaata dokumenti</target>
       </segment>
     </unit>
     <unit id="download">
@@ -861,7 +861,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Salvesta asukoha lisamine</target>
+        <target>Lisa salvestuskoht</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Sellele salvestuskohale ei ole veel kohandatud metaandmevälju määratud.</target>
+        <target>Sellele salvestuskohale pole veel kohandatud metaandmete välju määratud.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -906,7 +906,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Tühistage</target>
+        <target>Tühista</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -915,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Metaandmete välja ümbernimetamine</target>
+        <target>Nimeta metaandmete väli ümber</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -924,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Eemalda metaandmeväli</target>
+        <target>Eemalda metaandmete väli</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -960,7 +960,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Number</target>
+        <target>Arv</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Ainult salvestuskoha moderaator võib muuta oma metaandmevälju.</target>
+        <target>Salvestuskoha metaandmete välju tohib muuta ainult selle moderaator.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -996,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Otsingutermin</target>
+        <target>Otsingusõna</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1015,7 +1015,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>Sildid</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1061,7 +1061,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Tühistage</target>
+        <target>Tühista</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1070,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>globaalse</target>
+        <target>globaalne</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Silti ei saanud muuta.</target>
+        <target>Silti ei õnnestunud muuta.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1133,7 +1133,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Kasutajamenüü:</target>
+        <target>Kasutaja menüü:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1142,7 +1142,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Dokumendid, millele teil on juurdepääs</target>
+        <target>Dokumendid, millele sul on juurdepääs</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1151,7 +1151,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Salvestuskohad, millele teil on juurdepääs</target>
+        <target>Salvestuskohad, millele sul on juurdepääs</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1160,7 +1160,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Sinu enda salvestuskohad</target>
+        <target>Sinu salvestuskohad</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>määramata</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Pole paigas. Vaikimisi:</target>
+        <target>Pole määratud. Vaikimisi:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1215,7 +1215,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Süsteemi</target>
+        <target>Süsteem</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1234,7 +1234,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Ajavorming</target>
+        <target>Kellaaja vorming</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1271,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Uute dokumentide vaikimisi kataloog</target>
+        <target>Uute dokumentide vaikekaust</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Mitte ükski</target>
+        <target>Puudub</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1334,7 +1334,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Originaalfailinimi:</target>
+        <target>Algne failinimi:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1343,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Impordikuupäev:</target>
+        <target>Importimise kuupäev:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1370,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Kokkuvõte:</target>
+        <target>Tehisintellekti kokkuvõte:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1379,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Tehisintellekti kokkuvõte</target>
+        <target>Loo tehisintellekti kokkuvõte</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Tehisintellekti kokkuvõtte..</target>
+        <target>Tehisintellekti kokkuvõtet luuakse …</target>
       </segment>
     </unit>
   </file>

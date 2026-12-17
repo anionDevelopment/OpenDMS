@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-meniu:</target>
+        <target>Meniu admin:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Autoînregistrarea este activată</target>
+        <target>Înregistrarea proprie este activată</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Utilizați fotografiile de profil ale utilizatorilor din Gravatar atunci când sunt disponibile</target>
+        <target>Folosește pozele de profil ale utilizatorilor de pe Gravatar, când sunt disponibile</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>configurări</target>
+        <target>setări</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Generează automat un rezumat AI ori de câte ori se adaugă sau se modifică un document</target>
+        <target>Generează automat un rezumat AI ori de câte ori un document este adăugat sau modificat</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>utilizatorul lucrează!</target>
+        <target>utilizatorul funcționează!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Fiecare utilizator este listat. O casetă verificată înseamnă că utilizatorul este membru al grupului respectiv.</target>
+        <target>Sunt listați toți utilizatorii. O casetă bifată înseamnă că utilizatorul este membru al grupului respectiv.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Trebuie să fiţi autentificat pentru această acţiune.</target>
+        <target>Trebuie să fiți autentificat pentru această acțiune.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Nu eşti autorizat pentru această acţiune.</target>
+        <target>Nu sunteți autorizat pentru această acțiune.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Site negăsit</target>
+        <target>Pagina nu a fost găsită</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Nume utilizator</target>
+        <target>Nume de utilizator</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Exemplu: Johndoe</target>
+        <target>Exemplu: ionpopescu</target>
       </segment>
     </unit>
     <unit id="password">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Completez logarea, vă rog aşteptaţi...</target>
+        <target>Se finalizează autentificarea, vă rugăm așteptați...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Parametrii de apel OIDC lipsesc.</target>
+        <target>Lipsesc parametrii de callback OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Stare OIDC nevalidă. Te rog încearcă să te loghezi din nou.</target>
+        <target>Stare OIDC nevalidă. Vă rugăm să încercați din nou autentificarea.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Autentificare eșuată. Vă rugăm să încercați din nou.</target>
+        <target>Autentificarea a eșuat. Vă rugăm să încercați din nou.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Jetoane de acces</target>
+        <target>Tokenuri de acces</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Un token de acces permite unui client ca un script sau un act de aplicație în numele dumneavoastră fără numele de utilizator și parola. Poate citi date care nu sunt sensibile. Dacă poate modifica și recupera date sensibile, cum ar fi conținutul documentelor este ales atunci când este generat și nu poate fi modificat ulterior. Nu se poate conecta, schimba contul sau administra jetoanele de acces.</target>
+        <target>Un token de acces permite unui client, precum un script sau o aplicație, să acționeze în numele dumneavoastră fără numele de utilizator și parola dumneavoastră. Poate citi date care nu sunt sensibile. Dacă poate și modifica sau accesa date sensibile, precum conținutul documentelor, se stabilește la generare și nu poate fi schimbat ulterior. Nu se poate autentifica, nu vă poate modifica contul și nu poate gestiona tokenuri de acces.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Se permite modificarea</target>
+        <target>Poate modifica</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Permite recuperarea datelor sensibile</target>
+        <target>Poate accesa date sensibile</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Generează jeton de acces</target>
+        <target>Generează token de acces</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copiați noul jeton de acces acum. Nu se mai vede. Notați, de asemenea, ID-ul său, lista de mai jos identifică semnul numai prin ID-ul său.</target>
+        <target>Copiați acum noul token de acces. Nu va mai fi afișat. Notați și ID-ul lui, deoarece lista de mai jos identifică tokenul doar prin ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Nu ați generat încă un token de acces.</target>
+        <target>Nu ați generat încă niciun token de acces.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Se permite modificarea</target>
+        <target>Poate modifica</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Permite recuperarea datelor sensibile</target>
+        <target>Poate accesa date sensibile</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Șterge semnul de acces</target>
+        <target>Șterge tokenul de acces</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Doriți să ștergeți acest articol?</target>
+        <target>Doriți să ștergeți acest element?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>document (documente)</target>
+        <target>document(e)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Nu sunt definite câmpuri de metadate personalizate pentru stocarea acestui document.</target>
+        <target>Pentru locația de stocare a acestui document nu sunt definite câmpuri de metadate personalizate.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Metadatele acestui document nu au putut fi schimbate.</target>
+        <target>Metadatele acestui document nu au putut fi modificate.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Reţinere</target>
+        <target>Păstrare</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Atât timp cât data înainte de care documentul nu trebuie să fie şters este în viitor, documentul nu poate fi şters. În cazul în care se atinge data următoare, aceasta se șterge automat.</target>
+        <target>Cât timp data înainte de care documentul nu poate fi șters este în viitor, documentul nu poate fi șters. Când se atinge data după care trebuie șters, documentul este șters automat.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Nu trebuie şters înainte</target>
+        <target>Nu poate fi șters înainte de</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>După</target>
+        <target>Trebuie șters după</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Salvează păstrarea</target>
+        <target>Salvează perioada de păstrare</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Păstrarea acestui document nu a putut fi modificată.</target>
+        <target>Perioada de păstrare a acestui document nu a putut fi modificată.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Încă nu sunt atribuite etichete acestui document.</target>
+        <target>Acestui document nu i-a fost atribuită încă nicio etichetă.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Eticheta existentă</target>
+        <target>Etichetă existentă</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Asignează eticheta</target>
+        <target>Atribuie eticheta</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Etichetele acestui document nu au putut fi schimbate.</target>
+        <target>Etichetele acestui document nu au putut fi modificate.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Ultimele documente</target>
+        <target>Documente recente</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Încarcă documentul</target>
+        <target>Încarcă document</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -749,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Caută</target>
+        <target>Căutare</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Editează recipientul</target>
+        <target>Editează containerul</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -796,7 +796,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Adaugă dosar</target>
+        <target>Adaugă folder</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -806,7 +806,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Editare</target>
+        <target>Editează</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -852,7 +852,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Descărcare</target>
+        <target>Descarcă</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Încă nu sunt definite câmpuri de metadate personalizate pentru această locație de stocare.</target>
+        <target>Pentru această locație de stocare nu sunt definite încă câmpuri de metadate personalizate.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -888,7 +888,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Nume de câmp</target>
+        <target>Nume câmp</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -906,7 +906,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Renunță</target>
+        <target>Anulează</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -915,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Redenumește câmpul metadatelor</target>
+        <target>Redenumește câmpul de metadate</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -924,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Elimină câmpul metadatelor</target>
+        <target>Elimină câmpul de metadate</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Numai un moderator al locaţiei de stocare poate schimba câmpul de metadate.</target>
+        <target>Doar un moderator al locației de stocare poate modifica câmpurile ei de metadate.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -996,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Termen căutare</target>
+        <target>Termen de căutare</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1024,7 +1024,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Încă nu sunt etichete.</target>
+        <target>Nu există încă etichete.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1061,7 +1061,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Renunță</target>
+        <target>Anulează</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1070,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>global</target>
+        <target>globală</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1088,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Schimbă eticheta</target>
+        <target>Modifică eticheta</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Eticheta nu a putut fi schimbată.</target>
+        <target>Eticheta nu a putut fi modificată.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1142,7 +1142,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documente la care aveţi acces</target>
+        <target>Documente la care aveți acces</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1151,7 +1151,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Locații de stocare aveți acces la</target>
+        <target>Locații de stocare la care aveți acces</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>demontat</target>
+        <target>nesetat</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Nu sunt gata. Implicit:</target>
+        <target>Nesetat. Implicit:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1206,7 +1206,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Schema de culori</target>
+        <target>Schemă de culori</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1224,7 +1224,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>Limba</target>
+        <target>Limbă</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1271,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Dosar implicit pentru documente noi</target>
+        <target>Folder implicit pentru documente noi</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Niciuna</target>
+        <target>Niciunul</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1343,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Data de import:</target>
+        <target>Data importului:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1370,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Al-sumar:</target>
+        <target>Rezumat AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1379,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generează sumar AI</target>
+        <target>Generează rezumat AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Generez sumarul AI..</target>
+        <target>Se generează rezumatul AI…</target>
       </segment>
     </unit>
   </file>

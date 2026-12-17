@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>管理者メニュー:</target>
+        <target>管理メニュー:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>管理者ダッシュボード</target>
+        <target>管理ダッシュボード</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>自己登録が有効</target>
+        <target>セルフ登録を有効にする</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Gravatarから利用可能なユーザーのプロファイル写真を使用する</target>
+        <target>利用可能な場合、ユーザーのプロフィール画像にGravatarを使用する</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>アクセス</target>
+        <target>設定</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>文書の追加や変更時にAI-summaryを自動的に生成</target>
+        <target>ドキュメントが追加または変更されるたびにAI要約を自動的に生成する</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>ユーザー作品!</target>
+        <target>ユーザー機能は動作しています!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>ご利用者全員が一覧表示されています。 チェックボックスは、ユーザーがそのグループのメンバーであることを意味します.</target>
+        <target>すべてのユーザーが表示されます。チェックが入っている場合、そのユーザーはそのグループのメンバーです。</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>お名前 (必須)</target>
+        <target>名前</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>この行動のために認証する必要があります.</target>
+        <target>この操作には認証が必要です。</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>あなたはこの行動のために許可されていません.</target>
+        <target>この操作を行う権限がありません。</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>ユーザ名</target>
+        <target>ユーザー名</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>例:johndoe</target>
+        <target>例: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>ログイン</target>
+        <target>ログイン方法:</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>選択したプロバイダでログイン</target>
+        <target>選択したプロバイダーでログイン</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>ログイン完了後、お待ちください.</target>
+        <target>ログインを完了しています。お待ちください...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>OIDC コールバック パラメータの欠如.</target>
+        <target>OIDCコールバックのパラメーターがありません。</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>無効な OIDC 状態。 再度ログインしてください.</target>
+        <target>OIDCの状態が無効です。もう一度ログインしてください。</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>ログイン失敗しました。 お問い合わせ.</target>
+        <target>ログインに失敗しました。もう一度お試しください。</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>アクセストークンは、クライアントがスクリプトやアプリがユーザー名とパスワードなしで代わって動作するようにします。 機密でないデータを読むことができます。 生成されたときに文書の内容が選択されるような機密データを変更し、取得できるかにかかわらず、その後に変更することはできません。 ログアウト、アカウントの変更、アクセストークンの管理はできません.</target>
+        <target>アクセストークンを使うと、スクリプトやアプリなどのクライアントが、ユーザー名とパスワードなしであなたの代わりに操作できます。機密性のないデータを読み取れます。ドキュメントの内容などの機密データを変更・取得することも許可するかどうかは生成時に選択し、後から変更することはできません。ログイン、アカウントの変更、アクセストークンの管理はできません。</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>お名前 (必須)</target>
+        <target>名前</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>有効まで</target>
+        <target>有効期限</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>機密データを取得できるように</target>
+        <target>機密データの取得を許可</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>アクセストークンの生成</target>
+        <target>アクセストークンを生成</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>新規アクセストークンをコピーします。 再び表示されません。 id と同様に、以下のリストは ID によってのみトークンを識別します.</target>
+        <target>新しいアクセストークンを今すぐコピーしてください。再表示されません。IDも控えてください。下の一覧ではトークンをIDでのみ識別します。</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>ログイン</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>アクセストークンはまだ生成されていません.</target>
+        <target>アクセストークンはまだ生成されていません。</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>お名前 (必須)</target>
+        <target>名前</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>ログイン</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>プロモーション</target>
+        <target>有効期限</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>決して</target>
+        <target>無期限</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>お問い合わせ</target>
+        <target>はい</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>なし</target>
+        <target>いいえ</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>機密データを取得できるように</target>
+        <target>機密データの取得を許可</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>アクセストークンの削除</target>
+        <target>アクセストークンを削除</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>この項目を削除したいですか?</target>
+        <target>この項目を削除しますか?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>なし</target>
+        <target>いいえ</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -443,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>お問い合わせ</target>
+        <target>はい</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>ドキュメント</target>
+        <target>件のドキュメント</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>この文書の保存場所のために、カスタムメタデータフィールドは定義されていません.</target>
+        <target>このドキュメントの保存先には、カスタムメタデータフィールドが定義されていません。</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>セットなし</target>
+        <target>未設定</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -488,7 +488,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>お問い合わせ</target>
+        <target>はい</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>なし</target>
+        <target>いいえ</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>このドキュメントのメタデータは変更できません.</target>
+        <target>このドキュメントのメタデータを変更できませんでした。</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>大型プレビュー</target>
+        <target>大きなプレビュー</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>リテンション</target>
+        <target>保持期間</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>ドキュメントが削除されなければならない日付が将来にある限り、ドキュメントは削除できません。 削除しなければならない日付が到達したら、自動的に削除されます.</target>
+        <target>ドキュメントを削除してはならない期日が未来である間は、ドキュメントを削除できません。削除しなければならない期日になると、自動的に削除されます。</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>前に削除してはならない</target>
+        <target>この日までは削除不可</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>削除しなければならない</target>
+        <target>この日以降は削除必須</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>保存の保持</target>
+        <target>保持期間を保存</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>この文書の保持は変更できませんでした.</target>
+        <target>このドキュメントの保持期間を変更できませんでした。</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>ログイン</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>制作実績</target>
+        <target>作成日時</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>ニュース</target>
+        <target>タグ</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>このドキュメントにタグが割り当てられません.</target>
+        <target>このドキュメントにはまだタグが割り当てられていません。</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>ドキュメントからタグを削除</target>
+        <target>ドキュメントからタグを外す</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -695,7 +695,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>カラー</target>
+        <target>色</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>作成と割り当て</target>
+        <target>作成して割り当てる</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>このドキュメントのタグは変更できませんでした.</target>
+        <target>このドキュメントのタグを変更できませんでした。</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>最新の文書</target>
+        <target>最新のドキュメント</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>ドキュメントのアップロード</target>
+        <target>ドキュメントをアップロード</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -740,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>すべての書類</target>
+        <target>すべてのドキュメント</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -749,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>インフォメーション</target>
+        <target>検索</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>コンテナの編集</target>
+        <target>コンテナを編集</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -776,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>ログイン</target>
+        <target>中止</target>
       </segment>
     </unit>
     <unit id="save">
@@ -785,7 +785,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>保存する</target>
+        <target>保存</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -794,7 +794,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>フォルダの追加</target>
+        <target>フォルダを追加</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -823,7 +823,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>ドキュメントの編集</target>
+        <target>ドキュメントを編集</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -841,7 +841,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>ドキュメントを見る</target>
+        <target>ドキュメントを表示</target>
       </segment>
     </unit>
     <unit id="download">
@@ -859,7 +859,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>保存場所の追加</target>
+        <target>保存先を追加</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -877,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>このストレージロケーションでは、カスタムメタデータフィールドは定義されていません.</target>
+        <target>この保存先にはカスタムメタデータフィールドがまだ定義されていません。</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -913,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>メタデータフィールドの名前を変更する</target>
+        <target>メタデータフィールドの名前を変更</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -922,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>メタデータフィールドを削除します</target>
+        <target>メタデータフィールドを削除</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -931,7 +931,7 @@
       </notes>
       <segment state="translated">
         <source>Type</source>
-        <target>タイプ:</target>
+        <target>種類</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
@@ -958,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>電話番号</target>
+        <target>数値</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -967,7 +967,7 @@
       </notes>
       <segment state="translated">
         <source>Date and time</source>
-        <target>日付と時刻</target>
+        <target>日時</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -985,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>ストレージ位置のモデレーターだけがメタデータフィールドを変更することがあります.</target>
+        <target>保存先のメタデータフィールドを変更できるのは、その保存先のモデレーターのみです。</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -994,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>検索用語</target>
+        <target>検索語</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1004,7 +1004,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>インフォメーション</target>
+        <target>検索</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -1013,7 +1013,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>ニュース</target>
+        <target>タグ</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1022,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>まだタグはありません.</target>
+        <target>タグはまだありません。</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1031,7 +1031,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>お名前 (必須)</target>
+        <target>名前</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1041,7 +1041,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>カラー</target>
+        <target>色</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -1050,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>タグの保存</target>
+        <target>タグを保存</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1077,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>シェア</target>
+        <target>自分用</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1086,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>タグの変更</target>
+        <target>タグを変更</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1095,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>タグの削除</target>
+        <target>タグを削除</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1113,7 +1113,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>タグの作成</target>
+        <target>タグを作成</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1122,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>タグは変更できません.</target>
+        <target>タグを変更できませんでした。</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1140,7 +1140,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>お客様がアクセスできる書類</target>
+        <target>アクセスできるドキュメント</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1149,7 +1149,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>保管場所へのアクセス</target>
+        <target>アクセスできる保存先</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1158,7 +1158,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>所有する保管場所</target>
+        <target>所有している保存先</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>お問い合わせ</target>
+        <target>こんにちは</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>ログイン</target>
+        <target>ログアウト</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>パスワード</target>
+        <target>未設定</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>設定しない デフォルト:</target>
+        <target>未設定。デフォルト:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1222,7 +1222,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>用語集</target>
+        <target>言語</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1232,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>時間フォーマット</target>
+        <target>時刻形式</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1241,7 +1241,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>ISO 8601認証取得</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1250,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>アメリカ</target>
+        <target>アメリカ式</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1259,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>ヨーロッパ</target>
+        <target>ヨーロッパ式</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1269,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>新しい文書のデフォルトフォルダ</target>
+        <target>新しいドキュメントのデフォルトフォルダ</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>ドキュメントメタデータ:</target>
+        <target>ドキュメントのメタデータ:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>パスワード:</target>
+        <target>ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1314,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>技術的なID:</target>
+        <target>技術ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>インポート日付:</target>
+        <target>インポート日:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1368,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI 概要:</target>
+        <target>AI要約:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>AI-summaryを生成</target>
+        <target>AI要約を生成</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>AI-summaryを生成..</target>
+        <target>AI要約を生成中…</target>
       </segment>
     </unit>
   </file>

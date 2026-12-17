@@ -10,19 +10,19 @@ namespace OpenDMSBackend.Core.Configuration
         /// Unique identifier for this provider within OpenDMS (e.g. "keycloak-1").
         /// Referenced internally and passed back to the frontend.
         /// </summary>
-        public string Id { get; set; }
+        public required string Id { get; set; }
 
         /// <summary>Label shown on the login button (e.g. "Company Keycloak").</summary>
-        public string DisplayName { get; set; }
+        public required string DisplayName { get; set; }
 
         /// <summary>
         /// OIDC authority / issuer base URL.
         /// Example for Keycloak: "https://keycloak.example.com/realms/myrealm"
         /// </summary>
-        public string Authority { get; set; }
+        public required string Authority { get; set; }
 
         /// <summary>The client_id registered in the OIDC provider for OpenDMS.</summary>
-        public string ClientId { get; set; }
+        public required string ClientId { get; set; }
 
         /// <summary>
         /// The client_secret of a confidential client (in Keycloak: "Client authentication" is on, the secret is shown in the "Credentials"-tab of the client).
@@ -36,6 +36,6 @@ namespace OpenDMSBackend.Core.Configuration
         /// Must match what is configured in the OIDC provider client settings.
         /// Should be the OpenDMS frontend callback URL, e.g. "https://opendms.example.com/oidc-callback".
         /// </summary>
-        public string RedirectUri { get; set; }
+        public required string RedirectUri { get; set; }
     }
 }

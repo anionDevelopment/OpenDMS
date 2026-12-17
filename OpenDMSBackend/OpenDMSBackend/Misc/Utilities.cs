@@ -71,7 +71,7 @@ namespace OpenDMSBackend.Core.Misc
         }
         public static void DoForContentObject(IPersistence persistence, string contentId, Action<string>? isStorageLocationAction, Action<string>? isFolderAction, Action<string>? isDocumentAction)
         {
-            DoForContentObject<object>(persistence, contentId, (contentId) =>
+            DoForContentObject<object?>(persistence, contentId, (contentId) =>
             {
                 isStorageLocationAction?.Invoke(contentId);
                 return default;

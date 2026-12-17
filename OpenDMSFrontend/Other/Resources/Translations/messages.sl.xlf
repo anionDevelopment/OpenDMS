@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Skrbnik:</target>
+        <target>Meni skrbnika:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Skrbniška armaturna plošča</target>
+        <target>Nadzorna plošča skrbnika</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Uporabite slike profilov uporabnikov iz zdravila Gravatar, če so na voljo</target>
+        <target>Uporabi profilne slike uporabnikov iz storitve Gravatar, kadar so na voljo</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Samodejno ustvari AI-povzetek ob dodajanju ali spremembi dokumenta</target>
+        <target>Samodejno ustvari povzetek z umetno inteligenco ob dodajanju ali spremembi dokumenta</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>uporabnik dela!</target>
+        <target>uporabnik deluje!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Vsak uporabnik je na seznamu. Pregledano polje pomeni, da je uporabnik član te skupine.</target>
+        <target>Prikazani so vsi uporabniki. Potrjeno polje pomeni, da je uporabnik član te skupine.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Za to dejanje morate biti potrjeni.</target>
+        <target>Za to dejanje morate biti prijavljeni.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Niste pooblaščeni za to dejanje.</target>
+        <target>Za to dejanje nimate pooblastila.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Primer: Johndoe</target>
+        <target>Primer: janezkovac</target>
       </segment>
     </unit>
     <unit id="password">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Zaključujem prijavo, prosim počakajte...</target>
+        <target>Prijava se zaključuje, prosimo, počakajte ...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Manjkajo OIDC klicni parametri.</target>
+        <target>Manjkajo parametri povratnega klica OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Neveljavno stanje OIDC. Prosim, poskusite se ponovno prijaviti.</target>
+        <target>Neveljavno stanje OIDC. Poskusite se znova prijaviti.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Prijava ni uspela. Prosim, poskusite še enkrat.</target>
+        <target>Prijava ni uspela. Poskusite znova.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Žetoni za dostop</target>
+        <target>Dostopni žetoni</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Dostop do žetona omogoča odjemalcu, kot je skript ali aplikacija, da deluje v vašem imenu brez vašega uporabniškega imena in gesla. Lahko bere podatke, ki niso občutljivi. Ali lahko tudi spremeni in pridobi občutljive podatke, kot je vsebina dokumentov, se izbere, ko so ustvarjeni in jih ni mogoče spremeniti. Ne more se prijaviti, spremeniti računa ali upravljati dostopa do žetonov.</target>
+        <target>Dostopni žeton odjemalcu, kot je skript ali aplikacija, omogoča, da deluje v vašem imenu brez vašega uporabniškega imena in gesla. Bere lahko podatke, ki niso občutljivi. Ali lahko podatke tudi spreminja in pridobiva občutljive podatke, kot je vsebina dokumentov, se določi ob ustvarjanju in se pozneje ne da spremeniti. Žeton se ne more prijaviti, spremeniti vašega računa ali upravljati dostopnih žetonov.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Dovoljena sprememba</target>
+        <target>Dovoljeno spreminjanje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Omogoča pridobivanje občutljivih podatkov</target>
+        <target>Dovoljeno pridobivanje občutljivih podatkov</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Ustvari žeton za dostop</target>
+        <target>Ustvari dostopni žeton</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Kopiraj nov žeton. Ni več prikazano. Upoštevajte tudi njegov ID, spodnja lista označuje žeton samo z njegovim ID.</target>
+        <target>Zdaj kopirajte novi dostopni žeton. Ponovno ne bo prikazan. Zabeležite si tudi njegov ID, saj seznam spodaj žeton označuje samo z ID-jem.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Žeton za dostop</target>
+        <target>Dostopni žeton</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Nisi še ustvaril žetona za dostop.</target>
+        <target>Dostopnega žetona še niste ustvarili.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Dovoljena sprememba</target>
+        <target>Dovoljeno spreminjanje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Ja, ja</target>
+        <target>Da</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Št</target>
+        <target>Ne</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Omogoča pridobivanje občutljivih podatkov</target>
+        <target>Dovoljeno pridobivanje občutljivih podatkov</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Zbriši žeton za dostop</target>
+        <target>Izbriši dostopni žeton</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Zbriši</target>
+        <target>Izbriši</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Ali želite zbrisati ta element?</target>
+        <target>Ali želite izbrisati ta element?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Št</target>
+        <target>Ne</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -443,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Ja, ja</target>
+        <target>Da</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>dokument(-i)</target>
+        <target>dokumentov</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Za lokacijo tega dokumenta niso opredeljena po meri označena polja metapodatkov.</target>
+        <target>Za shrambo tega dokumenta niso določena nobena polja metapodatkov po meri.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Ni nastavljen</target>
+        <target>Ni nastavljeno</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -488,7 +488,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Ja, ja</target>
+        <target>Da</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Št</target>
+        <target>Ne</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -515,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>ogled</target>
+        <target>predogled</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>velik ogled</target>
+        <target>velik predogled</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Dokler je v prihodnosti datum, pred katerim se dokument ne sme izbrisati, dokumenta ni mogoče izbrisati. Ko je dosežen datum, po katerem mora biti izbrisan, se samodejno izbriše.</target>
+        <target>Dokler je datum, pred katerim dokumenta ni dovoljeno izbrisati, v prihodnosti, dokumenta ni mogoče izbrisati. Ko je dosežen datum, po katerem mora biti dokument izbrisan, se izbriše samodejno.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Ne sme se zbrisati pred</target>
+        <target>Ne sme se izbrisati pred</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Izbriši po</target>
+        <target>Mora biti izbrisan po</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Shrani zastajanje</target>
+        <target>Shrani hrambo</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Hramba tega dokumenta ni bila spremenjena.</target>
+        <target>Hrambe tega dokumenta ni bilo mogoče spremeniti.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Ogled</target>
+        <target>Predogled</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Ustvarjeno na</target>
+        <target>Ustvarjeno</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Za ta dokument še ni dodeljena nobena oznaka.</target>
+        <target>Temu dokumentu še ni dodeljena nobena oznaka.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -660,7 +660,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Odstrani značko iz dokumenta</target>
+        <target>Odstrani oznako iz dokumenta</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -669,7 +669,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Obstoječa značka</target>
+        <target>Obstoječa oznaka</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -678,7 +678,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Dodeli značko</target>
+        <target>Dodeli oznako</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -687,7 +687,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Nova značka</target>
+        <target>Nova oznaka</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -696,7 +696,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Barvno</target>
+        <target>Barva</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -714,7 +714,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>N astavitve Prikaži o rodjarno.</target>
+        <target>Oznak tega dokumenta ni bilo mogoče spremeniti.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -735,7 +735,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Pošlji dokument</target>
+        <target>Naloži dokument</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -762,7 +762,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Uredi posodo</target>
+        <target>Uredi mapo</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Zbriši</target>
+        <target>Izbriši</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -873,7 +873,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Dodaj lokacijo shranjevanja</target>
+        <target>Dodaj shrambo</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Lastna metapodatkovna polja</target>
+        <target>Polja metapodatkov po meri</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Za to lokacijo shranjevanja še niso opredeljena prilagojena polja metapodatkov.</target>
+        <target>Za to shrambo še ni določena nobena polja metapodatkov po meri.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Preimenuj metapodatkovno polje</target>
+        <target>Preimenuj polje metapodatkov</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -939,7 +939,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Odstrani metapodatkovno polje</target>
+        <target>Odstrani polje metapodatkov</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -975,7 +975,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Številka</target>
+        <target>Število</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Samo moderator lokacije shranjevanja lahko spremeni metapodatkovna polja.</target>
+        <target>Polja metapodatkov shrambe lahko spreminja samo moderator shrambe.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1039,7 +1039,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Ni še nobenih oznak.</target>
+        <target>Oznak še ni.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1058,7 +1058,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Barvno</target>
+        <target>Barva</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -1067,7 +1067,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Shrani značko</target>
+        <target>Shrani oznako</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1085,7 +1085,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>globalno</target>
+        <target>globalna</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>lastni</target>
+        <target>lastna</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Spremeni značko</target>
+        <target>Spremeni oznako</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1114,7 +1114,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Zbriši značko</target>
+        <target>Izbriši oznako</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1123,7 +1123,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Nova značka</target>
+        <target>Nova oznaka</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1132,7 +1132,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Ustvari značko</target>
+        <target>Ustvari oznako</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1141,7 +1141,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Znamke ni bilo moč spremeniti.</target>
+        <target>Oznake ni bilo mogoče spremeniti.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1150,7 +1150,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Uporabniški- menu:</target>
+        <target>Uporabniški meni:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Lokacije shranjevanja imate dostop do</target>
+        <target>Shrambe, do katerih imate dostop</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Kraji shranjevanja, ki jih imate</target>
+        <target>Shrambe, ki jih imate v lasti</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Zdravo</target>
+        <target>Pozdravljeni</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>nenastavljeno</target>
+        <target>ni nastavljeno</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Ni pripravljeno. Privzeto:</target>
+        <target>Ni nastavljeno. Privzeto:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1231,7 +1231,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Sistem</target>
+        <target>Sistemska</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1268,7 +1268,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Ameriški</target>
+        <target>Ameriška</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1277,7 +1277,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Evropski</target>
+        <target>Evropska</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Metapodatki o dokumentu:</target>
+        <target>Metapodatki dokumenta:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1332,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Tehnična izkaznica:</target>
+        <target>Tehnični ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Originalno ime datoteke:</target>
+        <target>Izvirno ime datoteke:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-povzetek:</target>
+        <target>Povzetek z umetno inteligenco:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Ustvari povzetek AI</target>
+        <target>Ustvari povzetek z umetno inteligenco</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Ustvarjanje Al-povzetka..</target>
+        <target>Ustvarjanje povzetka z umetno inteligenco …</target>
       </segment>
     </unit>
   </file>

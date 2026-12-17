@@ -48,7 +48,7 @@ namespace OpenDMSBackend.Core.Services
         }
 
         #region AccessDatabase
-        protected void RunTransaction(string nameOfAction, bool runTransactional, params Action<DbCommand>[] actions)
+        private void RunTransaction(string nameOfAction, bool runTransactional, params Action<DbCommand>[] actions)
         {
             lock (_Lock)
             {
@@ -56,7 +56,7 @@ namespace OpenDMSBackend.Core.Services
             }
         }
 
-        protected T?[] RunTransaction<T>(string nameOfAction, bool runTransactional, params Func<DbCommand, T?>[] functions)
+        private T?[] RunTransaction<T>(string nameOfAction, bool runTransactional, params Func<DbCommand, T?>[] functions)
         {
             lock (_Lock)
             {
@@ -218,7 +218,7 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public ISet<Role> GetAllRoles()
         {
-            ISet<Role> roles = this.RunTransaction(nameof(GetAllRoles), true, (command) =>
+            ISet<Role> roles = GUtilities.GetValue(this.RunTransaction(nameof(GetAllRoles), true, (command) =>
             {
                 ISet<Role> rolesInternal = new HashSet<Role>();
                 command.CommandText = this._SQLProvider.GetScriptGetAllRoles();
@@ -234,7 +234,7 @@ namespace OpenDMSBackend.Core.Services
                     return rolesInternal;
                 }
                 ;
-            })[0];
+            })[0]);
             foreach (Role role in roles)
             {
                 this.EnrichWithDirectlyInheritedRoles(role);
@@ -245,7 +245,7 @@ namespace OpenDMSBackend.Core.Services
         private void EnrichWithDirectlyInheritedRoles(Role role)
         {
             //TODO loading inherited roles is very inefficient currently, this should be optimized
-            ISet<string> inheritedRoleIds = this.RunTransaction(nameof(EnrichWithDirectlyInheritedRoles), true, (command) =>
+            ISet<string> inheritedRoleIds = GUtilities.GetValue(this.RunTransaction(nameof(EnrichWithDirectlyInheritedRoles), true, (command) =>
             {
                 ISet<string> inheritedRoleIdsInternal = new HashSet<string>();
                 command.CommandText = this._SQLProvider.GetScriptGetDirectlyInheritedRoleIds();
@@ -260,7 +260,7 @@ namespace OpenDMSBackend.Core.Services
                     return inheritedRoleIdsInternal;
                 }
                 ;
-            })[0];
+            })[0]);
             foreach (string inheritedRoleId in inheritedRoleIds)
             {
                 role.DirectlyInheritedRoles.Add(this.GetRoleById(inheritedRoleId));
@@ -379,7 +379,7 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public User GetUserById(string userId)
         {
-            User result = this.RunTransaction(nameof(GetUserById), true, (cmd) =>
+            User result = GUtilities.GetValue(this.RunTransaction(nameof(GetUserById), true, (cmd) =>
             {
                 cmd.CommandText = this._SQLProvider.GetScriptGetUserById();
                 cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", userId));
@@ -405,7 +405,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     throw new KeyNotFoundException($"No user found with id '{userId}'");
                 }
-            })[0];
+            })[0]);
             this.EnrichWithRoles(result);
             this.EnrichWithAccessToken(result);
             this.EnrichWithTOTPToken(result);
@@ -1509,7 +1509,7 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public Role GetRoleByName(string roleName)
         {
-            Role result = this.RunTransaction(nameof(GetRoleByName), true, (cmd) =>
+            Role result = GUtilities.GetValue(this.RunTransaction(nameof(GetRoleByName), true, (cmd) =>
             {
                 cmd.CommandText = this._SQLProvider.GetScriptGetRoleByName();
                 cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Name", roleName));
@@ -1526,7 +1526,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     throw new KeyNotFoundException($"No role found with rolename '{roleName}'");
                 }
-            })[0];
+            })[0]);
             this.EnrichWithDirectlyInheritedRoles(result);
             return result;
         }
@@ -1534,7 +1534,7 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public Role GetRoleById(string roleId)
         {
-            Role result = this.RunTransaction(nameof(GetRoleById), true, (cmd) =>
+            Role result = GUtilities.GetValue(this.RunTransaction(nameof(GetRoleById), true, (cmd) =>
             {
                 cmd.CommandText = this._SQLProvider.GetScriptGetRoleById();
                 cmd.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", roleId));
@@ -1551,7 +1551,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     throw new KeyNotFoundException($"No role found with id '{roleId}'");
                 }
-            })[0];
+            })[0]);
             this.EnrichWithDirectlyInheritedRoles(result);
             return result;
         }

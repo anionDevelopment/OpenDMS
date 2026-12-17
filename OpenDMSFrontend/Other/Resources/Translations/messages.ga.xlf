@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Riarachán:</target>
+        <target>Roghchlár riaracháin:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Painéal na nIonstraimí Riarachán</target>
+        <target>Deais riaracháin</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Tá Féinchlárú ar chumas</target>
+        <target>Tá féinchlárú cumasaithe</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Bain úsáid as próifílí na n-úsáideoirí ó Gravatar nuair atá siad ar fáil</target>
+        <target>Úsáid pictiúir phróifíle na n-úsáideoirí ó Gravatar nuair a bhíonn siad ar fáil</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>irl - library</target>
+        <target>socruithe</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Go huathoibríoch a ghiniúint AI-summary aon uair a bhfuil doiciméad a leanas nó a athrú</target>
+        <target>Gin achoimre AI go huathoibríoch aon uair a chuirtear doiciméad leis nó a athraítear é</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>oibreacha úsáideora!</target>
+        <target>tá an t-úsáideoir ag obair!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Tá gach úsáideoir liostaithe. Ciallaíonn bosca seiceáil go bhfuil an t-úsáideoir ina bhall den ghrúpa sin.</target>
+        <target>Liostaítear gach úsáideoir. Ciallaíonn ticbhosca ticaithe go bhfuil an t-úsáideoir ina bhall den ghrúpa sin.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Ainm an ainm</target>
+        <target>Ainm</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Ní mór duit a bheith fíordheimhnithe don ghníomhaíocht seo.</target>
+        <target>Caithfidh tú a bheith fíordheimhnithe don ghníomh seo.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Níl tú údaraithe don ghníomhaíocht seo.</target>
+        <target>Níl údarú agat don ghníomh seo.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Suíomh le fáil</target>
+        <target>Níor aimsíodh an leathanach</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Sampla: johndoe</target>
+        <target>Sampla: seanoconaill</target>
       </segment>
     </unit>
     <unit id="password">
@@ -152,7 +152,7 @@
       </notes>
       <segment state="translated">
         <source>Password</source>
-        <target>Post a fhógairt</target>
+        <target>Pasfhocal</target>
       </segment>
     </unit>
     <unit id="login_button">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Logáil isteach</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Logáil isteach le soláthraí roghnaithe</target>
+        <target>Logáil isteach leis an soláthraí roghnaithe</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Logáil isteach a chomhlánú, le do thoil fanacht...</target>
+        <target>Ag críochnú na logála isteach, fan go fóill le do thoil...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Paraiméadair callback OIDC ar iarraidh.</target>
+        <target>Tá paraiméadair ghlaoigh ar ais OIDC ar iarraidh.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Stát OIDC thar lear. Déan iarracht logáil isteach arís.</target>
+        <target>Staid OIDC neamhbhailí. Bain triail eile as logáil isteach le do thoil.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Theip Logáil isteach. Déan iarracht arís.</target>
+        <target>Theip ar an logáil isteach. Bain triail eile as le do thoil.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Sonraí Teagmhála</target>
+        <target>Comharthaí rochtana</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Ligeann chomhartha rochtana cliant cosúil le script nó feidhm app ar do shon gan do ainm úsáideora agus do phasfhocal. Is féidir é a léamh sonraí nach bhfuil íogair. Cibé an féidir leis sonraí íogaire a mhodhnú agus a aisghabháil mar go roghnaítear ábhar na ndoiciméad nuair a ghineann sé agus ní féidir iad a athrú ina dhiaidh sin. Ní féidir é a logáil isteach, athrú do chuntas nó a bhainistiú comharthaí rochtana.</target>
+        <target>Ligeann comhartha rochtana do chliant mar script nó aip gníomhú ar do shon gan d'ainm úsáideora ná do phasfhocal. Is féidir leis sonraí nach bhfuil íogair a léamh. Roghnaítear nuair a ghintear é an bhféadfaidh sé sonraí íogaire, mar ábhar doiciméad, a mhodhnú agus a aisghabháil freisin, agus ní féidir é a athrú ina dhiaidh sin. Ní féidir leis logáil isteach, do chuntas a athrú ná comharthaí rochtana a bhainistiú.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Ainm an ainm</target>
+        <target>Ainm</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Ceadaigh a mhodhnú</target>
+        <target>Ceadaithe a mhodhnú</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Ceadaigh a fháil sonraí íogair</target>
+        <target>Ceadaithe sonraí íogaire a aisghabháil</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Cóipeáil an chomhartha rochtana nua anois. Níl sé léirithe arís. Tabhair faoi deara a id chomh maith, aithníonn an liosta thíos an dearbhán ach amháin ag a id.</target>
+        <target>Cóipeáil an comhartha rochtana nua anois. Ní thaispeántar arís é. Tabhair faoi deara a ID freisin, mar ní aithníonn an liosta thíos an comhartha ach leis a ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Rochtain ar chomhartha</target>
+        <target>Comhartha rochtana</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Níor ghin tú chomhartha rochtana go fóill.</target>
+        <target>Níor ghin tú comhartha rochtana fós.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Ainm an ainm</target>
+        <target>Ainm</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>Éagann</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>Ná</target>
+        <target>Choíche</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Ceadaigh a mhodhnú</target>
+        <target>Ceadaithe a mhodhnú</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Tá sé</target>
+        <target>Tá</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Níl an Tweet seo ar fáil</target>
+        <target>Níl</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Ceadaigh a fháil sonraí íogair</target>
+        <target>Ceadaithe sonraí íogaire a aisghabháil</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Roghanna eile</target>
+        <target>Roghanna</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Scriosta</target>
+        <target>Scrios</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Níl an Tweet seo ar fáil</target>
+        <target>Níl</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -443,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Tá sé</target>
+        <target>Tá</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>doiciméad(s)</target>
+        <target>doiciméad(í)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Níl aon meiteashonraí saincheaptha-réimse sainithe le haghaidh stóráil-suíomh an doiciméid seo.</target>
+        <target>Níl aon réimsí meiteashonraí saincheaptha sainithe do shuíomh stórála an doiciméid seo.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Nach bhfuil leagtha</target>
+        <target>Gan socrú</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -488,7 +488,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Tá sé</target>
+        <target>Tá</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Níl an Tweet seo ar fáil</target>
+        <target>Níl</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>more... more info</target>
+        <target>réamhamharc mór</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Chomh fada agus a bheidh an dáta nach mór an doiciméad a scriosadh amach anseo, ní féidir an doiciméad a scriosadh. Nuair a bheidh an dáta tar éis a gcaithfear é a scriosadh bainte amach, scriostar é go huathoibríoch.</target>
+        <target>Chomh fada agus atá an dáta roimh nach mór an doiciméad a scriosadh sa todhchaí, ní féidir an doiciméad a scriosadh. Nuair a shroichtear an dáta ina dhiaidh sin ar chóir é a scriosadh, scriostar go huathoibríoch é.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Ní mór a scriosadh roimh</target>
+        <target>Ní mór gan scriosadh roimh</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Sábháil</target>
+        <target>Sábháil an choinneáil</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Níorbh fhéidir an doiciméad seo a choinneáil a athrú.</target>
+        <target>Níorbh fhéidir coinneáil an doiciméid seo a athrú.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Taiseachas aeir: fliuch</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Réamhamhairc</target>
+        <target>Réamhamharc</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Cruthaithe ag</target>
+        <target>Cruthaithe ar</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>An chéad eagarthóireacht</target>
+        <target>Curtha in eagar go deireanach</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Roghanna eile</target>
+        <target>Roghanna</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Ní shanntar aon clibeanna don doiciméad seo go fóill.</target>
+        <target>Níl aon chlib sannta don doiciméad seo fós.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Bain chlib ó dhoiciméad</target>
+        <target>Bain an chlib den doiciméad</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Chlib reatha</target>
+        <target>Clib atá ann</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Clib síniú</target>
+        <target>Sann clib</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Cruthaigh agus a shannadh</target>
+        <target>Cruthaigh agus sann</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Níorbh fhéidir na clibeanna den doiciméad seo a athrú.</target>
+        <target>Níorbh fhéidir clibeanna an doiciméid seo a athrú.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Doiciméid is déanaí</target>
+        <target>Na doiciméid is déanaí</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Doiciméid uaslódála</target>
+        <target>Uaslódáil doiciméad</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Coimeádán Edit</target>
+        <target>Cuir coimeádán in eagar</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>Sguir</target>
       </segment>
     </unit>
     <unit id="save">
@@ -796,7 +796,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Cuir fillteán</target>
+        <target>Cuir fillteán leis</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -806,7 +806,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Toir agus Crainn bláthanna</target>
+        <target>Cuir in eagar</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -816,7 +816,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Scriosta</target>
+        <target>Scrios</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Doiciméad eagarthóireachta</target>
+        <target>Cuir doiciméad in eagar</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -861,7 +861,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Cuir suíomh stórála</target>
+        <target>Cuir suíomh stórála leis</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -870,7 +870,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Miotal léitheoireachta /</target>
+        <target>Réimsí meiteashonraí saincheaptha</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Níl meiteashonraí saincheaptha-réimse sainithe le haghaidh an stóráil-suíomh go fóill.</target>
+        <target>Níl aon réimsí meiteashonraí saincheaptha sainithe don suíomh stórála seo fós.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -888,7 +888,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Réimse-ainm</target>
+        <target>Ainm na réimse</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -897,7 +897,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>Sábháil ainm</target>
+        <target>Sábháil an t-ainm</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -915,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Athainmniú meiteashonraí-réimse</target>
+        <target>Athainmnigh an réimse meiteashonraí</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -924,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Bain meiteashonraí-réimse</target>
+        <target>Bain an réimse meiteashonraí</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -942,7 +942,7 @@
       </notes>
       <segment state="translated">
         <source>Text</source>
-        <target>Téacs téacs</target>
+        <target>Téacs</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
@@ -951,7 +951,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Tá / Níl</target>
+        <target>Tá/Níl</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -960,7 +960,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Uimhir agus Bliain</target>
+        <target>Uimhir</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -978,7 +978,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Cuir réimse leathan</target>
+        <target>Cuir réimse leis</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Ní féidir ach moderator an stóráil-suíomh athrú a meiteashonraí-réimí.</target>
+        <target>Ní féidir ach le modhnóir an tsuímh stórála a réimsí meiteashonraí a athrú.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -996,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Cuardaigh term</target>
+        <target>Téarma cuardaigh</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1024,7 +1024,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Níl aon clibeanna go fóill.</target>
+        <target>Níl aon chlib ann fós.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1033,7 +1033,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Ainm an ainm</target>
+        <target>Ainm</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1052,7 +1052,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Sábháil chlib</target>
+        <target>Sábháil an chlib</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1079,7 +1079,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>féin</target>
+        <target>pearsanta</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1088,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Athrú tag</target>
+        <target>Athraigh an chlib</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1097,7 +1097,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Scriosta chlib</target>
+        <target>Scrios an chlib</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1115,7 +1115,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Cruthaigh tag</target>
+        <target>Cruthaigh clib</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Ní fhéadfaí an chlib a athrú.</target>
+        <target>Níorbh fhéidir an chlib a athrú.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1133,7 +1133,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Úsáideora:</target>
+        <target>Roghchlár úsáideora:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1160,7 +1160,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Suíomhanna stórála tú féin</target>
+        <target>Suíomhanna stórála atá faoi úinéireacht agat</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1179,7 +1179,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Logáil isteach</target>
+        <target>Logáil amach</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>gan socrú</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Gan a leagtar. Réamhshocrú:</target>
+        <target>Gan socrú. Réamhshocrú:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1215,7 +1215,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Córas an Chórais</target>
+        <target>Córas</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1224,7 +1224,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>Teanga na Gaeilge</target>
+        <target>Teanga</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1261,7 +1261,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Parlaimint na hEorpa</target>
+        <target>Eorpach</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1271,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Fillteán réamhshocraithe le haghaidh doiciméad nua</target>
+        <target>Réamhfhillteán do dhoiciméid nua</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Gan a bheith ráite</target>
+        <target>Aon cheann</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1289,7 +1289,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Meiteashonraí doiciméid:</target>
+        <target>Meiteashonraí an doiciméid:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1325,7 +1325,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Ainm an chomhaid:</target>
+        <target>Ainm comhaid:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1334,7 +1334,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Ainm comhaid bunaidh:</target>
+        <target>Bunainm comhaid:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1343,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Iompórtáil:</target>
+        <target>Dáta iompórtála:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1361,7 +1361,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Leagan-dáta:</target>
+        <target>Dáta an leagain:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1370,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>Achoimre AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1379,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generálta AI-summary</target>
+        <target>Gin achoimre AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Giniúint AI-summary..</target>
+        <target>Ag giniúint achoimre AI…</target>
       </segment>
     </unit>
   </file>

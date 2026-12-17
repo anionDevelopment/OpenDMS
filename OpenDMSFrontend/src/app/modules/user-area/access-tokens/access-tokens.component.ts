@@ -27,16 +27,16 @@ export class AccessTokensComponent implements OnInit {
   accessTokens: UserAccessTokenDTO[] = [];
 
   /** The name which the user entered for the next token. */
-  name: string = '';
+  name = '';
 
   /** The last day on which the next token is valid, as "yyyy-mm-dd", or an empty string if the token never expires. */
-  validUntil: string = '';
+  validUntil = '';
 
   /** Whether the next token is allowed to be used for operations which modify data. */
-  isAllowedToModify: boolean = false;
+  isAllowedToModify = false;
 
   /** Whether the next token is allowed to be used for operations which return sensitive data. */
-  isAllowedToRetrieveSensitiveData: boolean = false;
+  isAllowedToRetrieveSensitiveData = false;
 
   /** The preferences of the user, which define how the expiration-moments are shown. */
   preferences: UserPreferences = defaultUserPreferences;

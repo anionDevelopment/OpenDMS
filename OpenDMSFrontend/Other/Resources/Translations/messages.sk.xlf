@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin- menu:</target>
+        <target>Menu správcu:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin prístrojová doska</target>
+        <target>Prehľad správcu</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Ak sú dostupné, použite profilové obrázky používateľov z Gravataru</target>
+        <target>Používať profilové obrázky používateľov zo služby Gravatar, ak sú dostupné</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>nastavenie</target>
+        <target>Nastavenia</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Automaticky vygenerujte AI súhrn vždy, keď sa pridá alebo zmení dokument</target>
+        <target>Automaticky vygenerovať súhrn pomocou AI pri každom pridaní alebo zmene dokumentu</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>užívateľ funguje!</target>
+        <target>používateľ funguje!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Každý užívateľ je uvedený. Zaškrtnuté políčko znamená, že používateľ je členom tejto skupiny.</target>
+        <target>Zobrazení sú všetci používatelia. Zaškrtnuté políčko znamená, že používateľ je členom danej skupiny.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Musíte byť overený pre túto akciu.</target>
+        <target>Pre túto akciu musíte byť prihlásený.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Miesto nenájdené</target>
+        <target>Stránka sa nenašla</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Užívateľské meno</target>
+        <target>Používateľské meno</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Prihlásenie</target>
+        <target>Prihlásiť sa</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Prihlásenie</target>
+        <target>Prihlásiť sa cez</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Prihlásenie s vybraným poskytovateľom</target>
+        <target>Prihlásiť sa cez vybraného poskytovateľa</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Dokončiť prihlásenie, prosím počkajte...</target>
+        <target>Dokončuje sa prihlásenie, prosím, počkajte...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Chýbajúce parametre OIDC callback.</target>
+        <target>Chýbajú parametre spätného volania OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Neplatný stav OIDC. Prosím, skúste sa znovu prihlásiť.</target>
+        <target>Neplatný stav OIDC. Skúste sa prosím prihlásiť znova.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Prihlásenie zlyhalo. Prosím, skúste to znova.</target>
+        <target>Prihlásenie zlyhalo. Skúste to prosím znova.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Prístupový token umožňuje klientovi konať ako skript alebo aplikácia vo vašom mene bez používateľského mena a hesla. Dokáže čítať údaje, ktoré nie sú citlivé. Či môže tiež zmeniť a získať citlivé údaje, ako je obsah dokumentov, je vybraný, keď je generovaný a nemôže byť zmenený neskôr. Nemôže sa prihlásiť, zmeniť účet alebo spravovať prístupové žetóny.</target>
+        <target>Prístupový token umožňuje klientovi, napríklad skriptu alebo aplikácii, konať vo vašom mene bez používateľského mena a hesla. Môže čítať údaje, ktoré nie sú citlivé. Či môže údaje aj upravovať a získavať citlivé údaje, napríklad obsah dokumentov, sa určuje pri jeho vygenerovaní a neskôr sa to nedá zmeniť. Nemôže sa prihlásiť, zmeniť váš účet ani spravovať prístupové tokeny.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Platí do</target>
+        <target>Platný do</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Povolené na úpravu</target>
+        <target>Môže upravovať</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Povolené na získanie citlivých údajov</target>
+        <target>Môže získavať citlivé údaje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Generovať token prístupu</target>
+        <target>Vygenerovať prístupový token</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Skopírujte nový token. Neukazuje sa znovu. Všimnite si aj jeho id, nižšie uvedený zoznam identifikuje žetón len jeho id.</target>
+        <target>Skopírujte si nový prístupový token teraz. Už sa nezobrazí znova. Poznačte si aj jeho ID, zoznam nižšie identifikuje token iba podľa ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Ešte ste nevytvorili token prístupu.</target>
+        <target>Zatiaľ ste nevygenerovali žiadny prístupový token.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Platí</target>
+        <target>Platnosť končí</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Povolené na úpravu</target>
+        <target>Môže upravovať</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Povolené na získanie citlivých údajov</target>
+        <target>Môže získavať citlivé údaje</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Odstrániť token prístupu</target>
+        <target>Odstrániť prístupový token</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Chcete vymazať túto položku?</target>
+        <target>Chcete odstrániť túto položku?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>dokument (-y)</target>
+        <target>dokumentov</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -461,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>Metaúdaje</target>
+        <target>Metadáta</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Pre umiestnenie úložiska tohto dokumentu nie sú definované žiadne vlastné metaúdaje.</target>
+        <target>Pre miesto uloženia tohto dokumentu nie sú definované žiadne vlastné polia metadát.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Metaúdaje tohto dokumentu nebolo možné zmeniť.</target>
+        <target>Metadáta tohto dokumentu sa nepodarilo zmeniť.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Pokiaľ sa dátum, pred ktorým sa dokument nesmie vymazať, v budúcnosti nemôže byť dokument vymazaný. Ak sa dosiahne dátum, po ktorom sa musí vymazať, automaticky sa vymaže.</target>
+        <target>Kým je dátum, pred ktorým sa dokument nesmie odstrániť, v budúcnosti, dokument nemožno odstrániť. Po dosiahnutí dátumu, po ktorom sa musí odstrániť, sa odstráni automaticky.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Nesmie sa vymazať skôr</target>
+        <target>Nesmie sa odstrániť pred</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Po vymazaní</target>
+        <target>Musí sa odstrániť po</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Zachovanie tohto dokumentu sa nemohlo zmeniť.</target>
+        <target>Uchovávanie tohto dokumentu sa nepodarilo zmeniť.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Posledná úprava</target>
+        <target>Naposledy upravené</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Do tohto dokumentu zatiaľ nie sú priradené žiadne značky.</target>
+        <target>Tomuto dokumentu zatiaľ nie sú priradené žiadne značky.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -669,7 +669,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Existujúci štítok</target>
+        <target>Existujúca značka</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -714,7 +714,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Štítky tohto dokumentu nebolo možné zmeniť.</target>
+        <target>Značky tohto dokumentu sa nepodarilo zmeniť.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -762,7 +762,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Upraviť kontajner</target>
+        <target>Upraviť priečinok</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -781,7 +781,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Prerušiť</target>
+        <target>Zrušiť</target>
       </segment>
     </unit>
     <unit id="save">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Vlastné polia metaúdajov</target>
+        <target>Vlastné polia metadát</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Pre toto umiestnenie úložiska zatiaľ nie sú definované žiadne vlastné metaúdaje.</target>
+        <target>Pre toto miesto uloženia zatiaľ nie sú definované žiadne vlastné polia metadát.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -910,7 +910,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>Uložiť meno</target>
+        <target>Uložiť názov</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Premenovať pole metaúdajov</target>
+        <target>Premenovať pole metadát</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -939,7 +939,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Odstrániť pole metaúdajov</target>
+        <target>Odstrániť pole metadát</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -966,7 +966,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Áno/nie</target>
+        <target>Áno/Nie</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Iba moderátor umiestnenia úložiska môže zmeniť pole metaúdajov.</target>
+        <target>Polia metadát môže meniť iba moderátor miesta uloženia.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1039,7 +1039,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Ešte nie sú žiadne známky.</target>
+        <target>Zatiaľ neexistujú žiadne značky.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1085,7 +1085,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>globálne</target>
+        <target>globálna</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>vlastné</target>
+        <target>vlastná</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1141,7 +1141,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Štítok sa nedal zmeniť.</target>
+        <target>Značku sa nepodarilo zmeniť.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1150,7 +1150,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Užívateľské menu:</target>
+        <target>Menu používateľa:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Miesta úložiska, ku ktorým máte prístup</target>
+        <target>Miesta uloženia, ku ktorým máte prístup</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Skladové miesta, ktoré vlastníte</target>
+        <target>Miesta uloženia, ktoré vlastníte</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Ahoj</target>
+        <target>Dobrý deň</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Odhlásenie</target>
+        <target>Odhlásiť sa</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>deset</target>
+        <target>zrušiť nastavenie</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Nie je nastavená. Štandardné:</target>
+        <target>Nenastavené. Predvolené:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1231,7 +1231,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Systém</target>
+        <target>Systémová</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1268,7 +1268,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Američan</target>
+        <target>Americký</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1277,7 +1277,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Európska</target>
+        <target>Európsky</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Štandardný priečinok pre nové dokumenty</target>
+        <target>Predvolený priečinok pre nové dokumenty</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1296,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Žiadne</target>
+        <target>Žiadny</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Metaúdaje dokumentu:</target>
+        <target>Metadáta dokumentu:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Dátum dovozu:</target>
+        <target>Dátum importu:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Al-súhrn:</target>
+        <target>Súhrn od AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generovať AI súhrn</target>
+        <target>Vygenerovať súhrn od AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Generujem AI-summary..</target>
+        <target>Generuje sa súhrn od AI…</target>
       </segment>
     </unit>
   </file>

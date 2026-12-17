@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Administrators- menu:</target>
+        <target>Administratora izvēlne:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Administratora paneļa</target>
+        <target>Administratora panelis</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Pašreģistrēšanās ir iespējota</target>
+        <target>Pašreģistrācija ir iespējota</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Lietot lietotāja no Gravatar profila attēlus, kad tie ir pieejami</target>
+        <target>Izmantot lietotāju profila attēlus no Gravatar, ja tie ir pieejami</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Automātiski ģenerēt AI kopsavilkumu ikreiz, kad tiek pievienots vai mainīts dokuments</target>
+        <target>Automātiski ģenerēt MI kopsavilkumu ikreiz, kad dokuments tiek pievienots vai mainīts</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>lietotājs strādā!</target>
+        <target>lietotājs darbojas!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Katrs lietotājs ir uzskaitīts. Atzīmēts lodziņš nozīmē, ka lietotājs ir šīs grupas dalībnieks.</target>
+        <target>Tiek uzskaitīts katrs lietotājs. Atzīmēta rūtiņa nozīmē, ka lietotājs ir attiecīgās grupas dalībnieks.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Jums jābūt šīs darbības autentificētam.</target>
+        <target>Šai darbībai jums jāpiesakās.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Jūs neesat pilnvarots šai darbībai.</target>
+        <target>Jums nav atļaujas veikt šo darbību.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Vietne nav atrasta</target>
+        <target>Lapa nav atrasta</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Piemērs: johndoe</target>
+        <target>Piemērs: janis</target>
       </segment>
     </unit>
     <unit id="password">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Pieteikties izvēlētajam nodrošinātājam</target>
+        <target>Pieteikties ar izvēlēto nodrošinātāju</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Aizpildīt pieteikšanos, lūdzu, uzgaidiet...</target>
+        <target>Pieteikšanās tiek pabeigta, lūdzu, uzgaidiet...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Trūkst OIDC izsaukuma parametru.</target>
+        <target>Trūkst OIDC atzvanīšanas parametru.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Nederīgs OIDC stāvoklis. Lūdzu, mēģiniet piereģistrēties vēlreiz.</target>
+        <target>Nederīgs OIDC stāvoklis. Lūdzu, mēģiniet pieteikties vēlreiz.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Piekļuve marķierierīcēm</target>
+        <target>Piekļuves žetoni</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Piekļuve marķierierīce ļauj klientam kā skripts vai lietotne rīkoties jūsu vārdā bez jūsu lietotājvārda un paroles. Tā var nolasīt datus, kas nav jutīgi. Vai tā var arī mainīt un izgūt sensitīvus datus, piemēram, dokumentu saturs tiek izvēlēts, kad tas tiek ģenerēts, un pēc tam to nevar mainīt. Tas nevar pieteikties, mainīt savu kontu vai pārvaldīt piekļuvi žetoniem.</target>
+        <target>Piekļuves žetons ļauj klientam, piemēram, skriptam vai lietotnei, darboties jūsu vārdā bez jūsu lietotājvārda un paroles. Tas var lasīt datus, kas nav sensitīvi. Tas, vai ar to var arī mainīt sensitīvus datus, piemēram, dokumentu saturu, un tos izgūt, tiek izvēlēts ģenerēšanas brīdī, un vēlāk to nevar mainīt. Ar to nevar pieteikties, mainīt jūsu kontu vai pārvaldīt piekļuves žetonus.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Atļauts mainīt</target>
+        <target>Drīkst mainīt</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Atļauts iegūt sensitīvus datus</target>
+        <target>Drīkst izgūt sensitīvus datus</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Vispārējs</target>
+        <target>Ģenerēt piekļuves žetonu</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Kopēt jauno piekļuvi marķieri tagad. Tas nav redzams vēlreiz. Atzīmējiet arī tā id, zemāk sarakstā norāda marķierierīci tikai pēc tā id.</target>
+        <target>Nokopējiet jauno piekļuves žetonu tagad. Tas netiks rādīts vēlreiz. Atzīmējiet arī tā ID, jo tālāk redzamajā sarakstā žetons ir identificēts tikai pēc ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Piekļuve marķierierīcei</target>
+        <target>Piekļuves žetons</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Jūs vēl neesat ģenerējis piekļuvi marķierierīcei.</target>
+        <target>Vēl nav ģenerēts neviens piekļuves žetons.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Zaudē spēku</target>
+        <target>Beidzas</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Atļauts mainīt</target>
+        <target>Drīkst mainīt</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Atļauts iegūt sensitīvus datus</target>
+        <target>Drīkst izgūt sensitīvus datus</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Dzēst piekļuves marķieri</target>
+        <target>Dzēst piekļuves žetonu</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Vai vēlaties dzēst šo ierakstu?</target>
+        <target>Vai vēlaties dzēst šo vienumu?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>dokuments(-i)</target>
+        <target>dokumenti</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Šā dokumenta uzglabāšanas atrašanās vietai nav noteikti īpaši metadatu lauki.</target>
+        <target>Šī dokumenta glabāšanas vietai nav definēti pielāgoti metadatu lauki.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Saglabāšana</target>
+        <target>Glabāšanas termiņš</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Kamēr nav noteikts datums, līdz kuram dokumentu nedrīkst dzēst, dokumentu nevar dzēst. Sasniedzot datumu, pēc kura tas jāsvītro, tas tiek automātiski dzēsts.</target>
+        <target>Kamēr datums, pirms kura dokumentu nedrīkst dzēst, vēl nav pienācis, dokumentu nevar dzēst. Kad sasniegts datums, pēc kura dokuments jādzēš, tas tiek dzēsts automātiski.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Nevajadzētu dzēst pirms</target>
+        <target>Nedrīkst dzēst pirms</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Jāsvītro pēc</target>
+        <target>Jādzēš pēc</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Saglabāšana</target>
+        <target>Saglabāt glabāšanas termiņu</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Nevar mainīt šā dokumenta saglabāšanu.</target>
+        <target>Neizdevās mainīt šī dokumenta glabāšanas termiņu.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Pēdējo reizi rediģēts</target>
+        <target>Pēdējoreiz rediģēts</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tagi</target>
+        <target>Birkas</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Šim dokumentam vēl nav piešķirts neviens tags.</target>
+        <target>Šim dokumentam vēl nav piešķirta neviena birka.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Izņemt tagu no dokumenta</target>
+        <target>Noņemt birku no dokumenta</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Eksistējošs tags</target>
+        <target>Esoša birka</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Piešķirt tagu</target>
+        <target>Piešķirt birku</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -686,7 +686,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Jauns tags</target>
+        <target>Jauna birka</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Neizdevās mainīt šī dokumenta tagus.</target>
+        <target>Neizdevās mainīt šī dokumenta birkas.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Pārtraukt</target>
+        <target>Atcelt</target>
       </segment>
     </unit>
     <unit id="save">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Šai krātuves atrašanās vietai vēl nav definēti īpaši metadatu lauki.</target>
+        <target>Šai glabāšanas vietai vēl nav definēti pielāgoti metadatu lauki.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -924,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Izņemt metadatu lauku</target>
+        <target>Noņemt metadatu lauku</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -933,7 +933,7 @@
       </notes>
       <segment state="translated">
         <source>Type</source>
-        <target>Veids</target>
+        <target>Tips</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
@@ -960,7 +960,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Numurs</target>
+        <target>Skaitlis</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Tikai glabāšanas-atrašanās vietas moderators var mainīt savus metadatu laukus.</target>
+        <target>Tikai glabāšanas vietas moderators var mainīt tās metadatu laukus.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -996,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Meklēšanas termins</target>
+        <target>Meklēšanas frāze</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1015,7 +1015,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tagi</target>
+        <target>Birkas</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1024,7 +1024,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Vēl nav tagu.</target>
+        <target>Vēl nav nevienas birkas.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1052,7 +1052,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Saglabāt tagu</target>
+        <target>Saglabāt birku</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1079,7 +1079,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>pašu</target>
+        <target>personīga</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1088,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Mainīt tagu</target>
+        <target>Mainīt birku</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1097,7 +1097,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Dzēst tagu</target>
+        <target>Dzēst birku</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1106,7 +1106,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Jauns tags</target>
+        <target>Jauna birka</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1115,7 +1115,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Izveidot</target>
+        <target>Izveidot birku</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Tagu neizdevās mainīt.</target>
+        <target>Neizdevās mainīt birku.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1142,7 +1142,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Dokumenti, kuriem Jūs varat piekļūt</target>
+        <target>Dokumenti, kuriem jums ir piekļuve</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1151,7 +1151,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Uzglabāšanas vietas</target>
+        <target>Glabāšanas vietas, kurām jums ir piekļuve</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1160,7 +1160,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Uzglabāšanas vietas, kas jums pieder</target>
+        <target>Glabāšanas vietas, kas jums pieder</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1170,7 +1170,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Hallo</target>
+        <target>Sveiki</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1179,7 +1179,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Atteikties</target>
+        <target>Izrakstīties</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>atstatīt</target>
+        <target>Atiestatīt</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Nav iestatīts. Noklusētais:</target>
+        <target>Nav iestatīts. Noklusējums:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1271,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Noklusētā mape jauniem dokumentiem</target>
+        <target>Noklusējuma mape jauniem dokumentiem</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1289,7 +1289,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Dokumentu metadati:</target>
+        <target>Dokumenta metadati:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1334,7 +1334,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Orģinālais faila nosaukums:</target>
+        <target>Oriģinālais faila nosaukums:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1343,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Importa datums:</target>
+        <target>Importēšanas datums:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1379,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Vispārējs</target>
+        <target>Ģenerēt MI kopsavilkumu</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Ģenerē AI kopsavilkumu..</target>
+        <target>Ģenerē MI kopsavilkumu…</target>
       </segment>
     </unit>
   </file>

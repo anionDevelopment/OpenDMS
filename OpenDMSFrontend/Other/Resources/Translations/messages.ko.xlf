@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>관리자-menu:</target>
+        <target>관리자 메뉴:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>자기등록이 가능합니다</target>
+        <target>자가 등록 사용</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Gravatar에서 사용자의 프로필 사진 사용 가능</target>
+        <target>가능한 경우 Gravatar의 사용자 프로필 사진 사용</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>(주)</target>
+        <target>설정</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>문서가 추가되거나 변경될 때마다 자동으로 AI-summary 생성</target>
+        <target>문서가 추가되거나 변경될 때마다 AI 요약을 자동으로 생성</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>사용자 작품!</target>
+        <target>사용자 작동 중!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>이름 *</target>
+        <target>사용자</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>모든 사용자는 나열됩니다. 체크 박스는 사용자가 그 그룹의 구성원임을 의미합니다.</target>
+        <target>모든 사용자가 나열됩니다. 체크 표시는 해당 사용자가 그 그룹의 구성원임을 의미합니다.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>이름 *</target>
+        <target>이름</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>이 작업을 위해 인증되어야 합니다.</target>
+        <target>이 작업을 하려면 인증이 필요합니다.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>이 행동에 대한 권한이 없습니다.</target>
+        <target>이 작업을 수행할 권한이 없습니다.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>사이트가 없습니다</target>
+        <target>사이트를 찾을 수 없습니다</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>예: 존도</target>
+        <target>예: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>로그인</target>
+        <target>로그인 방법</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>선택된 공급자로 로그인</target>
+        <target>선택한 제공자로 로그인</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>로그인 완료, 대기 ...</target>
+        <target>로그인을 완료하는 중입니다. 잠시 기다려 주세요...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>OIDC 콜백 매개 변수를 미스.</target>
+        <target>OIDC 콜백 매개변수가 없습니다.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>잘못된 OIDC 상태. 자주 묻는 질문.</target>
+        <target>OIDC 상태가 올바르지 않습니다. 다시 로그인해 주세요.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>로그인 실패. 다시 시도하십시오.</target>
+        <target>로그인에 실패했습니다. 다시 시도해 주세요.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>액세스 토큰은 사용자 이름과 비밀번호 없이 스크립트 또는 앱 행동과 같은 클라이언트를 허용합니다. 그것은 과민하지 않는 자료를 읽을 수 있습니다. 문서의 내용과 같은 민감한 데이터를 수정하고 검색 할 수 있는지 여부는 생성되고 나중에 변경할 수 없습니다. 로그인, 계정 변경 또는 액세스 토큰을 관리 할 수 없습니다.</target>
+        <target>액세스 토큰을 사용하면 스크립트나 앱 같은 클라이언트가 사용자 이름과 비밀번호 없이 사용자를 대신해 동작할 수 있습니다. 민감하지 않은 데이터를 읽을 수 있습니다. 문서 내용과 같은 민감한 데이터를 수정하고 조회할 수 있는지는 생성할 때 선택하며 이후에 변경할 수 없습니다. 로그인, 계정 변경, 액세스 토큰 관리는 할 수 없습니다.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>이름 *</target>
+        <target>이름</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>자주 묻는 질문</target>
+        <target>수정 허용</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>민감한 데이터를 검색 할 수 있음</target>
+        <target>민감한 데이터 조회 허용</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>새로운 액세스 토큰을 복사합니다. 다시 볼 수 없습니다. id뿐만 아니라, 아래 목록은 id에 의해 토큰을 식별합니다.</target>
+        <target>지금 새 액세스 토큰을 복사하세요. 다시 표시되지 않습니다. 아래 목록은 토큰을 ID로만 구분하므로 ID도 함께 기록해 두세요.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>₢ 킹</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>아직 액세스 토큰을 생성하지 않았습니다.</target>
+        <target>아직 생성한 액세스 토큰이 없습니다.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>이름 *</target>
+        <target>이름</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>₢ 킹</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>패스워드</target>
+        <target>만료</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>이름 *</target>
+        <target>없음</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>자주 묻는 질문</target>
+        <target>수정 허용</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>이름 *</target>
+        <target>예</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>없음</target>
+        <target>아니요</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>민감한 데이터를 검색 할 수 있음</target>
+        <target>민감한 데이터 조회 허용</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>제품 설명</target>
+        <target>옵션</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>기타 제품</target>
+        <target>삭제</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>이 아이템을 삭제하시겠습니까?</target>
+        <target>이 항목을 삭제하시겠습니까?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>없음</target>
+        <target>아니요</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -443,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>이름 *</target>
+        <target>예</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>문서()</target>
+        <target>문서</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Custom metadata-fields는 이 문서의 저장 위치에 정의되지 않습니다.</target>
+        <target>이 문서의 저장 위치에는 사용자 정의 메타데이터 필드가 정의되어 있지 않습니다.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>설정하기</target>
+        <target>설정 안 함</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -488,7 +488,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>이름 *</target>
+        <target>예</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>없음</target>
+        <target>아니요</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>이 문서의 메타데이터는 변경할 수 없습니다.</target>
+        <target>이 문서의 메타데이터를 변경할 수 없습니다.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -515,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>팟캐스트</target>
+        <target>미리보기</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>관련 기사</target>
+        <target>보존</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>문서가 삭제되지 않았기 전에 날짜가 길어지면 문서가 삭제되지 않습니다. 삭제 된 후에는 날짜가 자동으로 삭제됩니다.</target>
+        <target>문서를 삭제하면 안 되는 기한이 아직 지나지 않은 동안에는 문서를 삭제할 수 없습니다. 삭제해야 하는 기한에 도달하면 문서가 자동으로 삭제됩니다.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>삭제되지 않음</target>
+        <target>이 날짜 이전에는 삭제 불가</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>종료 후 삭제</target>
+        <target>이 날짜 이후 삭제 필수</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>회사 소개</target>
+        <target>보존 저장</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>이 문서의 보존은 변경 될 수 없습니다.</target>
+        <target>이 문서의 보존 설정을 변경할 수 없습니다.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>₢ 킹</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>다운로드</target>
+        <target>미리보기</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -605,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>이름 *</target>
+        <target>제목</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>계정 만들기</target>
+        <target>생성일</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>최근 편집</target>
+        <target>마지막 수정</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>제품 설명</target>
+        <target>옵션</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>이름 *</target>
+        <target>태그</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>태그가 아직이 문서에 할당되지 않습니다.</target>
+        <target>이 문서에는 아직 지정된 태그가 없습니다.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Existing 태그</target>
+        <target>기존 태그</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Assign 태그</target>
+        <target>태그 지정</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -686,7 +686,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>새로운 태그</target>
+        <target>새 태그</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -695,7 +695,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>색깔: 백색</target>
+        <target>색상</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>생성 및 할당</target>
+        <target>만들고 지정</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>이 문서의 태그는 변경 될 수 없습니다.</target>
+        <target>이 문서의 태그를 변경할 수 없습니다.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>관련 문서</target>
+        <target>문서 업로드</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -749,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>제품정보</target>
+        <target>검색</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>관련 기사</target>
+        <target>컨테이너 편집</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -767,7 +767,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>이름 *</target>
+        <target>제목</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -776,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>한국어</target>
+        <target>취소</target>
       </segment>
     </unit>
     <unit id="save">
@@ -785,7 +785,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>제품 정보</target>
+        <target>저장</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -804,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>제품정보</target>
+        <target>편집</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -814,7 +814,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>기타 제품</target>
+        <target>삭제</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -832,7 +832,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>이름 *</target>
+        <target>제목</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -868,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>주문 metadata-fields</target>
+        <target>사용자 정의 메타데이터 필드</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -877,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Custom metadata-fields는 이 저장 위치에 아직 정의되지 않습니다.</target>
+        <target>이 저장 위치에는 아직 사용자 정의 메타데이터 필드가 정의되어 있지 않습니다.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -886,7 +886,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>기술연구소</target>
+        <target>필드 이름</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -904,7 +904,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>이름 *</target>
+        <target>취소</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -913,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>메타데이터 필드</target>
+        <target>메타데이터 필드 이름 변경</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -922,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Metadata-field 제거</target>
+        <target>메타데이터 필드 제거</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -931,7 +931,7 @@
       </notes>
       <segment state="translated">
         <source>Type</source>
-        <target>제품정보</target>
+        <target>유형</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
@@ -940,7 +940,7 @@
       </notes>
       <segment state="translated">
         <source>Text</source>
-        <target>이름 *</target>
+        <target>텍스트</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
@@ -949,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>예/없음</target>
+        <target>예/아니요</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -958,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>이름 *</target>
+        <target>숫자</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -967,7 +967,7 @@
       </notes>
       <segment state="translated">
         <source>Date and time</source>
-        <target>일시 및 시간</target>
+        <target>날짜 및 시간</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -976,7 +976,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>더 보기</target>
+        <target>필드 추가</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -985,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>저장 위치의 모더레이터 만 메타 데이터 필드를 변경할 수 있습니다.</target>
+        <target>저장 위치의 관리자만 메타데이터 필드를 변경할 수 있습니다.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -994,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>관련 기사</target>
+        <target>검색어</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1004,7 +1004,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>제품정보</target>
+        <target>검색</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -1013,7 +1013,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>이름 *</target>
+        <target>태그</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1031,7 +1031,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>이름 *</target>
+        <target>이름</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1041,7 +1041,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>색깔: 백색</target>
+        <target>색상</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -1050,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>저장 태그</target>
+        <target>태그 저장</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1059,7 +1059,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>이름 *</target>
+        <target>취소</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1068,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>주요사업</target>
+        <target>전체</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1077,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>이름 *</target>
+        <target>개인</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1086,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>변경 태그</target>
+        <target>태그 변경</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>새로운 태그</target>
+        <target>새 태그</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1122,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>태그가 변경 될 수 없습니다.</target>
+        <target>태그를 변경할 수 없습니다.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1131,7 +1131,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>사용자 설명서:</target>
+        <target>사용자 메뉴:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1140,7 +1140,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>자주 묻는 질문</target>
+        <target>접근 가능한 문서</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1149,7 +1149,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>저장 위치 당신은 접근해야</target>
+        <target>접근 가능한 저장 위치</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1158,7 +1158,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>자주 묻는 질문</target>
+        <target>내 저장 위치</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>이름 *</target>
+        <target>안녕하세요</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>지원하다</target>
+        <target>설정 안 함</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>설정되지 않음 기본 정보:</target>
+        <target>설정되지 않음. 기본값:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>색깔 계획</target>
+        <target>색상 구성표</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1222,7 +1222,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>* 이름</target>
+        <target>언어</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1241,7 +1241,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>ISO 8601 인증</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1250,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>미국</target>
+        <target>미국식</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1259,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>담당자: Ms</target>
+        <target>유럽식</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1278,7 +1278,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>이름 *</target>
+        <target>없음</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>문서 메타 데이터:</target>
+        <target>문서 메타데이터:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1296,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>이름:</target>
+        <target>제목:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1332,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>본래 filename:</target>
+        <target>원본 파일 이름:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>수입 날짜:</target>
+        <target>가져온 날짜:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1368,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>AI 요약:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>AI-summary 생성</target>
+        <target>AI 요약 생성</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>AI-summary 생성 ..</target>
+        <target>AI 요약 생성 중…</target>
       </segment>
     </unit>
   </file>

@@ -204,7 +204,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     throw new NotAuthorizedException();
                 }
-                Model.BusinessTypes.User newUser = Model.BusinessTypes.User.Create(username, password == null ? null : this._AuthenticationService.Hash(password), this._TimeService);
+                Model.BusinessTypes.User newUser = Model.BusinessTypes.User.Create(username, this._AuthenticationService.Hash(password), this._TimeService);
                 this.AddNewUser(newUser);
                 this._AuditLog.Logger.Log($"User with id {newUser.Id} registered.", Microsoft.Extensions.Logging.LogLevel.Information);
                 return newUser.Id;

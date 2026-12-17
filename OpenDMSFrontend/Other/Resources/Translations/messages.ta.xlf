@@ -5,36 +5,36 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>நிர்வாக மெனு:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin dashboard</target>
+        <target>நிர்வாக டாஷ்போர்டு</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Self-registration is enabled</target>
+        <target>சுய பதிவு இயக்கப்பட்டுள்ளது</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Use the profile-pictures of the users from Gravatar when available</target>
+        <target>கிடைக்கும்போது பயனர்களின் சுயவிவரப் படங்களை Gravatar இலிருந்து பயன்படுத்து</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -42,324 +42,324 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>settings</source>
-        <target>settings</target>
+        <target>அமைப்புகள்</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Automatically generate an AI-summary whenever a document is added or changed</target>
+        <target>ஆவணம் சேர்க்கப்படும்போதோ மாற்றப்படும்போதோ தானாக AI சுருக்கத்தை உருவாக்கு</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
       <notes>
         <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>user works!</source>
-        <target>user works!</target>
+        <target>பயனர் செயல்படுகிறது!</target>
       </segment>
     </unit>
     <unit id="users">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Users</source>
-        <target>Users</target>
+        <target>பயனர்கள்</target>
       </segment>
     </unit>
     <unit id="users_description">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Every user is listed. A checked box means that the user is a member of that group.</target>
+        <target>அனைத்துப் பயனர்களும் பட்டியலிடப்பட்டுள்ளனர். தேர்வுப்பெட்டி குறியிடப்பட்டிருந்தால் அந்தப் பயனர் அந்தக் குழுவின் உறுப்பினர்.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>பெயர்</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Groups</source>
-        <target>Groups</target>
+        <target>குழுக்கள்</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>You must be authenticated for this action.</target>
+        <target>இந்தச் செயலுக்கு நீங்கள் அங்கீகரிக்கப்பட வேண்டும்.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>You are not authorized for this action.</target>
+        <target>இந்தச் செயலுக்கு உங்களுக்கு அனுமதி இல்லை.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Site not found</source>
-        <target>Site not found</target>
+        <target>பக்கம் கிடைக்கவில்லை</target>
       </segment>
     </unit>
     <unit id="username">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Username</source>
-        <target>Username</target>
+        <target>பயனர்பெயர்</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Example: johndoe</target>
+        <target>எடுத்துக்காட்டு: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Password</source>
-        <target>Password</target>
+        <target>கடவுச்சொல்</target>
       </segment>
     </unit>
     <unit id="login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login</source>
-        <target>Login</target>
+        <target>உள்நுழை</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:17,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with</source>
-        <target>Login with</target>
+        <target>இதன் மூலம் உள்நுழை</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:23,24</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Login with selected provider</target>
+        <target>தேர்ந்தெடுத்த வழங்குநருடன் உள்நுழை</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Completing login, please wait...</target>
+        <target>உள்நுழைவை முடிக்கிறது, காத்திருக்கவும்...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Missing OIDC callback parameters.</target>
+        <target>OIDC கால்பேக் அளவுருக்கள் இல்லை.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Invalid OIDC state. Please try logging in again.</target>
+        <target>தவறான OIDC நிலை. மீண்டும் உள்நுழைய முயற்சிக்கவும்.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Login failed. Please try again.</target>
+        <target>உள்நுழைவு தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access tokens</source>
-        <target>Access tokens</target>
+        <target>அணுகல் டோக்கன்கள்</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>ஸ்கிரிப்ட் அல்லது ஆப் போன்ற ஒரு கிளையன்ட், உங்கள் பயனர்பெயர் மற்றும் கடவுச்சொல் இல்லாமல் உங்கள் சார்பாகச் செயல்பட அணுகல் டோக்கன் அனுமதிக்கிறது. முக்கியமற்ற தரவை இதனால் படிக்க முடியும். ஆவணங்களின் உள்ளடக்கம் போன்ற முக்கியமான தரவை மாற்றவும் பெறவும் முடியுமா என்பது உருவாக்கும்போது தேர்ந்தெடுக்கப்படும், பின்னர் மாற்ற முடியாது. இதனால் உள்நுழைய, உங்கள் கணக்கை மாற்ற அல்லது அணுகல் டோக்கன்களை நிர்வகிக்க முடியாது.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>பெயர்</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>செல்லுபடியாகும் வரை</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>மாற்ற அனுமதி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>முக்கியமான தரவைப் பெற அனுமதி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>அணுகல் டோக்கனை உருவாக்கு</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>புதிய அணுகல் டோக்கனை இப்போதே நகலெடுக்கவும். இது மீண்டும் காட்டப்படாது. அதன் ஐடியையும் குறித்துக்கொள்ளவும்; கீழுள்ள பட்டியல் டோக்கனை ஐடியால் மட்டுமே அடையாளப்படுத்துகிறது.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ஐடி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access token</source>
-        <target>Access token</target>
+        <target>அணுகல் டோக்கன்</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>நீங்கள் இன்னும் அணுகல் டோக்கனை உருவாக்கவில்லை.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>பெயர்</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ஐடி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>காலாவதி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Never</source>
-        <target>Never</target>
+        <target>ஒருபோதும் இல்லை</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>மாற்ற அனுமதி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -367,9 +367,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>ஆம்</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -377,27 +377,27 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>இல்லை</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>முக்கியமான தரவைப் பெற அனுமதி</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
-        <target>Options</target>
+        <target>விருப்பங்கள்</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -405,252 +405,252 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>அணுகல் டோக்கனை நீக்கு</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>நீக்கு</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Would you like to delete this item?</target>
+        <target>இந்த உருப்படியை நீக்க விரும்புகிறீர்களா?</target>
       </segment>
     </unit>
     <unit id="no">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>இல்லை</target>
       </segment>
     </unit>
     <unit id="yes">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>ஆம்</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:19,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>document(s)</source>
-        <target>document(s)</target>
+        <target>ஆவணம்/ஆவணங்கள்</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Metadata</source>
-        <target>Metadata</target>
+        <target>மெட்டாடேட்டா</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>No custom metadata-fields are defined for the storage-location of this document.</target>
+        <target>இந்த ஆவணத்தின் சேமிப்பிடத்திற்குத் தனிப்பயன் மெட்டாடேட்டா புலங்கள் எதுவும் வரையறுக்கப்படவில்லை.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set</source>
-        <target>Not set</target>
+        <target>அமைக்கப்படவில்லை</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>ஆம்</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>இல்லை</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:30,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>The metadata of this document could not be changed.</target>
+        <target>இந்த ஆவணத்தின் மெட்டாடேட்டாவை மாற்ற முடியவில்லை.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>preview</source>
-        <target>preview</target>
+        <target>முன்னோட்டம்</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>large preview</source>
-        <target>large preview</target>
+        <target>பெரிய முன்னோட்டம்</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Retention</source>
-        <target>Retention</target>
+        <target>தக்கவைப்பு</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</target>
+        <target>ஆவணம் நீக்கப்படக்கூடாத தேதி எதிர்காலத்தில் இருக்கும் வரை, ஆவணத்தை நீக்க முடியாது. அது நீக்கப்பட வேண்டிய தேதி வந்ததும், தானாக நீக்கப்படும்.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Must not be deleted before</target>
+        <target>இதற்கு முன் நீக்கக்கூடாது</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Must be deleted after</target>
+        <target>இதற்குப் பின் நீக்க வேண்டும்</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save retention</source>
-        <target>Save retention</target>
+        <target>தக்கவைப்பைச் சேமி</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>The retention of this document could not be changed.</target>
+        <target>இந்த ஆவணத்தின் தக்கவைப்பை மாற்ற முடியவில்லை.</target>
       </segment>
     </unit>
     <unit id="col_id">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ஐடி</target>
       </segment>
     </unit>
     <unit id="col_preview">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Preview</source>
-        <target>Preview</target>
+        <target>முன்னோட்டம்</target>
       </segment>
     </unit>
     <unit id="col_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
-        <target>Title</target>
+        <target>தலைப்பு</target>
       </segment>
     </unit>
     <unit id="col_created_at">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Created at</source>
-        <target>Created at</target>
+        <target>உருவாக்கிய நேரம்</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:30,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Last edited</source>
-        <target>Last edited</target>
+        <target>கடைசியாகத் திருத்தியது</target>
       </segment>
     </unit>
     <unit id="col_options">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:36,37</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
-        <target>Options</target>
+        <target>விருப்பங்கள்</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>குறிச்சொற்கள்</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>No tags are assigned to this document yet.</target>
+        <target>இந்த ஆவணத்திற்கு இன்னும் குறிச்சொற்கள் எதுவும் ஒதுக்கப்படவில்லை.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -658,72 +658,72 @@
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Remove tag from document</target>
+        <target>ஆவணத்திலிருந்து குறிச்சொல்லை அகற்று</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:19,20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Existing tag</source>
-        <target>Existing tag</target>
+        <target>இருக்கும் குறிச்சொல்</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:26,28</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Assign tag</source>
-        <target>Assign tag</target>
+        <target>குறிச்சொல்லை ஒதுக்கு</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:30,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
-        <target>New tag</target>
+        <target>புதிய குறிச்சொல்</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:34,35</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
-        <target>Color</target>
+        <target>நிறம்</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:43,45</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create and assign</source>
-        <target>Create and assign</target>
+        <target>உருவாக்கி ஒதுக்கு</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:46,48</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>The tags of this document could not be changed.</target>
+        <target>இந்த ஆவணத்தின் குறிச்சொற்களை மாற்ற முடியவில்லை.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Latest documents</source>
-        <target>Latest documents</target>
+        <target>சமீபத்திய ஆவணங்கள்</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -733,45 +733,45 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Upload document</source>
-        <target>Upload document</target>
+        <target>ஆவணத்தைப் பதிவேற்று</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>All documents</source>
-        <target>All documents</target>
+        <target>அனைத்து ஆவணங்கள்</target>
       </segment>
     </unit>
     <unit id="tab_search">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
-        <target>Search</target>
+        <target>தேடு</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit container</source>
-        <target>Edit container</target>
+        <target>கொள்கலனைத் திருத்து</target>
       </segment>
     </unit>
     <unit id="container_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
-        <target>Title</target>
+        <target>தலைப்பு</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -779,9 +779,9 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>நிறுத்து</target>
       </segment>
     </unit>
     <unit id="save">
@@ -789,9 +789,9 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save</source>
-        <target>Save</target>
+        <target>சேமி</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -799,9 +799,9 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add folder</source>
-        <target>Add folder</target>
+        <target>கோப்புறையைச் சேர்</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -811,9 +811,9 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit</source>
-        <target>Edit</target>
+        <target>திருத்து</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -823,27 +823,27 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>நீக்கு</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit document</source>
-        <target>Edit document</target>
+        <target>ஆவணத்தைத் திருத்து</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
-        <target>Title</target>
+        <target>தலைப்பு</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -851,9 +851,9 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>View document</source>
-        <target>View document</target>
+        <target>ஆவணத்தைப் பார்</target>
       </segment>
     </unit>
     <unit id="download">
@@ -861,9 +861,9 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Download</source>
-        <target>Download</target>
+        <target>பதிவிறக்கு</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -871,27 +871,27 @@
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add storage location</source>
-        <target>Add storage location</target>
+        <target>சேமிப்பிடத்தைச் சேர்</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Custom metadata-fields</target>
+        <target>தனிப்பயன் மெட்டாடேட்டா புலங்கள்</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>No custom metadata-fields are defined for this storage-location yet.</target>
+        <target>இந்தச் சேமிப்பிடத்திற்கு இன்னும் தனிப்பயன் மெட்டாடேட்டா புலங்கள் எதுவும் வரையறுக்கப்படவில்லை.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -899,27 +899,27 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:11,12</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Field-name</source>
-        <target>Field-name</target>
+        <target>புலத்தின் பெயர்</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save name</source>
-        <target>Save name</target>
+        <target>பெயரைச் சேமி</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>ரத்துசெய்</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -927,9 +927,9 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Rename metadata-field</target>
+        <target>மெட்டாடேட்டா புலத்தின் பெயரை மாற்று</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -937,81 +937,81 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Remove metadata-field</target>
+        <target>மெட்டாடேட்டா புலத்தை அகற்று</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:37,38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Type</source>
-        <target>Type</target>
+        <target>வகை</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:39,40</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Text</source>
-        <target>Text</target>
+        <target>உரை</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:40,41</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes/No</source>
-        <target>Yes/No</target>
+        <target>ஆம்/இல்லை</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Number</source>
-        <target>Number</target>
+        <target>எண்</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Date and time</source>
-        <target>Date and time</target>
+        <target>தேதி மற்றும் நேரம்</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:45,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add field</source>
-        <target>Add field</target>
+        <target>புலத்தைச் சேர்</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:48,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Only a moderator of the storage-location may change its metadata-fields.</target>
+        <target>சேமிப்பிடத்தின் மேலாளர் மட்டுமே அதன் மெட்டாடேட்டா புலங்களை மாற்ற முடியும்.</target>
       </segment>
     </unit>
     <unit id="search_term">
       <notes>
         <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search term</source>
-        <target>Search term</target>
+        <target>தேடல் சொல்</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1019,36 +1019,36 @@
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
-        <target>Search</target>
+        <target>தேடு</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>குறிச்சொற்கள்</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>There are no tags yet.</target>
+        <target>இன்னும் குறிச்சொற்கள் எதுவும் இல்லை.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>பெயர்</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1056,45 +1056,45 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
-        <target>Color</target>
+        <target>நிறம்</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save tag</source>
-        <target>Save tag</target>
+        <target>குறிச்சொல்லைச் சேமி</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>ரத்துசெய்</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>global</source>
-        <target>global</target>
+        <target>பொது</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>own</source>
-        <target>own</target>
+        <target>சொந்தம்</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1102,9 +1102,9 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Change tag</source>
-        <target>Change tag</target>
+        <target>குறிச்சொல்லை மாற்று</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1112,135 +1112,135 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete tag</source>
-        <target>Delete tag</target>
+        <target>குறிச்சொல்லை நீக்கு</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
-        <target>New tag</target>
+        <target>புதிய குறிச்சொல்</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create tag</source>
-        <target>Create tag</target>
+        <target>குறிச்சொல்லை உருவாக்கு</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>The tag could not be changed.</target>
+        <target>குறிச்சொல்லை மாற்ற முடியவில்லை.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
       <notes>
         <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>User-menu:</source>
-        <target>User-menu:</target>
+        <target>பயனர் மெனு:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documents you have access to</target>
+        <target>உங்களுக்கு அணுகல் உள்ள ஆவணங்கள்</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Storage locations you have access to</target>
+        <target>உங்களுக்கு அணுகல் உள்ள சேமிப்பிடங்கள்</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Storage locations you own</target>
+        <target>உங்களுக்குச் சொந்தமான சேமிப்பிடங்கள்</target>
       </segment>
     </unit>
     <unit id="hello_user">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hello</source>
-        <target>Hello</target>
+        <target>வணக்கம்</target>
       </segment>
     </unit>
     <unit id="logout">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>வெளியேறு</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>அமைக்கப்படவில்லை</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Not set. Default:</target>
+        <target>அமைக்கப்படவில்லை. இயல்புநிலை:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color scheme</source>
-        <target>Color scheme</target>
+        <target>வண்ணத் திட்டம்</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>System</source>
-        <target>System</target>
+        <target>கணினி</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Language</source>
-        <target>Language</target>
+        <target>மொழி</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1248,16 +1248,16 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,15</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Time format</source>
-        <target>Time format</target>
+        <target>நேர வடிவம்</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:19,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ISO 8601</source>
         <target>ISO 8601</target>
       </segment>
@@ -1266,18 +1266,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:25,27</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>American</source>
-        <target>American</target>
+        <target>அமெரிக்கன்</target>
       </segment>
     </unit>
     <unit id="time_format_european">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:31,33</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>European</source>
-        <target>European</target>
+        <target>ஐரோப்பியன்</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1285,126 +1285,126 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:40,41</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Default folder for new documents</target>
+        <target>புதிய ஆவணங்களுக்கான இயல்புநிலை கோப்புறை</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:44,45</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>None</source>
-        <target>None</target>
+        <target>எதுவும் இல்லை</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Document meta-data:</target>
+        <target>ஆவண மெட்டாடேட்டா:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title:</source>
-        <target>Title:</target>
+        <target>தலைப்பு:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ID:</source>
-        <target>ID:</target>
+        <target>ஐடி:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Technical ID:</source>
-        <target>Technical ID:</target>
+        <target>தொழில்நுட்ப ஐடி:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Filename:</source>
-        <target>Filename:</target>
+        <target>கோப்புப் பெயர்:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Original filename:</source>
-        <target>Original filename:</target>
+        <target>அசல் கோப்புப் பெயர்:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Import-date:</source>
-        <target>Import-date:</target>
+        <target>இறக்குமதி தேதி:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,26</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Version:</source>
-        <target>Version:</target>
+        <target>பதிப்பு:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,29</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Version-date:</source>
-        <target>Version-date:</target>
+        <target>பதிப்பு தேதி:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:37,39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>AI சுருக்கம்:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generate AI-summary</target>
+        <target>AI சுருக்கத்தை உருவாக்கு</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:48,52</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Generating AI-summary…</target>
+        <target>AI சுருக்கத்தை உருவாக்குகிறது…</target>
       </segment>
     </unit>
   </file>

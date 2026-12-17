@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Администраторски мени:</target>
+        <target>Админ мени:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Администраторска контролна табла</target>
+        <target>Админ контролна табла</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Саморегистрација је омогућена</target>
+        <target>Самостална регистрација је омогућена</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Аутоматски генериши AI-резиме кад год се документ дода или промени</target>
+        <target>Аутоматски генериши АИ резиме кад год се документ дода или измени</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Наведени су сви корисници. Означено поље значи да је корисник члан те групе.</target>
+        <target>Приказани су сви корисници. Означено поље значи да је корисник члан те групе.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Морате бити аутентификовани за ову радњу.</target>
+        <target>Морате бити пријављени за ову радњу.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Нисте овлашћени за ову радњу.</target>
+        <target>Немате овлашћење за ову радњу.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Пример: johndoe</target>
+        <target>Пример: petarpetrovic</target>
       </segment>
     </unit>
     <unit id="password">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Пријава путем</target>
+        <target>Пријава преко</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Пријава путем изабраног провајдера</target>
+        <target>Пријава преко изабраног провајдера</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Довршавање пријаве, сачекајте...</target>
+        <target>Пријава се завршава, молимо сачекајте...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Неважеће OIDC стање. Покушајте поново да се пријавите.</target>
+        <target>Неважеће OIDC стање. Покушајте да се пријавите поново.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -222,144 +222,144 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access tokens</source>
-        <target>Access tokens</target>
+        <target>Приступни токени</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>Приступни токен омогућава клијенту, као што је скрипта или апликација, да делује у ваше име без вашег корисничког имена и лозинке. Може да чита податке који нису осетљиви. Да ли може и да мења и преузима осетљиве податке, као што је садржај докумената, бира се приликом генерисања и не може се касније променити. Не може да се пријави, да промени ваш налог нити да управља приступним токенима.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Назив</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>Важи до</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Дозвољено мењање</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Дозвољено преузимање осетљивих података</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>Генериши приступни токен</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>Копирајте нови приступни токен сада. Неће се поново приказати. Запишите и његов ID, јер листа испод идентификује токен само по ID-у.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access token</source>
-        <target>Access token</target>
+        <target>Приступни токен</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>Још нисте генерисали приступни токен.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Назив</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>Истиче</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Never</source>
-        <target>Never</target>
+        <target>Никада</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Дозвољено мењање</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -367,9 +367,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>Да</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -377,27 +377,27 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>Не</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Дозвољено преузимање осетљивих података</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
-        <target>Options</target>
+        <target>Опције</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -405,9 +405,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>Обриши приступни токен</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Обриши</target>
+        <target>Брисање</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Да ли желите да обришете ову ставку?</target>
+        <target>Желите ли да обришете ову ставку?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>документ(и)</target>
+        <target>документ(а)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>За локацију за складиштење овог документа нису дефинисана прилагођена поља метаподатака.</target>
+        <target>За локацију складиштења овог документа нису дефинисана прилагођена метаподатак поља.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Није постављено</target>
+        <target>Није подешено</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Све док је датум пре којег документ не сме бити обрисан у будућности, документ не може бити обрисан. Када се достигне датум након којег мора бити обрисан, аутоматски се брише.</target>
+        <target>Све док је датум пре којег документ не сме бити обрисан у будућности, документ се не може обрисати. Када се достигне датум после којег мора бити обрисан, документ се брише аутоматски.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Не сме бити обрисан пре</target>
+        <target>Не сме се обрисати пре</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Мора бити обрисан након</target>
+        <target>Мора се обрисати после</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Сачувај чување</target>
+        <target>Сачувај период чувања</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Чување овог документа није могло бити промењено.</target>
+        <target>Период чувања овог документа није могао бити промењен.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -873,7 +873,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Додај локацију за складиштење</target>
+        <target>Додај локацију складиштења</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Прилагођена поља метаподатака</target>
+        <target>Прилагођена метаподатак поља</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>За ову локацију за складиштење још нису дефинисана прилагођена поља метаподатака.</target>
+        <target>За ову локацију складиштења још нису дефинисана прилагођена метаподатак поља.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Преименуј поље метаподатака</target>
+        <target>Преименуј метаподатак поље</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -939,7 +939,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Уклони поље метаподатака</target>
+        <target>Уклони метаподатак поље</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Само модератор локације за складиштење може да мења њена поља метаподатака.</target>
+        <target>Само модератор локације складиштења може мењати њена метаподатак поља.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1021,7 +1021,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Претрага</target>
+        <target>Претражи</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -1085,7 +1085,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>глобално</target>
+        <target>глобална</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>сопствено</target>
+        <target>лична</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Локације за складиштење којима имате приступ</target>
+        <target>Локације складиштења којима имате приступ</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Локације за складиштење које поседујете</target>
+        <target>Локације складиштења које поседујете</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1202,18 +1202,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>није подешено</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Not set. Default:</target>
+        <target>Није подешено. Подразумевано:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1229,9 +1229,9 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>System</source>
-        <target>System</target>
+        <target>Систем</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1296,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Ниједно</target>
+        <target>Ниједна</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Оригинални назив датотеке:</target>
+        <target>Изворни назив датотеке:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-резиме:</target>
+        <target>АИ резиме:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Генериши AI-резиме</target>
+        <target>Генериши АИ резиме</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Генерисање AI-резимеа…</target>
+        <target>АИ резиме се генерише…</target>
       </segment>
     </unit>
   </file>

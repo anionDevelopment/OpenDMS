@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>Административно меню:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Саморегистрация е включена</target>
+        <target>Саморегистрацията е разрешена</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Използвайте профилните снимки на потребителите от Gravatar, когато са налични</target>
+        <target>Използвай профилните снимки на потребителите от Gravatar, когато са налични</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>настройки</target>
+        <target>Настройки</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Автоматично генериране на AI-сумар при добавяне или промяна на документ</target>
+        <target>Автоматично генерирай резюме с ИИ при добавяне или промяна на документ</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>потребителят работи!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Всеки потребител е записан. Чекова кутия означава, че потребителят е член на тази група.</target>
+        <target>Показани са всички потребители. Отметнатото поле означава, че потребителят е член на съответната група.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Трябва да бъдеш заверен за това действие.</target>
+        <target>За това действие трябва да сте удостоверени.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Не сте упълномощен за това действие.</target>
+        <target>Нямате право да извършите това действие.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Неоткрито място</target>
+        <target>Страницата не е намерена</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Потребител</target>
+        <target>Потребителско име</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Пример: jondoe</target>
+        <target>Пример: ivanivanov</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Влизане</target>
+        <target>Вход</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Влизане с</target>
+        <target>Вход чрез</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Влизане с избран доставчик</target>
+        <target>Вход чрез избрания доставчик</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Завършване на влизане, моля изчакайте...</target>
+        <target>Входът се завършва, моля, изчакайте…</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Липсват параметрите на обаждането.</target>
+        <target>Липсват параметри на OIDC обратното извикване.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Невалидно OIDC състояние. Моля, опитайте да се регистрирате отново.</target>
+        <target>Невалидно състояние на OIDC. Моля, опитайте да влезете отново.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Грешка при влизане. Моля опитайте отново.</target>
+        <target>Входът е неуспешен. Моля, опитайте отново.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Знаци за достъп</target>
+        <target>Токени за достъп</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Значка за достъп позволява на клиент като скрипт или приложение да действа от ваше име без вашето потребителско име и парола. Може да чете данни, които не са чувствителни. Дали може също така да променя и извлича чувствителни данни като съдържанието на документите се избира, когато се генерира и не може да се променя след това. Тя не може да влезе, да промени профила си или да управлява жетони за достъп.</target>
+        <target>Токенът за достъп позволява на клиент, например скрипт или приложение, да действа от ваше име без вашето потребителско име и парола. С него могат да се четат данни, които не са чувствителни. Дали може да променя и да извлича и чувствителни данни, например съдържанието на документи, се избира при генерирането му и не може да бъде променено по-късно. С него не може да се влиза в системата, да се променя вашият акаунт или да се управляват токени за достъп.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Валиден до:</target>
+        <target>Валиден до</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Позволено да се променя</target>
+        <target>Може да променя</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Позволено е извличането на чувствителни данни</target>
+        <target>Може да извлича чувствителни данни</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Генериране на символ за достъп</target>
+        <target>Генерирай токен за достъп</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Копирайте новия символ за достъп сега. Не се показва отново. Обърнете внимание и на неговата самоличност, списъкът по-долу идентифицира символите само с неговата идентификация.</target>
+        <target>Копирайте новия токен за достъп сега. Той няма да бъде показан отново. Запишете и неговия идентификатор, тъй като списъкът по-долу идентифицира токена само по идентификатор.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ид</target>
+        <target>Идентификатор</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Знак за достъп</target>
+        <target>Токен за достъп</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Все още не си генерирал знак за достъп.</target>
+        <target>Все още не сте генерирали токен за достъп.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ид</target>
+        <target>Идентификатор</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Позволено да се променя</target>
+        <target>Може да променя</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Позволено е извличането на чувствителни данни</target>
+        <target>Може да извлича чувствителни данни</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Настройки</target>
+        <target>Опции</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Изтриване на символ за достъп</target>
+        <target>Изтрий токен за достъп</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>документ(и)</target>
+        <target>документ(а)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>За съхранение на този документ не се определят потребителски полета с метаданни.</target>
+        <target>За мястото за съхранение на този документ не са дефинирани персонализирани полета за метаданни.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Не е настроено</target>
+        <target>Не е зададено</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Метаданните на този документ не могат да бъдат променени.</target>
+        <target>Метаданните на този документ не можаха да бъдат променени.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Задържане</target>
+        <target>Срок на съхранение</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Докато датата, до която документът не трябва да бъде заличен в бъдеще, документът не може да бъде заличен. Когато бъде достигната датата, след която трябва да бъде заличена, тя се заличава автоматично.</target>
+        <target>Докато датата, преди която документът не бива да се изтрива, е в бъдещето, документът не може да бъде изтрит. Когато настъпи датата, след която трябва да бъде изтрит, той се изтрива автоматично.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Не трябва да се изтрива преди</target>
+        <target>Не бива да се изтрива преди</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Запис на задържане</target>
+        <target>Запази срока на съхранение</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Запазването на този документ не може да бъде променено.</target>
+        <target>Срокът на съхранение на този документ не можа да бъде променен.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ид</target>
+        <target>Идентификатор</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Създадена в</target>
+        <target>Създаден на</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Последно редактирано</target>
+        <target>Последна промяна</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Настройки</target>
+        <target>Опции</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Етикети</target>
+        <target>Тагове</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Все още няма прикрепени етикети към този документ.</target>
+        <target>На този документ все още не са присвоени тагове.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -660,7 +660,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Премахване на таг от документа</target>
+        <target>Премахни тага от документа</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -669,7 +669,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Съществуващ етикет</target>
+        <target>Съществуващ таг</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -678,7 +678,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Маркиране</target>
+        <target>Присвои таг</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -687,7 +687,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Нов етикет</target>
+        <target>Нов таг</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -705,7 +705,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Създаване и присвояване</target>
+        <target>Създай и присвои</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -714,7 +714,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Етикетите на този документ не могат да бъдат променени.</target>
+        <target>Таговете на този документ не можаха да бъдат променени.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -735,7 +735,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Добавяне на документ</target>
+        <target>Качи документ</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -781,7 +781,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Прекъсване</target>
+        <target>Отказ</target>
       </segment>
     </unit>
     <unit id="save">
@@ -791,7 +791,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>Запис</target>
+        <target>Запази</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -801,7 +801,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Добавяне на папка</target>
+        <target>Добави папка</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -813,7 +813,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Редактиране</target>
+        <target>Редактирай</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Изтриване</target>
+        <target>Изтрий</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -863,7 +863,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Изтегляне</target>
+        <target>Изтегли</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -873,7 +873,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Добавяне на мястото на съхранение</target>
+        <target>Добави място за съхранение</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Потребителски полета с метаданни</target>
+        <target>Персонализирани полета за метаданни</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>За това място за съхранение все още не са определени потребителски полета с метаданни.</target>
+        <target>За това място за съхранение все още не са дефинирани персонализирани полета за метаданни.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -910,7 +910,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>Запис на името</target>
+        <target>Запази името</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -919,7 +919,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Отмяна</target>
+        <target>Отказ</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Преименуване на полето на метаданните</target>
+        <target>Преименувай полето за метаданни</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -939,7 +939,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Премахване на полето на метаданните</target>
+        <target>Премахни полето за метаданни</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -975,7 +975,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Номер</target>
+        <target>Число</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -993,7 +993,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Добавяне на поле</target>
+        <target>Добави поле</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Само модератор на мястото на съхранение може да промени своите метаданни-полета.</target>
+        <target>Само модератор на мястото за съхранение може да променя неговите полета за метаданни.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1011,7 +1011,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Термин на търсене</target>
+        <target>Търсен израз</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1021,7 +1021,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Търсене</target>
+        <target>Търси</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -1030,7 +1030,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Етикети</target>
+        <target>Тагове</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1039,7 +1039,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Все още няма етикети.</target>
+        <target>Все още няма тагове.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1067,7 +1067,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Запис на таг</target>
+        <target>Запази тага</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1076,7 +1076,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Отмяна</target>
+        <target>Отказ</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>собствен</target>
+        <target>личен</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Промяна на таг</target>
+        <target>Промени тага</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1114,7 +1114,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Изтриване на таг</target>
+        <target>Изтрий тага</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1123,7 +1123,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Нов етикет</target>
+        <target>Нов таг</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1132,7 +1132,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Създаване на таг</target>
+        <target>Създай таг</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1141,7 +1141,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Етикетът не може да се смени.</target>
+        <target>Тагът не можа да бъде променен.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Място на съхранение, до което имате достъп</target>
+        <target>Места за съхранение, до които имате достъп</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Ало</target>
+        <target>Здравейте</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>залез</target>
+        <target>не е зададено</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Не е готово. По подразбиране:</target>
+        <target>Не е зададено. По подразбиране:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1231,7 +1231,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Система</target>
+        <target>Системна</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Директория по подразбиране за нови документи</target>
+        <target>Папка по подразбиране за нови документи</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1323,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>ЛИЧНА КАРТА:</target>
+        <target>Идентификатор:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1332,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Техническа идентификация:</target>
+        <target>Технически идентификатор:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Име на файл:</target>
+        <target>Име на файла:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Име на оригиналния файл:</target>
+        <target>Оригинално име на файла:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Дата на вноса:</target>
+        <target>Дата на импортиране:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Al-Summery:</target>
+        <target>Резюме с ИИ:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Генериране на изкуствен интелект</target>
+        <target>Генерирай резюме с ИИ</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Генериране на Ал-сумари..</target>
+        <target>Генериране на резюме с ИИ…</target>
       </segment>
     </unit>
   </file>

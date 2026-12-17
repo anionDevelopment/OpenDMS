@@ -5,36 +5,36 @@
       <notes>
         <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>Menu admin:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin dashboard</target>
+        <target>Dasbor admin</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Self-registration is enabled</target>
+        <target>Pendaftaran dhewe diaktifake</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Use the profile-pictures of the users from Gravatar when available</target>
+        <target>Gunakna foto profil pangguna saka Gravatar menawa kasedhiya</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -42,324 +42,324 @@
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>settings</source>
-        <target>settings</target>
+        <target>setelan</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Automatically generate an AI-summary whenever a document is added or changed</target>
+        <target>Gawe ringkesan AI kanthi otomatis saben dokumen ditambah utawa diowahi</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
       <notes>
         <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>user works!</source>
-        <target>user works!</target>
+        <target>pangguna bisa mlaku!</target>
       </segment>
     </unit>
     <unit id="users">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Users</source>
-        <target>Users</target>
+        <target>Pangguna</target>
       </segment>
     </unit>
     <unit id="users_description">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Every user is listed. A checked box means that the user is a member of that group.</target>
+        <target>Kabeh pangguna kadhaptar. Kothak sing dicentang tegese pangguna kuwi anggota grup kasebut.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Jeneng</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Groups</source>
-        <target>Groups</target>
+        <target>Grup</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>You must be authenticated for this action.</target>
+        <target>Sampeyan kudu mlebu (login) kanggo tumindak iki.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>You are not authorized for this action.</target>
+        <target>Sampeyan ora duwe idin kanggo tumindak iki.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
       <notes>
         <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Site not found</source>
-        <target>Site not found</target>
+        <target>Kaca ora ditemokake</target>
       </segment>
     </unit>
     <unit id="username">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Username</source>
-        <target>Username</target>
+        <target>Jeneng pangguna</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Example: johndoe</target>
+        <target>Conto: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Password</source>
-        <target>Password</target>
+        <target>Tembung sandi</target>
       </segment>
     </unit>
     <unit id="login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login</source>
-        <target>Login</target>
+        <target>Mlebu</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:17,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with</source>
-        <target>Login with</target>
+        <target>Mlebu nganggo</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:23,24</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Login with selected provider</target>
+        <target>Mlebu nganggo panyedhia sing dipilih</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Completing login, please wait...</target>
+        <target>Nyelesekake proses mlebu, mangga ngenteni...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Missing OIDC callback parameters.</target>
+        <target>Parameter callback OIDC ora ana.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Invalid OIDC state. Please try logging in again.</target>
+        <target>State OIDC ora sah. Mangga nyoba mlebu maneh.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Login failed. Please try again.</target>
+        <target>Mlebu gagal. Mangga coba maneh.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access tokens</source>
-        <target>Access tokens</target>
+        <target>Token akses</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</target>
+        <target>Token akses ndadekake klien kaya skrip utawa app bisa tumindak atas jenengmu tanpa jeneng pangguna lan tembung sandimu. Token iki bisa maca data sing ora sensitif. Apa token iki uga bisa ngowahi lan njupuk data sensitif kaya isi dokumen ditemtokake nalika digawe lan ora bisa diowahi sakwise. Token iki ora bisa mlebu, ngowahi akunmu utawa ngatur token akses.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Jeneng</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Valid until</source>
-        <target>Valid until</target>
+        <target>Berlaku nganti</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Entuk ngowahi</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Entuk njupuk data sensitif</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate access token</source>
-        <target>Generate access token</target>
+        <target>Gawe token akses</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</target>
+        <target>Salinen token akses anyar saiki. Token iki ora ditampilake maneh. Catet uga ID-ne, amarga dhaptar ing ngisor mung ngenali token saka ID-ne.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access token</source>
-        <target>Access token</target>
+        <target>Token akses</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>You have not generated an access token yet.</target>
+        <target>Sampeyan durung nggawe token akses.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Jeneng</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>Kadaluwarsa</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Never</source>
-        <target>Never</target>
+        <target>Ora nate</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Allowed to modify</target>
+        <target>Entuk ngowahi</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -367,9 +367,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>Iya</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -377,27 +377,27 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>Ora</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Allowed to retrieve sensitive data</target>
+        <target>Entuk njupuk data sensitif</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
-        <target>Options</target>
+        <target>Pilihan</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -405,61 +405,61 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>Busak token akses</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>Busak</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Would you like to delete this item?</target>
+        <target>Apa sampeyan arep mbusak item iki?</target>
       </segment>
     </unit>
     <unit id="no">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>Ora</target>
       </segment>
     </unit>
     <unit id="yes">
       <notes>
         <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>Iya</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
       <notes>
         <note category="location">src/app/modules/user-area/content-view/content-view.component.html:19,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>document(s)</source>
-        <target>document(s)</target>
+        <target>dokumen</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Metadata</source>
         <target>Metadata</target>
       </segment>
@@ -468,189 +468,189 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>No custom metadata-fields are defined for the storage-location of this document.</target>
+        <target>Durung ana kolom metadata khusus sing ditemtokake kanggo papan panyimpenan dokumen iki.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set</source>
-        <target>Not set</target>
+        <target>Durung diatur</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
-        <target>Yes</target>
+        <target>Iya</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
-        <target>No</target>
+        <target>Ora</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:30,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>The metadata of this document could not be changed.</target>
+        <target>Metadata dokumen iki ora bisa diowahi.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>preview</source>
-        <target>preview</target>
+        <target>pratinjau</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
       <notes>
         <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>large preview</source>
-        <target>large preview</target>
+        <target>pratinjau gedhe</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Retention</source>
-        <target>Retention</target>
+        <target>Retensi</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</target>
+        <target>Salawase tanggal sadurunge dokumen ora entuk dibusak isih ana ing mbesuk, dokumen ora bisa dibusak. Yen tanggal sawise dokumen kudu dibusak wis tekan, dokumen dibusak kanthi otomatis.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Must not be deleted before</target>
+        <target>Ora entuk dibusak sadurunge</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Must be deleted after</target>
+        <target>Kudu dibusak sawise</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save retention</source>
-        <target>Save retention</target>
+        <target>Simpen retensi</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>The retention of this document could not be changed.</target>
+        <target>Retensi dokumen iki ora bisa diowahi.</target>
       </segment>
     </unit>
     <unit id="col_id">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Preview</source>
-        <target>Preview</target>
+        <target>Pratinjau</target>
       </segment>
     </unit>
     <unit id="col_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
-        <target>Title</target>
+        <target>Judhul</target>
       </segment>
     </unit>
     <unit id="col_created_at">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Created at</source>
-        <target>Created at</target>
+        <target>Digawe ing</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:30,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Last edited</source>
-        <target>Last edited</target>
+        <target>Pungkasan diowahi</target>
       </segment>
     </unit>
     <unit id="col_options">
       <notes>
         <note category="location">src/app/modules/user-area/document-table/document-table.component.html:36,37</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
-        <target>Options</target>
+        <target>Pilihan</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>Tag</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>No tags are assigned to this document yet.</target>
+        <target>Durung ana tag sing ditugasake menyang dokumen iki.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -658,72 +658,72 @@
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Remove tag from document</target>
+        <target>Copot tag saka dokumen</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:19,20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Existing tag</source>
-        <target>Existing tag</target>
+        <target>Tag sing wis ana</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:26,28</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Assign tag</source>
-        <target>Assign tag</target>
+        <target>Tugasake tag</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:30,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
-        <target>New tag</target>
+        <target>Tag anyar</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:34,35</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
-        <target>Color</target>
+        <target>Warna</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:43,45</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create and assign</source>
-        <target>Create and assign</target>
+        <target>Gawe lan tugasake</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:46,48</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>The tags of this document could not be changed.</target>
+        <target>Tag dokumen iki ora bisa diowahi.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Latest documents</source>
-        <target>Latest documents</target>
+        <target>Dokumen paling anyar</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -733,45 +733,45 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Upload document</source>
-        <target>Upload document</target>
+        <target>Unggah dokumen</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>All documents</source>
-        <target>All documents</target>
+        <target>Kabeh dokumen</target>
       </segment>
     </unit>
     <unit id="tab_search">
       <notes>
         <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
-        <target>Search</target>
+        <target>Golek</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit container</source>
-        <target>Edit container</target>
+        <target>Owahi wadhah</target>
       </segment>
     </unit>
     <unit id="container_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
-        <target>Title</target>
+        <target>Judhul</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -779,9 +779,9 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>Batal</target>
       </segment>
     </unit>
     <unit id="save">
@@ -789,9 +789,9 @@
         <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save</source>
-        <target>Save</target>
+        <target>Simpen</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -799,9 +799,9 @@
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add folder</source>
-        <target>Add folder</target>
+        <target>Tambah map</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -811,9 +811,9 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit</source>
-        <target>Edit</target>
+        <target>Owahi</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -823,27 +823,27 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>Busak</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Edit document</source>
-        <target>Edit document</target>
+        <target>Owahi dokumen</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title</source>
-        <target>Title</target>
+        <target>Judhul</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -851,9 +851,9 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>View document</source>
-        <target>View document</target>
+        <target>Deleng dokumen</target>
       </segment>
     </unit>
     <unit id="download">
@@ -861,9 +861,9 @@
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
         <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Download</source>
-        <target>Download</target>
+        <target>Undhuh</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -871,27 +871,27 @@
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
         <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add storage location</source>
-        <target>Add storage location</target>
+        <target>Tambah papan panyimpenan</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Custom metadata-fields</target>
+        <target>Kolom metadata khusus</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>No custom metadata-fields are defined for this storage-location yet.</target>
+        <target>Durung ana kolom metadata khusus sing ditemtokake kanggo papan panyimpenan iki.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -899,27 +899,27 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:11,12</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Field-name</source>
-        <target>Field-name</target>
+        <target>Jeneng kolom</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save name</source>
-        <target>Save name</target>
+        <target>Simpen jeneng</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>Batal</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -927,9 +927,9 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Rename metadata-field</target>
+        <target>Ganti jeneng kolom metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -937,81 +937,81 @@
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Remove metadata-field</target>
+        <target>Busak kolom metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:37,38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Type</source>
-        <target>Type</target>
+        <target>Jinis</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:39,40</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Text</source>
-        <target>Text</target>
+        <target>Teks</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:40,41</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes/No</source>
-        <target>Yes/No</target>
+        <target>Iya/Ora</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Number</source>
-        <target>Number</target>
+        <target>Angka</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Date and time</source>
-        <target>Date and time</target>
+        <target>Tanggal lan wektu</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:45,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Add field</source>
-        <target>Add field</target>
+        <target>Tambah kolom</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:48,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Only a moderator of the storage-location may change its metadata-fields.</target>
+        <target>Mung moderator papan panyimpenan sing entuk ngowahi kolom metadata.</target>
       </segment>
     </unit>
     <unit id="search_term">
       <notes>
         <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search term</source>
-        <target>Search term</target>
+        <target>Tembung kunci panelusuran</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1019,36 +1019,36 @@
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Search</source>
-        <target>Search</target>
+        <target>Golek</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>Tag</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>There are no tags yet.</target>
+        <target>Durung ana tag.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Jeneng</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1056,34 +1056,34 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color</source>
-        <target>Color</target>
+        <target>Warna</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Save tag</source>
-        <target>Save tag</target>
+        <target>Simpen tag</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>Batal</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>global</source>
         <target>global</target>
       </segment>
@@ -1092,9 +1092,9 @@
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>own</source>
-        <target>own</target>
+        <target>pribadi</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1102,9 +1102,9 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Change tag</source>
-        <target>Change tag</target>
+        <target>Owahi tag</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1112,135 +1112,135 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete tag</source>
-        <target>Delete tag</target>
+        <target>Busak tag</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>New tag</source>
-        <target>New tag</target>
+        <target>Tag anyar</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Create tag</source>
-        <target>Create tag</target>
+        <target>Gawe tag</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>The tag could not be changed.</target>
+        <target>Tag ora bisa diowahi.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
       <notes>
         <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>User-menu:</source>
-        <target>User-menu:</target>
+        <target>Menu pangguna:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documents you have access to</target>
+        <target>Dokumen sing bisa sampeyan akses</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Storage locations you have access to</target>
+        <target>Papan panyimpenan sing bisa sampeyan akses</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Storage locations you own</target>
+        <target>Papan panyimpenan darbekmu</target>
       </segment>
     </unit>
     <unit id="hello_user">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Hello</source>
-        <target>Hello</target>
+        <target>Halo</target>
       </segment>
     </unit>
     <unit id="logout">
       <notes>
         <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:10,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>Metu</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>durung diatur</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Not set. Default:</target>
+        <target>Durung diatur. Standar:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Color scheme</source>
-        <target>Color scheme</target>
+        <target>Skema warna</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>System</source>
-        <target>System</target>
+        <target>Sistem</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Language</source>
-        <target>Language</target>
+        <target>Basa</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1248,9 +1248,9 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:11</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Time format</source>
-        <target>Time format</target>
+        <target>Format wektu</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1258,7 +1258,7 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:11</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16,18</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ISO 8601</source>
         <target>ISO 8601</target>
       </segment>
@@ -1267,18 +1267,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:22,24</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>American</source>
-        <target>American</target>
+        <target>Amerika</target>
       </segment>
     </unit>
     <unit id="time_format_european">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:28,30</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>European</source>
-        <target>European</target>
+        <target>Eropa</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1286,43 +1286,43 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:36</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Default folder for new documents</target>
+        <target>Map standar kanggo dokumen anyar</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:36</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>None</source>
-        <target>None</target>
+        <target>Ora ana</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Document meta-data:</target>
+        <target>Metadata dokumen:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Title:</source>
-        <target>Title:</target>
+        <target>Judhul:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,11</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>ID:</source>
         <target>ID:</target>
       </segment>
@@ -1331,81 +1331,81 @@
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,15</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Technical ID:</source>
-        <target>Technical ID:</target>
+        <target>ID teknis:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Filename:</source>
-        <target>Filename:</target>
+        <target>Jeneng berkas:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Original filename:</source>
-        <target>Original filename:</target>
+        <target>Jeneng berkas asli:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Import-date:</source>
-        <target>Import-date:</target>
+        <target>Tanggal impor:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,26</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Version:</source>
-        <target>Version:</target>
+        <target>Versi:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,29</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Version-date:</source>
-        <target>Version-date:</target>
+        <target>Tanggal versi:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:37,39</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>Ringkesan AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,47</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generate AI-summary</target>
+        <target>Gawe ringkesan AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
       <notes>
         <note category="location">src/app/modules/user-area/view-document/view-document.component.html:48,52</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Generating AI-summary…</target>
+        <target>Nggawe ringkesan AI…</target>
       </segment>
     </unit>
   </file>

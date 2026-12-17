@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>תפריט ניהול:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>עקבו אחרי Admin</target>
+        <target>לוח בקרה לניהול</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>קידוד עצמי מופעל</target>
+        <target>הרשמה עצמית מופעלת</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>השתמש בתמונות הפרופיל של המשתמשים מ Gravatar כאשר זמין</target>
+        <target>שימוש בתמונות הפרופיל של המשתמשים מ-Gravatar כאשר הן זמינות</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>באופן אוטומטי ליצור AI-summary בכל פעם שקובץ נוסף או השתנה</target>
+        <target>יצירה אוטומטית של סיכום AI בכל פעם שמסמך נוסף או משתנה</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>המשתמש עובד!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>כל משתמש רשום. תיבת בדיקה פירושה שהמשתמש הוא חבר בקבוצה זו.</target>
+        <target>כל המשתמשים מוצגים ברשימה. תיבה מסומנת מציינת שהמשתמש חבר בקבוצה הזו.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>שם השם</target>
+        <target>שם</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>אתה חייב להיות אותנטי לפעולה זו.</target>
+        <target>יש להזדהות כדי לבצע פעולה זו.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>אתה לא מורשה לפעולה זו.</target>
+        <target>אין לך הרשאה לבצע פעולה זו.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>שם המשתמש</target>
+        <target>שם משתמש</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>תגית: johndoe</target>
+        <target>לדוגמה: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>כניסה</target>
+        <target>התחברות</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>כניסה עם</target>
+        <target>התחברות באמצעות</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>כניסה עם ספק נבחר</target>
+        <target>התחברות באמצעות הספק שנבחר</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>הכניסה, בבקשה חכה...</target>
+        <target>ההתחברות מושלמת, נא להמתין...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>חסרים פרמטרים של OIDC.</target>
+        <target>פרמטרי ה-callback של OIDC חסרים.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>מדינת OIDC. אנא נסה להיכנס שוב.</target>
+        <target>מצב OIDC לא תקין. נא לנסות להתחבר שוב.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>כניסה נכשלה. אנא נסה שוב.</target>
+        <target>ההתחברות נכשלה. נא לנסות שוב.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>גישה אסימונים</target>
+        <target>אסימוני גישה</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>בונוס גישה מאפשר ללקוח כמו תסריט או אפליקציה לפעול בשמך ללא שם המשתמש והסיסמה שלך. ניתן לקרוא מידע שאינו רגיש. בין אם זה יכול גם לשנות ולאחזר נתונים רגישים כמו התוכן של המסמכים נבחרים כאשר הוא נוצר ולא ניתן לשנות לאחר מכן. זה לא יכול להיכנס, לשנות את החשבון שלך או לנהל אסימוני גישה.</target>
+        <target>אסימון גישה מאפשר ללקוח, כמו סקריפט או אפליקציה, לפעול בשמך ללא שם המשתמש והסיסמה שלך. הוא יכול לקרוא נתונים שאינם רגישים. האם הוא יכול גם לשנות נתונים רגישים, כמו תוכן של מסמכים, ולאחזר אותם נקבע בעת יצירתו ולא ניתן לשנות זאת לאחר מכן. הוא אינו יכול להתחבר, לשנות את החשבון שלך או לנהל אסימוני גישה.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>שם השם</target>
+        <target>שם</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>ניתן לשחזר נתונים רגישים</target>
+        <target>מותר לאחזר נתונים רגישים</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>יצירת גישה</target>
+        <target>יצירת אסימון גישה</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>העתק את הסימון החדש עכשיו. זה לא מוצג שוב. שימו לב גם ל-id שלה, הרשימה למטה מזהה את הסימון רק על ידי ה-id שלו.</target>
+        <target>יש להעתיק את אסימון הגישה החדש עכשיו. הוא לא יוצג שוב. כדאי לרשום גם את המזהה שלו, כי הרשימה שלמטה מזהה את האסימון לפי המזהה בלבד.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>מזהה</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>גישה token</target>
+        <target>אסימון גישה</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>עדיין לא יצרת אסימונים גישה.</target>
+        <target>עדיין לא יצרת אסימון גישה.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>שם השם</target>
+        <target>שם</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>מזהה</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>תוקף עד</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>אף פעם לא לעולם לא לעולם לא לעולם לא לעולם</target>
+        <target>ללא הגבלה</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>ניתן לשחזר נתונים רגישים</target>
+        <target>מותר לאחזר נתונים רגישים</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>המונחים:</target>
+        <target>מחיקת אסימון גישה</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>מחיקה</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>רוצים למחוק את הפריט הזה?</target>
+        <target>האם למחוק את הפריט הזה?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>מסמך(s)</target>
+        <target>מסמכים</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -461,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>Metadata</target>
+        <target>מטא-נתונים</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>אין שדות מטא-נתונים מותאמים אישית מוגדרים לאחסון של מסמך זה.</target>
+        <target>לא הוגדרו שדות מטא-נתונים מותאמים אישית עבור מיקום האחסון של המסמך הזה.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>לא להגדיר</target>
+        <target>לא הוגדר</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>לא ניתן לשנות את metadata של מסמך זה.</target>
+        <target>לא ניתן היה לשנות את המטא-נתונים של המסמך הזה.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>תצוגה מקדימה</target>
+        <target>תצוגה מקדימה גדולה</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>מחדש</target>
+        <target>שמירה</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>כל עוד התאריך שלפניו אין למחוק את המסמך בעתיד, לא ניתן למחוק את המסמך. כאשר התאריך שבו יש למחוק אותו, הוא נמחק באופן אוטומטי.</target>
+        <target>כל עוד התאריך שלפניו אסור למחוק את המסמך עדיין לא הגיע, לא ניתן למחוק את המסמך. כשמגיע התאריך שאחריו חובה למחוק אותו, המסמך נמחק אוטומטית.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>צריך למחוק לאחר</target>
+        <target>חובה למחוק אחרי</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>שמירה</target>
+        <target>שמירת מדיניות השמירה</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>לא ניתן לשנות את שמירת המסמך.</target>
+        <target>לא ניתן היה לשנות את מדיניות השמירה של המסמך הזה.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>מזהה</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>ביקורת</target>
+        <target>תצוגה מקדימה</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>נוצר</target>
+        <target>נוצר ב</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>אחרוןעריכה</target>
+        <target>נערך לאחרונה</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>טרם הוגשו תגים למסמך זה.</target>
+        <target>עדיין לא שויכו תגיות למסמך הזה.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>להסיר תג מנייר</target>
+        <target>הסרת התגית מהמסמך</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -668,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>תג קיים</target>
+        <target>תגית קיימת</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>תגית:</target>
+        <target>שיוך תגית</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -686,7 +686,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>תג חדש</target>
+        <target>תגית חדשה</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>ליצור ולהקצות</target>
+        <target>יצירה ושיוך</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>לא ניתן לשנות את התגים של מסמך זה.</target>
+        <target>לא ניתן היה לשנות את התגיות של המסמך הזה.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>מסמכים אחרונים</target>
+        <target>המסמכים האחרונים</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>מסמך Upload</target>
+        <target>העלאת מסמך</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Edit מכולה</target>
+        <target>עריכת תיקייה</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -776,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>ביטול</target>
       </segment>
     </unit>
     <unit id="save">
@@ -785,7 +785,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>להציל</target>
+        <target>שמירה</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -794,7 +794,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>הוסף תיקיה</target>
+        <target>הוספת תיקייה</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -804,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Editעריכה</target>
+        <target>עריכה</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -814,7 +814,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>מחיקה</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -823,7 +823,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Edit Document</target>
+        <target>עריכת מסמך</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -841,7 +841,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>View Document</target>
+        <target>צפייה במסמך</target>
       </segment>
     </unit>
     <unit id="download">
@@ -850,7 +850,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>הורד Download</target>
+        <target>הורדה</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -868,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>שדות metadata-fields</target>
+        <target>שדות מטא-נתונים מותאמים אישית</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -877,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>אין שדות מטא-נתונים מותאמים אישית מוגדרים לאחסון זה עדיין.</target>
+        <target>עדיין לא הוגדרו שדות מטא-נתונים מותאמים אישית עבור מיקום האחסון הזה.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -886,7 +886,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>שם שדה</target>
+        <target>שם השדה</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -895,7 +895,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>להציל את השם</target>
+        <target>שמירת השם</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -913,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>שם מקור: metadata-field</target>
+        <target>שינוי שם של שדה מטא-נתונים</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -922,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>הסרת metadata-field</target>
+        <target>הסרת שדה מטא-נתונים</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -949,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>כן / לא</target>
+        <target>כן/לא</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -967,7 +967,7 @@
       </notes>
       <segment state="translated">
         <source>Date and time</source>
-        <target>תאריך וזמן</target>
+        <target>תאריך ושעה</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -976,7 +976,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>הוסף שדה</target>
+        <target>הוספת שדה</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -985,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>רק מתווך של מיקום האחסון עשוי לשנות את שדות המטא-נתונים שלו.</target>
+        <target>רק מנהל של מיקום האחסון רשאי לשנות את שדות המטא-נתונים שלו.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1022,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>עדיין אין תגים.</target>
+        <target>עדיין אין תגיות.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1031,7 +1031,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>שם השם</target>
+        <target>שם</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1050,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Save תג</target>
+        <target>שמירת התגית</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1068,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>העולם הגלובלי</target>
+        <target>גלובלית</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1077,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>משלה</target>
+        <target>אישית</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1086,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>שינוי תג</target>
+        <target>שינוי תגית</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1095,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>תג Delete</target>
+        <target>מחיקת תגית</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>תג חדש</target>
+        <target>תגית חדשה</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1113,7 +1113,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>יצירת תג</target>
+        <target>יצירת תגית</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1122,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>לא ניתן לשנות את התג.</target>
+        <target>לא ניתן היה לשנות את התגית.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1131,7 +1131,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>User-menu:</target>
+        <target>תפריט משתמש:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1140,7 +1140,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>מסמכים שיש לך גישה</target>
+        <target>מסמכים שיש לך גישה אליהם</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1149,7 +1149,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>אחסון אתרים שיש לך גישה</target>
+        <target>מיקומי אחסון שיש לך גישה אליהם</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1158,7 +1158,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>אחסון אתרים שבבעלותך</target>
+        <target>מיקומי אחסון שבבעלותך</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>התנתקות</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>לא התחלה</target>
+        <target>לא הוגדר</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>לא להגדיר. Default:</target>
+        <target>לא הוגדר. ברירת מחדל:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>ערכת הצבעים</target>
+        <target>ערכת צבעים</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>מערכת</target>
+        <target>לפי המערכת</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1232,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>פורמט זמן</target>
+        <target>תבנית שעה</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1250,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>אמריקה</target>
+        <target>אמריקאית</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1259,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>אירופה</target>
+        <target>אירופית</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1269,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>התקנת תיקיות למסמכים חדשים</target>
+        <target>תיקיית ברירת מחדל למסמכים חדשים</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1278,7 +1278,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>אף אחד לא</target>
+        <target>ללא</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>מסמך meta-data:</target>
+        <target>מטא-נתוני המסמך:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>ייבוא-date:</target>
+        <target>תאריך ייבוא:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>גרסה עדכנית:</target>
+        <target>תאריך הגרסה:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1368,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>סיכום AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>יצירת AI-summary</target>
+        <target>יצירת סיכום AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>יצירת AI-summary..</target>
+        <target>יוצר סיכום AI…</target>
       </segment>
     </unit>
   </file>

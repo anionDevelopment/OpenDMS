@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>Yönetici menüsü:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin dashboard</target>
+        <target>Yönetici panosu</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Self-registration etkinleştirilir</target>
+        <target>Kendi kendine kayıt etkin</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Mevcut olduğunda Gravatar'dan kullanıcıların profil fotoğraflarını kullanın</target>
+        <target>Mevcut olduğunda kullanıcıların profil fotoğraflarını Gravatar'dan kullan</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Otomatik olarak bir belge eklendiğinde veya değiştirildiği zaman bir AI-summary yaratır</target>
+        <target>Bir belge eklendiğinde veya değiştirildiğinde otomatik olarak yapay zeka özeti oluştur</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>kullanıcı çalışır!</target>
+        <target>kullanıcı çalışıyor!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Her kullanıcı listelenir. Bir kontrol kutusu, kullanıcının bu grubun bir üyesi olduğu anlamına gelir.</target>
+        <target>Tüm kullanıcılar listelenir. İşaretli bir kutu, kullanıcının o grubun üyesi olduğu anlamına gelir.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Ad</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -98,7 +98,7 @@
       </notes>
       <segment state="translated">
         <source>Groups</source>
-        <target>Grup Grup Grupları</target>
+        <target>Gruplar</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Bu eylem için özgün olmalısınız.</target>
+        <target>Bu eylem için kimliğinizi doğrulamış olmanız gerekir.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Bu eylem için yetkili değilsiniz.</target>
+        <target>Bu eylem için yetkiniz yok.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Site bulunamadı</target>
+        <target>Sayfa bulunamadı</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Username</target>
+        <target>Kullanıcı adı</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -152,7 +152,7 @@
       </notes>
       <segment state="translated">
         <source>Password</source>
-        <target>Şifre</target>
+        <target>Parola</target>
       </segment>
     </unit>
     <unit id="login_button">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Login</target>
+        <target>Giriş yap</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Giriş ile</target>
+        <target>Şununla giriş yap</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Seçilmiş sağlayıcı ile giriş</target>
+        <target>Seçilen sağlayıcıyla giriş yap</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Giriş yapın, lütfen bekleyin...</target>
+        <target>Giriş tamamlanıyor, lütfen bekleyin...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Eksik OIDC arama parametreleri.</target>
+        <target>OIDC geri çağırma parametreleri eksik.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Invalid OIDC durumu. Lütfen tekrar giriş yapmaya çalışın.</target>
+        <target>Geçersiz OIDC durumu. Lütfen tekrar giriş yapmayı deneyin.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Erişim jetonları</target>
+        <target>Erişim belirteçleri</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Bir erişim token, kullanıcı adınız ve şifreniz olmadan adınıza bir senaryo veya uygulama eylemi gibi bir müşteri sağlar. Hassas olmayan verileri okuyabilirsiniz. Oluşturulduğunda dokümanların içeriği gibi hassas verileri de değiştirebilir ve alabilir ve daha sonra değiştirilemez. Giriş yapamaz, hesabınızı değiştirebilir veya erişim jetonlarını yönetebilir.</target>
+        <target>Erişim belirteci, bir betik veya uygulama gibi bir istemcinin kullanıcı adınız ve parolanız olmadan sizin adınıza işlem yapmasını sağlar. Hassas olmayan verileri okuyabilir. Belgelerin içeriği gibi hassas verileri değiştirip alıp alamayacağı oluşturulurken seçilir ve sonradan değiştirilemez. Oturum açamaz, hesabınızı değiştiremez veya erişim belirteçlerini yönetemez.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Ad</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Geçerli olana kadar</target>
+        <target>Geçerlilik sonu</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Değiştirilmesine İzin Verilir</target>
+        <target>Değiştirme izni var</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Hassas verileri almak için izin verin</target>
+        <target>Hassas verileri alma izni var</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Genrate access token</target>
+        <target>Erişim belirteci oluştur</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Şimdi yeni erişimi kopyalayın. Tekrar gösterilmez. Boşluklarını da not edin, aşağıdaki liste sadece boşluğa işaret eder.</target>
+        <target>Yeni erişim belirtecini şimdi kopyalayın. Tekrar gösterilmeyecektir. Kimliğini (Id) de not edin; aşağıdaki liste belirteci yalnızca kimliğiyle tanımlar.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Kimlik</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Erişim token</target>
+        <target>Erişim belirteci</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Henüz erişim yaratmadınız.</target>
+        <target>Henüz bir erişim belirteci oluşturmadınız.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Ad</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Kimlik</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Expires</target>
+        <target>Bitiş</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -350,7 +350,7 @@
       </notes>
       <segment state="translated">
         <source>Never</source>
-        <target>Never</target>
+        <target>Asla</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtomodify">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Değiştirilmesine İzin Verilir</target>
+        <target>Değiştirme izni var</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Hayır hayır hayır</target>
+        <target>Hayır</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Hassas verileri almak için izin verin</target>
+        <target>Hassas verileri alma izni var</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Seçenekleri</target>
+        <target>Seçenekler</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Delete access token</target>
+        <target>Erişim belirtecini sil</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>Sil</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Bu öğeyi silmek ister misiniz?</target>
+        <target>Bu öğeyi silmek istiyor musunuz?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Hayır hayır hayır</target>
+        <target>Hayır</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>(s)</target>
+        <target>belge</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -461,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>Metadata</target>
+        <target>Üst veriler</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Bu belgenin depolama yeri için özel metadata-fields tanımlanmamıştır.</target>
+        <target>Bu belgenin depolama konumu için özel üst veri alanı tanımlanmamış.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Not set Not set</target>
+        <target>Ayarlanmamış</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Hayır hayır hayır</target>
+        <target>Hayır</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Bu belgenin metadatası değiştirilemezdi.</target>
+        <target>Bu belgenin üst verileri değiştirilemedi.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Retention</target>
+        <target>Saklama</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Belgenin silinmemesi gereken tarihten uzun süre gelecekte belge silinemez. Unutulması gereken tarihten sonra, otomatik olarak silinir.</target>
+        <target>Belgenin silinmemesi gereken tarih henüz gelmediği sürece belge silinemez. Belgenin silinmesi gereken tarihe ulaşıldığında belge otomatik olarak silinir.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Daha önce silinmemelidir</target>
+        <target>Bu tarihten önce silinemez</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Daha sonra silinmelidir</target>
+        <target>Bu tarihten sonra silinmelidir</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Kurtarın</target>
+        <target>Saklamayı kaydet</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Bu belgenin tutulması değişmedi.</target>
+        <target>Bu belgenin saklama ayarı değiştirilemedi.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Kimlik</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Öfke</target>
+        <target>Önizleme</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -605,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Başlık:</target>
+        <target>Başlık</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Oluşturulduğunda</target>
+        <target>Oluşturulma</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Son editör</target>
+        <target>Son düzenleme</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Seçenekleri</target>
+        <target>Seçenekler</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Henüz bu belgeye hiçbir etiket atanmıyor.</target>
+        <target>Bu belgeye henüz etiket atanmamış.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Belgeden etiket alın</target>
+        <target>Etiketi belgeden kaldır</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Assign tag</target>
+        <target>Etiketi ata</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -695,7 +695,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Renkli Renk</target>
+        <target>Renk</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -704,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Create and define</target>
+        <target>Oluştur ve ata</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Bu belgenin etiketleri değiştirilemezdi.</target>
+        <target>Bu belgenin etiketleri değiştirilemedi.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Download belgesi</target>
+        <target>Belge yükle</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -749,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Arama</target>
+        <target>Ara</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Edit konteyner</target>
+        <target>Kapsayıcıyı düzenle</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -767,7 +767,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Başlık:</target>
+        <target>Başlık</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>Vazgeç</target>
       </segment>
     </unit>
     <unit id="save">
@@ -796,7 +796,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Ekle klasörü ekle</target>
+        <target>Klasör ekle</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -806,7 +806,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Edit</target>
+        <target>Düzenle</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -816,7 +816,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>Sil</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Edit belgesi</target>
+        <target>Belgeyi düzenle</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -834,7 +834,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Başlık:</target>
+        <target>Başlık</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -843,7 +843,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>View document</target>
+        <target>Belgeyi görüntüle</target>
       </segment>
     </unit>
     <unit id="download">
@@ -852,7 +852,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Download</target>
+        <target>İndir</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -861,7 +861,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Add storage location</target>
+        <target>Depolama konumu ekle</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -870,7 +870,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Özel metadata-fields</target>
+        <target>Özel üst veri alanları</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Henüz bu depolama yeri için özel metadata-fields tanımlanmamıştır.</target>
+        <target>Bu depolama konumu için henüz özel üst veri alanı tanımlanmamış.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -888,7 +888,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Field-name</target>
+        <target>Alan adı</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -897,7 +897,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>Save name</target>
+        <target>Adı kaydet</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -906,7 +906,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>İptal</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -915,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Rename metadata-field</target>
+        <target>Üst veri alanını yeniden adlandır</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -924,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Metadata-field</target>
+        <target>Üst veri alanını kaldır</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -933,7 +933,7 @@
       </notes>
       <segment state="translated">
         <source>Type</source>
-        <target>Tipi</target>
+        <target>Tür</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
@@ -942,7 +942,7 @@
       </notes>
       <segment state="translated">
         <source>Text</source>
-        <target>Text</target>
+        <target>Metin</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
@@ -951,7 +951,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Evet / Hayır</target>
+        <target>Evet/Hayır</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -960,7 +960,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Sayı Numarası Sayı Numarası</target>
+        <target>Sayı</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -969,7 +969,7 @@
       </notes>
       <segment state="translated">
         <source>Date and time</source>
-        <target>Tarih ve Zaman</target>
+        <target>Tarih ve saat</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -978,7 +978,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Ek alan ekleyin</target>
+        <target>Alan ekle</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Sadece depolama alanı moderatörü metadata-fields değiştirebilir.</target>
+        <target>Üst veri alanlarını yalnızca depolama konumunun moderatörü değiştirebilir.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1006,7 +1006,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Arama</target>
+        <target>Ara</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -1033,7 +1033,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Name</target>
+        <target>Ad</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1043,7 +1043,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Renkli Renk</target>
+        <target>Renk</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -1052,7 +1052,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Kaydet etiketi</target>
+        <target>Etiketi kaydet</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1061,7 +1061,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel</target>
+        <target>İptal</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1070,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>küresel</target>
+        <target>genel</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1079,7 +1079,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>kendi kendi kendine kendi kendine kendi kendine kendi</target>
+        <target>kendi</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1088,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Change tag</target>
+        <target>Etiketi değiştir</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1097,7 +1097,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Delete etiketi</target>
+        <target>Etiketi sil</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1115,7 +1115,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Create tag</target>
+        <target>Etiket oluştur</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Etiket değiştirilemezdi.</target>
+        <target>Etiket değiştirilemedi.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1133,7 +1133,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>User-menu:</target>
+        <target>Kullanıcı menüsü:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1142,7 +1142,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>İhtiyacınız olan Belgeler</target>
+        <target>Erişiminiz olan belgeler</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1151,7 +1151,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Depolama yerlerine erişiminiz var</target>
+        <target>Erişiminiz olan depolama konumları</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1160,7 +1160,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Kendi kendine ait depolama yerleri</target>
+        <target>Sahibi olduğunuz depolama konumları</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1179,7 +1179,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>Çıkış yap</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>ayarlanmamış</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Set değil. Varsayılan:</target>
+        <target>Ayarlanmamış. Varsayılan:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1215,7 +1215,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Sistem Sistem Sistemi</target>
+        <target>Sistem</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1224,7 +1224,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>Dil Dili</target>
+        <target>Dil</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1234,7 +1234,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Zaman formatı</target>
+        <target>Saat biçimi</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1252,7 +1252,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Amerikan Amerikalı</target>
+        <target>Amerikan</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Hiçbir şey yok</target>
+        <target>Hiçbiri</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1289,7 +1289,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Doküman meta-data:</target>
+        <target>Belge üst verileri:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1307,7 +1307,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>ID:</target>
+        <target>Kimlik:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1316,7 +1316,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Teknik Kimlik:</target>
+        <target>Teknik kimlik:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1334,7 +1334,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Orijinal dosya adı:</target>
+        <target>Özgün dosya adı:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1343,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>İthalat tarihi:</target>
+        <target>İçe aktarma tarihi:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1352,7 +1352,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>Versiyon:</target>
+        <target>Sürüm:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1361,7 +1361,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Version-date:</target>
+        <target>Sürüm tarihi:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1370,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>Yapay zeka özeti:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1379,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Genrate AI-summary</target>
+        <target>Yapay zeka özeti oluştur</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>AI-summary'yi Gening..</target>
+        <target>Yapay zeka özeti oluşturuluyor…</target>
       </segment>
     </unit>
   </file>

@@ -54,4 +54,19 @@ async function openPageInReproducibleState(page: Page, route: string): Promise<v
      * whole page, which would look like a regression of the user-interface.
      */
     await page.waitForFunction((font: string) => document.fonts.check(font), requiredFont);
+    await growViewportToContent(page);
+}
+
+/*
+ * The footer sticks to the bottom of the viewport. A full-page-screenshot is composed of the area which is
+ * scrolled out as well, but the footer is rendered at the bottom of the original viewport, i.e. in the middle of
+ * a long page. Giving the viewport the height of the whole page puts the footer at the end of the page, where
+ * it is located after scrolling down completely.
+ */
+async function growViewportToContent(page: Page): Promise<void> {
+    const contentHeight: number = await page.evaluate(() => document.documentElement.scrollHeight);
+    const viewport = page.viewportSize();
+    if (viewport !== null && contentHeight > viewport.height) {
+        await page.setViewportSize({ width: viewport.width, height: contentHeight });
+    }
 }

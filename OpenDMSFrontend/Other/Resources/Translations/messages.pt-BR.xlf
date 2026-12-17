@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>configurações</target>
+        <target>Configurações</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Login</target>
+        <target>Entrar</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -222,7 +222,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access tokens</source>
         <target>Tokens de acesso</target>
       </segment>
@@ -231,16 +231,16 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Um token de acesso permite que um cliente como um script ou um aplicativo atue em seu nome sem seu nome de usuário e sua senha. Pode ler dados que não são sensíveis. Se ele também pode modificar e recuperar dados sensíveis como o conteúdo de documentos é escolhido quando ele é gerado e não pode ser alterado depois. Ele não pode fazer login, alterar sua conta ou gerenciar tokens de acesso.</target>
+        <target>Um token de acesso permite que um cliente, como um script ou um aplicativo, atue em seu nome sem seu nome de usuário e sua senha. Ele pode ler dados que não são sensíveis. Se ele também pode modificar e recuperar dados sensíveis, como o conteúdo de documentos, é definido quando ele é gerado e não pode ser alterado depois. Ele não pode fazer login, alterar sua conta nem gerenciar tokens de acesso.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
         <target>Nome</target>
       </segment>
@@ -249,7 +249,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Valid until</source>
         <target>Válido até</target>
       </segment>
@@ -258,7 +258,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
         <target>Permitido modificar</target>
       </segment>
@@ -267,7 +267,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
         <target>Permitido recuperar dados sensíveis</target>
       </segment>
@@ -276,25 +276,25 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Generate access token</source>
-        <target>Gerar o token de acesso</target>
+        <target>Gerar token de acesso</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copie o novo token de acesso agora. Não é mostrado novamente. Observe também seu id, a lista abaixo identifica o token apenas pelo seu id.</target>
+        <target>Copie o novo token de acesso agora. Ele não será exibido novamente. Anote também o ID dele; a lista abaixo identifica o token apenas pelo ID.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
         <target>ID</target>
       </segment>
@@ -303,7 +303,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Access token</source>
         <target>Token de acesso</target>
       </segment>
@@ -312,7 +312,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>You have not generated an access token yet.</source>
         <target>Você ainda não gerou um token de acesso.</target>
       </segment>
@@ -321,7 +321,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Name</source>
         <target>Nome</target>
       </segment>
@@ -330,7 +330,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Id</source>
         <target>ID</target>
       </segment>
@@ -339,16 +339,16 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Expires</source>
-        <target>Validade</target>
+        <target>Expira em</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Never</source>
         <target>Nunca</target>
       </segment>
@@ -357,7 +357,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to modify</source>
         <target>Permitido modificar</target>
       </segment>
@@ -367,7 +367,7 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Yes</source>
         <target>Sim</target>
       </segment>
@@ -377,7 +377,7 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>No</source>
         <target>Não</target>
       </segment>
@@ -386,7 +386,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
         <target>Permitido recuperar dados sensíveis</target>
       </segment>
@@ -395,7 +395,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Options</source>
         <target>Opções</target>
       </segment>
@@ -405,9 +405,9 @@
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Delete access token</source>
-        <target>Apagar o token de acesso</target>
+        <target>Excluir token de acesso</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Editar contêiner</target>
+        <target>Editar pasta</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abortar</target>
+        <target>Cancelar</target>
       </segment>
     </unit>
     <unit id="save">
@@ -1070,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>global</target>
+        <target>globais</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1079,7 +1079,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>próprio</target>
+        <target>próprias</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1186,18 +1186,18 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>unset</source>
-        <target>desactivado</target>
+        <target>não definido</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
       <notes>
         <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Não está pronto. Predefinição:</target>
+        <target>Não definido. Padrão:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1213,7 +1213,7 @@
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
       </notes>
-      <segment state="initial" subState="sc:fallback">
+      <segment state="translated">
         <source>System</source>
         <target>Sistema</target>
       </segment>

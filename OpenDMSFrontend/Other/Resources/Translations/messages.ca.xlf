@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Menú d' administració:</target>
+        <target>Menú d'administració:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Tauler d' administració</target>
+        <target>Tauler d'administració</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>L' autoreforçació està habilitada</target>
+        <target>El registre propi està activat</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Usa les imatges de perfil dels usuaris de Gravatar quan estiguin disponibles</target>
+        <target>Utilitza les imatges de perfil dels usuaris de Gravatar quan estiguin disponibles</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>arranjament</target>
+        <target>configuració</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Genera automàticament un marc d' IA quan s' afegeix un document o canvia</target>
+        <target>Genera automàticament un resum amb IA cada vegada que s'afegeix o es canvia un document</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>l' usuari funciona!</target>
+        <target>L'usuari funciona!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Tots els usuaris estan llistats. Una caixa marcada vol dir que l' usuari és membre d' aquest grup.</target>
+        <target>Es llisten tots els usuaris. Una casella marcada vol dir que l'usuari és membre d'aquest grup.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Heu d' autenticar- vos per aquesta acció.</target>
+        <target>Heu d'estar autenticat per a aquesta acció.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>No esteu autoritzat per aquesta acció.</target>
+        <target>No teniu autorització per a aquesta acció.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>No s' ha trobat el lloc</target>
+        <target>No s'ha trobat el lloc</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Nom d' usuari</target>
+        <target>Nom d'usuari</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Exemple: Johndoe</target>
+        <target>Exemple: joan.garcia</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Entrada</target>
+        <target>Inicia la sessió</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Connexió amb</target>
+        <target>Inicia la sessió amb</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Entrada amb proveïdor seleccionat</target>
+        <target>Inicia la sessió amb el proveïdor seleccionat</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>S' està composant la sessió, espereu...</target>
+        <target>S'està completant l'inici de sessió, espereu…</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Falta paràmetres de crida OIDC.</target>
+        <target>Falten paràmetres de la crida de retorn d'OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Estat d' OIDC no vàlid. Si us plau, torneu- ho a provar.</target>
+        <target>Estat d'OIDC no vàlid. Torneu a iniciar la sessió.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>L' accés ha fallat. Torneu-ho a provar.</target>
+        <target>L'inici de sessió ha fallat. Torneu-ho a provar.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Access fitxes</target>
+        <target>Tokens d'accés</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Un testimoni d' accés permet a un client com un script o una aplicació que actuï en nom vostre sense el vostre nom d' usuari i la vostra contrasenya. Pot llegir dades que no són sensibles. Si també pot modificar i recuperar dades sensibles com el contingut dels documents es selecciona quan es genera i no es pot canviar després. No pot accedir, canviar el teu compte o gestionar fitxes d'accés.</target>
+        <target>Un token d'accés permet que un client, com un script o una aplicació, actuï en nom vostre sense el vostre nom d'usuari i contrasenya. Pot llegir dades que no són sensibles. Si també pot modificar i obtenir dades sensibles, com el contingut dels documents, es decideix en generar-lo i no es pot canviar després. No pot iniciar la sessió, canviar el vostre compte ni gestionar tokens d'accés.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Vàlid fins</target>
+        <target>Vàlid fins a</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Permet modificar</target>
+        <target>Pot modificar</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Es permet recuperar dades sensibles</target>
+        <target>Pot obtenir dades sensibles</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Genera un testimoni d' accés</target>
+        <target>Genera un token d'accés</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Copia ara el nou testimoni d' accés. No es torna a mostrar. Tingueu en compte el seu identificador també, la llista de sota identifica el testimoni només per la seva identificació.</target>
+        <target>Copieu ara el nou token d'accés. No es tornarà a mostrar. Anoteu també el seu identificador: la llista de sota identifica el token només pel seu identificador.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Identificador</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Testimoni d' accés</target>
+        <target>Token d'accés</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Encara no heu generat cap testimoni d' accés.</target>
+        <target>Encara no heu generat cap token d'accés.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Identificador</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Permet modificar</target>
+        <target>Pot modificar</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Es permet recuperar dades sensibles</target>
+        <target>Pot obtenir dades sensibles</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Esborra el testimoni d' accés</target>
+        <target>Elimina el token d'accés</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Esborra</target>
+        <target>Elimina</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>No s' han definit camps personalitzats de metadades per a la magatzem d' aquest document.</target>
+        <target>No hi ha camps de metadades personalitzats definits per a la ubicació d'emmagatzematge d'aquest document.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>No establert</target>
+        <target>Sense definir</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>No s' han pogut canviar les metadades d' aquest document.</target>
+        <target>No s'han pogut canviar les metadades d'aquest document.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -515,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>vista prèvia</target>
+        <target>previsualització</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>vista prèvia gran</target>
+        <target>previsualització ampliada</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Mentre no s' hagi d' esborrar el document, el document no es pot esborrar. Quan s' hagi d' esborrar la data després del qual s' ha d' esborrar, s' esborra automàticament.</target>
+        <target>Mentre la data abans de la qual no es pot eliminar el document sigui futura, el document no es pot eliminar. Quan s'arriba a la data després de la qual s'ha d'eliminar, s'elimina automàticament.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>No s' ha de esborrar abans</target>
+        <target>No s'ha d'eliminar abans de</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>S' ha d' esborrar després de</target>
+        <target>S'ha d'eliminar després de</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>No s' ha pogut canviar la retenció d' aquest document.</target>
+        <target>No s'ha pogut canviar la retenció d'aquest document.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>Identificador</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Vista prèvia</target>
+        <target>Previsualització</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Creat a</target>
+        <target>Creat el</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Últim cop editat</target>
+        <target>Darrera edició</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Encara no hi ha etiquetes assignades a aquest document.</target>
+        <target>Encara no hi ha cap etiqueta assignada a aquest document.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -660,7 +660,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Elimina etiqueta del document</target>
+        <target>Treu l'etiqueta del document</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -678,7 +678,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Assigna etiqueta</target>
+        <target>Assigna l'etiqueta</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -714,7 +714,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>No s' han pogut canviar les etiquetes d' aquest document.</target>
+        <target>No s'han pogut canviar les etiquetes d'aquest document.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -723,7 +723,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Els últims documents</target>
+        <target>Darrers documents</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -735,7 +735,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Puja el document</target>
+        <target>Puja un document</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -781,7 +781,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Avorta</target>
+        <target>Cancel·la</target>
       </segment>
     </unit>
     <unit id="save">
@@ -801,7 +801,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Afegeix carpeta</target>
+        <target>Afegeix una carpeta</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Esborra</target>
+        <target>Elimina</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -853,7 +853,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>Visualitza el document</target>
+        <target>Mostra el document</target>
       </segment>
     </unit>
     <unit id="download">
@@ -863,7 +863,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Descarrega</target>
+        <target>Baixa</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -873,7 +873,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Afegeix ubicació d' emmagatzematge</target>
+        <target>Afegeix una ubicació d'emmagatzematge</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Camps personalitzats de metadades</target>
+        <target>Camps de metadades personalitzats</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Encara no s' han definit camps de metadades personalitzats per a aquesta caixa d' emmagatzematge.</target>
+        <target>Encara no hi ha camps de metadades personalitzats definits per a aquesta ubicació d'emmagatzematge.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -919,7 +919,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel· la</target>
+        <target>Cancel·la</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Reanomena el camp de metadades</target>
+        <target>Canvia el nom del camp de metadades</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -966,7 +966,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Sí/ No</target>
+        <target>Sí/No</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -975,7 +975,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Número</target>
+        <target>Nombre</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -993,7 +993,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Afegeix camp</target>
+        <target>Afegeix un camp</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Només un modeador de la caixa d' emmagatzematge pot canviar els seus camps de metadades.</target>
+        <target>Només un moderador de la ubicació d'emmagatzematge pot canviar-ne els camps de metadades.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1067,7 +1067,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Desa l' etiqueta</target>
+        <target>Desa l'etiqueta</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1076,7 +1076,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Cancel· la</target>
+        <target>Cancel·la</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>propi</target>
+        <target>pròpia</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Canvia l' etiqueta</target>
+        <target>Canvia l'etiqueta</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1114,7 +1114,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Esborra etiqueta</target>
+        <target>Elimina l'etiqueta</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1132,7 +1132,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Crea etiqueta</target>
+        <target>Crea l'etiqueta</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1141,7 +1141,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>L' etiqueta no s' ha pogut canviar.</target>
+        <target>No s'ha pogut canviar l'etiqueta.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1150,7 +1150,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Menú d' usuari:</target>
+        <target>Menú d'usuari:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1159,7 +1159,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documents que teniu accés a</target>
+        <target>Documents als quals teniu accés</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Ubicació d' emmagatzematge a les que teniu accés</target>
+        <target>Ubicacions d'emmagatzematge a les quals teniu accés</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Ubicació d' emmagatzematge que tingueu</target>
+        <target>Ubicacions d'emmagatzematge de les quals sou propietari</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Surt</target>
+        <target>Tanca la sessió</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>unset</target>
+        <target>sense definir</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>No establert. Omissió:</target>
+        <target>No definit. Valor per defecte:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1222,7 +1222,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Esquema de color</target>
+        <target>Esquema de colors</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1250,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Format d' hora</target>
+        <target>Format d'hora</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1259,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>ISO 8601PAGE SIZE</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Carpeta per omissió pels documents nous</target>
+        <target>Carpeta per defecte per als documents nous</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Meta- data del document:</target>
+        <target>Metadades del document:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Nom de fitxer:</target>
+        <target>Nom del fitxer:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Nom del fitxer original:</target>
+        <target>Nom original del fitxer:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Data d' importació:</target>
+        <target>Data d'importació:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Data de versió:</target>
+        <target>Data de la versió:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>IA-marumy:</target>
+        <target>Resum amb IA:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Genera " AI-marum "</target>
+        <target>Genera un resum amb IA</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>S' està generant AI-mary..</target>
+        <target>S'està generant el resum amb IA…</target>
       </segment>
     </unit>
   </file>

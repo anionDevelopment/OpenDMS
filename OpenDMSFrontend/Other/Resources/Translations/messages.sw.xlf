@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Usimamizi wa:</target>
+        <target>Menyu ya msimamizi:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Usimamizi wa Dashibodi</target>
+        <target>Dashibodi ya msimamizi</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Uwezo wa kujitegemea unawezekana</target>
+        <target>Kujisajili kumewezeshwa</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Tumia picha za wasifu wa watumiaji kutoka Gravatar wakati inapatikana</target>
+        <target>Tumia picha za wasifu za watumiaji kutoka Gravatar zikipatikana</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>mipangilio ya mipangilio</target>
+        <target>mipangilio</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Inazalisha moja kwa moja kila wakati hati inapoongezwa au kubadilishwa</target>
+        <target>Tengeneza muhtasari wa AI kiotomatiki wakati wowote hati inapoongezwa au kubadilishwa</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>kazi ya mtumiaji!</target>
+        <target>mtumiaji anafanya kazi!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Kila mtumiaji anakaribishwa. Sanduku lililokaguliwa linamaanisha kwamba mtumiaji ni mwanachama wa kikundi hicho.</target>
+        <target>Kila mtumiaji ameorodheshwa. Kisanduku kilichotiwa alama kinamaanisha mtumiaji ni mwanachama wa kundi hilo.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Jina la jina</target>
+        <target>Jina</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -98,7 +98,7 @@
       </notes>
       <segment state="translated">
         <source>Groups</source>
-        <target>Vikundi vya</target>
+        <target>Makundi</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Lazima uwe mkweli kwa hatua hii.</target>
+        <target>Lazima uthibitishwe kwa kitendo hiki.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Huna ruhusa ya kuchukua hatua hii.</target>
+        <target>Huna idhini ya kitendo hiki.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Mfano: John</target>
+        <target>Mfano: juma</target>
       </segment>
     </unit>
     <unit id="password">
@@ -152,7 +152,7 @@
       </notes>
       <segment state="translated">
         <source>Password</source>
-        <target>Neno la siri</target>
+        <target>Nenosiri</target>
       </segment>
     </unit>
     <unit id="login_button">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Kuingia kwa Login</target>
+        <target>Ingia</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Ingia kwa kuingia</target>
+        <target>Ingia kwa</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Kujiandikisha, tafadhali subiri ...</target>
+        <target>Inakamilisha kuingia, tafadhali subiri...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Kukosekana kwa vigezo vya wito wa OIDC.</target>
+        <target>Vigezo vya OIDC callback havipo.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Nchi ya OIDC. Tafadhali jaribu kuingia tena.</target>
+        <target>Hali ya OIDC si sahihi. Tafadhali jaribu kuingia tena.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Kwa bahati mbaya alishindwa. Tafadhali jaribu tena.</target>
+        <target>Kuingia kumeshindwa. Tafadhali jaribu tena.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Upatikanaji wa ishara</target>
+        <target>Tokeni za ufikiaji</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Ishara ya ufikiaji inaruhusu mteja kama script au kitendo cha programu kwa niaba yako bila jina la mtumiaji na nenosiri lako. Unaweza kusoma data ambayo si nyeti. Kama inaweza pia kurekebisha na kufufua data nyeti kama maudhui ya nyaraka ni kuchaguliwa wakati ni yanayotokana na haiwezi kubadilishwa baadaye. Haiwezi kuingia, kubadilisha akaunti yako au kusimamia ishara za ufikiaji.</target>
+        <target>Tokeni ya ufikiaji humruhusu mteja kama hati-tekelezi (script) au programu kutenda kwa niaba yako bila jina lako la mtumiaji na nenosiri lako. Inaweza kusoma data isiyo nyeti. Iwapo inaweza pia kubadilisha na kupata data nyeti kama maudhui ya hati huchaguliwa inapotengenezwa na haiwezi kubadilishwa baadaye. Haiwezi kuingia, kubadilisha akaunti yako wala kudhibiti tokeni za ufikiaji.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -242,7 +242,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Jina la jina</target>
+        <target>Jina</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.validuntil">
@@ -251,7 +251,7 @@
       </notes>
       <segment state="translated">
         <source>Valid until</source>
-        <target>Kuwa makini mpaka</target>
+        <target>Halali hadi</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtomodify">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Kuruhusiwa kubadilika</target>
+        <target>Inaruhusiwa kubadilisha</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Kuruhusiwa kurejesha data nyeti</target>
+        <target>Inaruhusiwa kupata data nyeti</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Kuwezesha upatikanaji wa</target>
+        <target>Tengeneza tokeni ya ufikiaji</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Bonyeza kitufe cha Kupata Taarifa Mpya Sasa. Hili halionekani tena. Kumbuka id yake pia, orodha hapa chini inatambua ishara tu kwa ID yake.</target>
+        <target>Nakili tokeni mpya ya ufikiaji sasa. Haitaonyeshwa tena. Andika pia kitambulisho chake, orodha iliyo hapa chini inatambua tokeni kwa kitambulisho chake pekee.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ya</target>
+        <target>Kitambulisho</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Upatikanaji wa ishara</target>
+        <target>Tokeni ya ufikiaji</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Bado haujatoa ishara ya upatikanaji.</target>
+        <target>Bado hujatengeneza tokeni ya ufikiaji.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -323,7 +323,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Jina la jina</target>
+        <target>Jina</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.id">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ya</target>
+        <target>Kitambulisho</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -341,7 +341,7 @@
       </notes>
       <segment state="translated">
         <source>Expires</source>
-        <target>Taarifa za</target>
+        <target>Inaisha</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.never">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Kuruhusiwa kubadilika</target>
+        <target>Inaruhusiwa kubadilisha</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -369,7 +369,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Ya</target>
+        <target>Ndiyo</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.no">
@@ -379,7 +379,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Hakuna cha</target>
+        <target>Hapana</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Kuruhusiwa kurejesha data nyeti</target>
+        <target>Inaruhusiwa kupata data nyeti</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -397,7 +397,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Chaguzi za kuchagua</target>
+        <target>Chaguo</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.delete">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Kufuta upatikanaji wa</target>
+        <target>Futa tokeni ya ufikiaji</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -416,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Kuondoa</target>
+        <target>Futa</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Je, ungependa kuondoa kipengele hiki?</target>
+        <target>Je, ungependa kufuta kipengee hiki?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -434,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Hakuna cha</target>
+        <target>Hapana</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -443,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Ya</target>
+        <target>Ndiyo</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>taarifa (s)</target>
+        <target>hati</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -461,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>Metadatadatadata</target>
+        <target>Metadata</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Hakuna maeneo ya metadata ya desturi hufafanuliwa kwa eneo la uhifadhi wa hati hii.</target>
+        <target>Hakuna sehemu maalum za metadata zilizobainishwa kwa eneo la hifadhi la hati hii.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -479,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Haikuwekwa</target>
+        <target>Haijawekwa</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -488,7 +488,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Ya</target>
+        <target>Ndiyo</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
@@ -497,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Hakuna cha</target>
+        <target>Hapana</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Metadata ya faili hii haiwezi kubadilishwa.</target>
+        <target>Metadata ya hati hii haikuweza kubadilishwa.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -515,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>maoni kwenye preview</target>
+        <target>uhakiki</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -524,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>preview kubwa</target>
+        <target>uhakiki mkubwa</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Kwa mara nyingine</target>
+        <target>Uhifadhi</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Muda mrefu kama tarehe ambayo hati haipaswi kufutwa ni katika siku zijazo, hati haiwezi kufutwa. Wakati tarehe baada ya ambayo ni lazima kufutwa ni kufikiwa, ni kufutwa moja kwa moja.</target>
+        <target>Mradi tarehe ambayo kabla yake hati haipaswi kufutwa bado iko siku zijazo, hati haiwezi kufutwa. Tarehe ambayo baada yake hati lazima ifutwe ikifika, hufutwa kiotomatiki.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Ni lazima kuondolewa baada ya</target>
+        <target>Lazima ifutwe baada ya</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Kuokoa uhifadhi</target>
+        <target>Hifadhi uhifadhi</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Uhifadhi wa hati hii hauwezi kubadilishwa.</target>
+        <target>Uhifadhi wa hati hii haukuweza kubadilishwa.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ya</target>
+        <target>Kitambulisho</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -596,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Preview</target>
+        <target>Uhakiki</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -605,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Kichwa cha jina</target>
+        <target>Kichwa</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Kuundwa kwa</target>
+        <target>Imeundwa tarehe</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -623,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Mwisho wa mwishoEdit</target>
+        <target>Imehaririwa mwisho</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -632,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Chaguzi za kuchagua</target>
+        <target>Chaguo</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -641,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Kuwa</target>
+        <target>Lebo</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Mpaka sasa hakuna nyaraka zozote zilizotolewa kuhusiana na ripoti hiyo.</target>
+        <target>Bado hakuna lebo zilizopewa hati hii.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -660,7 +660,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Ondoa data kutoka kwenye hati</target>
+        <target>Ondoa lebo kwenye hati</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -669,7 +669,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Tarehe ya kuzaliwa</target>
+        <target>Lebo iliyopo</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -678,7 +678,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Tarehe ya kuzaliwa</target>
+        <target>Pa lebo</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -687,7 +687,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Tarehe mpya</target>
+        <target>Lebo mpya</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -696,7 +696,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Rangi ya rangi</target>
+        <target>Rangi</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -705,7 +705,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Kuumba na Kuumba</target>
+        <target>Unda na upe</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -714,7 +714,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Maelezo ya hati hii hayawezi kubadilishwa.</target>
+        <target>Lebo za hati hii hazikuweza kubadilishwa.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -723,7 +723,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Nyaraka za hivi karibuni</target>
+        <target>Hati za hivi karibuni</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -735,7 +735,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Kuongeza nyaraka</target>
+        <target>Pakia hati</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -744,7 +744,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>Nyaraka zote</target>
+        <target>Hati zote</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -753,7 +753,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Utafutaji wa Kutafuta</target>
+        <target>Tafuta</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -762,7 +762,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Badilisha chombo</target>
+        <target>Hariri kontena</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -771,7 +771,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Kichwa cha jina</target>
+        <target>Kichwa</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -781,7 +781,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Ya</target>
+        <target>Sitisha</target>
       </segment>
     </unit>
     <unit id="save">
@@ -791,7 +791,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>Kuokoa kuokoa kuokoa</target>
+        <target>Hifadhi</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -801,7 +801,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Kuongeza folder</target>
+        <target>Ongeza folda</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -813,7 +813,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Edit</target>
+        <target>Hariri</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -825,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Kuondoa</target>
+        <target>Futa</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -834,7 +834,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Nakala ya maandishi</target>
+        <target>Hariri hati</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -843,7 +843,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Kichwa cha jina</target>
+        <target>Kichwa</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -853,7 +853,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>Angalia nyaraka</target>
+        <target>Tazama hati</target>
       </segment>
     </unit>
     <unit id="download">
@@ -863,7 +863,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Download mchezo Download</target>
+        <target>Pakua</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -873,7 +873,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Kuongeza eneo la kuhifadhi</target>
+        <target>Ongeza eneo la hifadhi</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -882,7 +882,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Maeneo ya Metadata</target>
+        <target>Sehemu maalum za metadata</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -891,7 +891,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Hakuna maeneo ya metadata ya desturi yanafafanuliwa kwa eneo hili la kuhifadhi bado.</target>
+        <target>Bado hakuna sehemu maalum za metadata zilizobainishwa kwa eneo hili la hifadhi.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -901,7 +901,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Jina la uwanja</target>
+        <target>Jina la sehemu</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -910,7 +910,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>Jina la kuokoa</target>
+        <target>Hifadhi jina</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -919,7 +919,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Kufuta</target>
+        <target>Ghairi</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -929,7 +929,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Jina la eneo la metadata</target>
+        <target>Badilisha jina la sehemu ya metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -939,7 +939,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Kuhamisha eneo la metadata</target>
+        <target>Ondoa sehemu ya metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -948,7 +948,7 @@
       </notes>
       <segment state="translated">
         <source>Type</source>
-        <target>Aina ya</target>
+        <target>Aina</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
@@ -957,7 +957,7 @@
       </notes>
       <segment state="translated">
         <source>Text</source>
-        <target>Nakala ya maandishi</target>
+        <target>Maandishi</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
@@ -966,7 +966,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Ya</target>
+        <target>Ndiyo/Hapana</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -975,7 +975,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Idadi ya</target>
+        <target>Nambari</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -984,7 +984,7 @@
       </notes>
       <segment state="translated">
         <source>Date and time</source>
-        <target>Tarehe na wakati</target>
+        <target>Tarehe na saa</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -993,7 +993,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Kuongeza uwanja</target>
+        <target>Ongeza sehemu</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -1002,7 +1002,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Tu msimamizi wa eneo la kuhifadhi inaweza kubadilisha maeneo yake ya metadata.</target>
+        <target>Ni msimamizi wa eneo la hifadhi pekee anayeweza kubadilisha sehemu zake za metadata.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1011,7 +1011,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Muda wa Kutafuta</target>
+        <target>Neno la kutafuta</target>
       </segment>
     </unit>
     <unit id="search">
@@ -1021,7 +1021,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Utafutaji wa Kutafuta</target>
+        <target>Tafuta</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -1030,7 +1030,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Kuwa</target>
+        <target>Lebo</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -1039,7 +1039,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Bado hakuna vitambulisho.</target>
+        <target>Bado hakuna lebo.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1048,7 +1048,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Jina la jina</target>
+        <target>Jina</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -1058,7 +1058,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Rangi ya rangi</target>
+        <target>Rangi</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -1067,7 +1067,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Hifadhi ya Hifadhi</target>
+        <target>Hifadhi lebo</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -1076,7 +1076,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Kufuta</target>
+        <target>Ghairi</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -1085,7 +1085,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>kimataifa ya kimataifa</target>
+        <target>ya wote</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1094,7 +1094,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>mwenyewe</target>
+        <target>yangu</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1104,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Mabadiliko ya tabia</target>
+        <target>Badilisha lebo</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1114,7 +1114,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Kuondoa tag</target>
+        <target>Futa lebo</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -1123,7 +1123,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Tarehe mpya</target>
+        <target>Lebo mpya</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -1132,7 +1132,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Kujenga tag</target>
+        <target>Unda lebo</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -1141,7 +1141,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Siku haiwezi kubadilishwa.</target>
+        <target>Lebo haikuweza kubadilishwa.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1150,7 +1150,7 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Mtumiaji:</target>
+        <target>Menyu ya mtumiaji:</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_documents">
@@ -1159,7 +1159,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Nyaraka ambazo unaweza kupata</target>
+        <target>Hati unazoweza kuzifikia</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1168,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Maeneo ya kuhifadhi ambayo unaweza kupata</target>
+        <target>Maeneo ya hifadhi unayoweza kuyafikia</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Maeneo ya hifadhi ambayo wewe mwenyewe</target>
+        <target>Maeneo ya hifadhi unayoyamiliki</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Hello ya</target>
+        <target>Hujambo</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -1195,7 +1195,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Usajili</target>
+        <target>Toka</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>kutokuwa na</target>
+        <target>haijawekwa</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1213,7 +1213,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Haikuwekwa. Hasara:</target>
+        <target>Haijawekwa. Chaguo-msingi:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1222,7 +1222,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Mpango wa rangi</target>
+        <target>Mpangilio wa rangi</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1231,7 +1231,7 @@
       </notes>
       <segment state="translated">
         <source>System</source>
-        <target>Mfumo wa Mfumo</target>
+        <target>Mfumo</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1240,7 +1240,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>Lugha ya lugha</target>
+        <target>Lugha</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -1250,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Muundo wa Muda</target>
+        <target>Muundo wa saa</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1259,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>KODI YA ISO 8601</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1268,7 +1268,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Marekani</target>
+        <target>Kimarekani</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1277,7 +1277,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Ulaya ya Ulaya</target>
+        <target>Kizungu cha Ulaya</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Faili ya default kwa nyaraka mpya</target>
+        <target>Folda chaguo-msingi ya hati mpya</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1296,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Hakuna hata mmoja</target>
+        <target>Hakuna</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1305,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Data ya meta-data:</target>
+        <target>Metadata ya hati:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1314,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>Jina:</target>
+        <target>Kichwa:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1323,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>ID:</target>
+        <target>Kitambulisho:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1332,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>ID ya kiufundi:</target>
+        <target>Kitambulisho cha kiufundi:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1350,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Jina la faili:</target>
+        <target>Jina asili la faili:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1359,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Tarehe ya Usajili:</target>
+        <target>Tarehe ya kuletwa:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1368,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>Tafsiri ya:</target>
+        <target>Toleo:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1377,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Tarehe ya kuzaliwa:</target>
+        <target>Tarehe ya toleo:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Mtumiaji:</target>
+        <target>Muhtasari wa AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1395,7 +1395,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Matumizi ya AI-summary</target>
+        <target>Tengeneza muhtasari wa AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1404,7 +1404,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Kuundwa kwa AI-summary ..</target>
+        <target>Inatengeneza muhtasari wa AI…</target>
       </segment>
     </unit>
   </file>

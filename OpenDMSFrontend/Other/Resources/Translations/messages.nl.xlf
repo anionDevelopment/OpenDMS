@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Beheerdersdashboard</target>
+        <target>Beheerdashboard</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Gebruik de profielfoto's van de gebruikers van Gravatar indien beschikbaar</target>
+        <target>Profielfoto's van gebruikers van Gravatar gebruiken indien beschikbaar</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>instellingen</target>
+        <target>Instellingen</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>gebruikers</target>
+        <target>Gebruikers</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Elke gebruiker wordt vermeld. Een aangevinkt vakje betekent dat de gebruiker lid is van die groep.</target>
+        <target>Alle gebruikers worden weergegeven. Een aangevinkt vakje betekent dat de gebruiker lid is van die groep.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>U moet worden geauthenticeerd voor deze actie.</target>
+        <target>Je moet ingelogd zijn voor deze actie.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>U bent niet bevoegd voor deze actie.</target>
+        <target>Je hebt geen toestemming voor deze actie.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Niet gevonden</target>
+        <target>Pagina niet gevonden</target>
       </segment>
     </unit>
     <unit id="username">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Aanmelden</target>
+        <target>Inloggen</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Aanmelden bij</target>
+        <target>Inloggen met</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Aanmelden bij geselecteerde provider</target>
+        <target>Inloggen met geselecteerde provider</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Aanmelden afronden, even geduld...</target>
+        <target>Inloggen wordt afgerond, even geduld...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Ontbrekende OIDC terugroepparameters.</target>
+        <target>Ontbrekende OIDC-callbackparameters.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -215,7 +215,7 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Aanmelden mislukt. Probeer het nog eens.</target>
+        <target>Inloggen mislukt. Probeer het opnieuw.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Toegangstekens</target>
+        <target>Toegangstokens</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Een access token laat een client zoals een script of een app namens u handelen zonder uw gebruikersnaam en uw wachtwoord. Het kan gegevens lezen die niet gevoelig zijn. Of het ook gevoelige gegevens zoals de inhoud van documenten kan wijzigen en ophalen wordt gekozen wanneer het wordt gegenereerd en daarna niet kan worden gewijzigd. Het kan niet inloggen, uw account wijzigen of toegang tokens beheren.</target>
+        <target>Met een toegangstoken kan een client zoals een script of een app namens jou handelen zonder je gebruikersnaam en wachtwoord. Het kan gegevens lezen die niet gevoelig zijn. Of het ook gevoelige gegevens, zoals de inhoud van documenten, kan wijzigen en ophalen, wordt bij het genereren gekozen en kan daarna niet meer worden gewijzigd. Het kan niet inloggen, je account niet wijzigen en geen toegangstokens beheren.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -260,7 +260,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Toegestaan</target>
+        <target>Mag wijzigen</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
@@ -269,7 +269,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Toegestaan om gevoelige gegevens op te halen</target>
+        <target>Mag gevoelige gegevens ophalen</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generate">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Toegang token genereren</target>
+        <target>Toegangstoken genereren</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Kopieer het nieuwe toegangsteken nu. Het wordt niet meer getoond. Let ook op zijn id, de lijst hieronder identificeert het token alleen door zijn id.</target>
+        <target>Kopieer het nieuwe toegangstoken nu. Het wordt niet opnieuw getoond. Noteer ook de id, want de lijst hieronder identificeert het token alleen aan de hand van de id.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Toegangsteken</target>
+        <target>Toegangstoken</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Je hebt nog geen toegangsteken gegenereerd.</target>
+        <target>Je hebt nog geen toegangstoken gegenereerd.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -359,7 +359,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to modify</source>
-        <target>Toegestaan</target>
+        <target>Mag wijzigen</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.yes">
@@ -388,7 +388,7 @@
       </notes>
       <segment state="translated">
         <source>Allowed to retrieve sensitive data</source>
-        <target>Toegestaan om gevoelige gegevens op te halen</target>
+        <target>Mag gevoelige gegevens ophalen</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.options">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Toegang token verwijderen</target>
+        <target>Toegangstoken verwijderen</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Wilt u dit item verwijderen?</target>
+        <target>Wil je dit item verwijderen?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>document(s)</target>
+        <target>document(en)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Er zijn geen aangepaste metadatavelden gedefinieerd voor de opslaglocatie van dit document.</target>
+        <target>Voor de opslaglocatie van dit document zijn geen aangepaste metadatavelden gedefinieerd.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>De metagegevens van dit document konden niet worden gewijzigd.</target>
+        <target>De metadata van dit document kon niet worden gewijzigd.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -533,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Bewaren</target>
+        <target>Bewaartermijn</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Zolang de datum voor het niet verwijderen van het document in de toekomst is, kan het document niet worden geschrapt. Wanneer de datum waarop het moet worden geschrapt, wordt het automatisch geschrapt.</target>
+        <target>Zolang de datum waarvóór het document niet verwijderd mag worden in de toekomst ligt, kan het document niet worden verwijderd. Wanneer de datum is bereikt waarna het verwijderd moet worden, wordt het automatisch verwijderd.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Moet niet worden verwijderd voor</target>
+        <target>Mag niet worden verwijderd vóór</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Moet verwijderd worden na</target>
+        <target>Moet worden verwijderd na</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Bewaren opslaan</target>
+        <target>Bewaartermijn opslaan</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Het bewaren van dit document kon niet worden gewijzigd.</target>
+        <target>De bewaartermijn van dit document kon niet worden gewijzigd.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -659,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Tag uit document verwijderen</target>
+        <target>Tag van document verwijderen</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Laatste documenten</target>
+        <target>Recente documenten</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -776,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Afbreken</target>
+        <target>Annuleren</target>
       </segment>
     </unit>
     <unit id="save">
@@ -877,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Er zijn nog geen aangepaste metadatavelden gedefinieerd voor deze opslaglocatie.</target>
+        <target>Voor deze opslaglocatie zijn nog geen aangepaste metadatavelden gedefinieerd.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -913,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Metadata-veld hernoemen</target>
+        <target>Metadataveld hernoemen</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -949,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Ja/Neen</target>
+        <target>Ja/Nee</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -958,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Aantal</target>
+        <target>Getal</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -985,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Alleen een moderator van de opslaglocatie mag zijn metagegevensvelden wijzigen.</target>
+        <target>Alleen een moderator van de opslaglocatie mag de metadatavelden ervan wijzigen.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1022,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Er zijn nog geen labels.</target>
+        <target>Er zijn nog geen tags.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -1068,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>wereldwijd</target>
+        <target>globaal</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1122,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Het label kon niet worden gewijzigd.</target>
+        <target>De tag kon niet worden gewijzigd.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1140,7 +1140,7 @@
       </notes>
       <segment state="translated">
         <source>Documents you have access to</source>
-        <target>Documenten waarop u toegang heeft</target>
+        <target>Documenten waartoe je toegang hebt</target>
       </segment>
     </unit>
     <unit id="dashboard_accessible_storage_locations">
@@ -1149,7 +1149,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Opslaglocaties waar u toegang tot heeft</target>
+        <target>Opslaglocaties waartoe je toegang hebt</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1158,7 +1158,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Opslaglocaties die u bezit</target>
+        <target>Opslaglocaties waarvan je eigenaar bent</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1177,7 +1177,7 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Afmelden</target>
+        <target>Uitloggen</target>
       </segment>
     </unit>
     <unit id="user.settings.unset">
@@ -1186,7 +1186,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>uit</target>
+        <target>niet ingesteld</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1204,7 +1204,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Kleurschema</target>
+        <target>Kleurenschema</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1232,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Tijdformaat</target>
+        <target>Tijdnotatie</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1287,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Documentmetagegevens:</target>
+        <target>Documentmetadata:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1341,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Invoerdatum:</target>
+        <target>Importdatum:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1386,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Al-samenvatting aanmaken..</target>
+        <target>AI-samenvatting wordt gegenereerd…</target>
       </segment>
     </unit>
   </file>

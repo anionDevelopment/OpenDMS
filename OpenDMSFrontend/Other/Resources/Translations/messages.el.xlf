@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Διαχειριστής-μενού:</target>
+        <target>Μενού διαχειριστή:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Χρησιμοποιήστε τις εικόνες προφίλ των χρηστών από Gravatar όταν είναι διαθέσιμες</target>
+        <target>Χρήση των εικόνων προφίλ των χρηστών από το Gravatar, όταν είναι διαθέσιμες</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>settings</target>
+        <target>ρυθμίσεις</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Αυτόματη δημιουργία μιας περίληψης AI όταν ένα έγγραφο προστίθεται ή τροποποιείται</target>
+        <target>Αυτόματη δημιουργία περίληψης AI κάθε φορά που προστίθεται ή τροποποιείται ένα έγγραφο</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>ο χρήστης δουλεύει!</target>
+        <target>ο χρήστης λειτουργεί!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Κάθε χρήστης είναι καταχωρημένος. Ένα επιλεγμένο πλαίσιο σημαίνει ότι ο χρήστης είναι μέλος αυτής της ομάδας.</target>
+        <target>Παρατίθενται όλοι οι χρήστες. Ένα επιλεγμένο πλαίσιο σημαίνει ότι ο χρήστης είναι μέλος αυτής της ομάδας.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Πρέπει να πιστοποιηθείς γι' αυτή τη δράση.</target>
+        <target>Πρέπει να έχετε πιστοποιηθεί για αυτή την ενέργεια.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Δεν είσαι εξουσιοδοτημένος γι' αυτή τη δράση.</target>
+        <target>Δεν έχετε εξουσιοδότηση για αυτή την ενέργεια.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Η τοποθεσία δε βρέθηκε</target>
+        <target>Η σελίδα δεν βρέθηκε</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Παράδειγμα: Johndoe</target>
+        <target>Παράδειγμα: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Σύνδεση με επιλεγμένο πάροχο</target>
+        <target>Σύνδεση με τον επιλεγμένο πάροχο</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Λείπουν παράμετροι ανάκτησης OIDC.</target>
+        <target>Λείπουν παράμετροι επανάκλησης OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -224,7 +224,7 @@
       </notes>
       <segment state="translated">
         <source>Access tokens</source>
-        <target>Δοχεία πρόσβασης</target>
+        <target>Διακριτικά πρόσβασης</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.description">
@@ -233,7 +233,7 @@
       </notes>
       <segment state="translated">
         <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
-        <target>Μια πρόσβαση token επιτρέπει σε έναν πελάτη όπως ένα σενάριο ή μια εφαρμογή ενεργεί για λογαριασμό σας χωρίς το όνομα χρήστη και τον κωδικό πρόσβασης σας. Μπορεί να διαβάσει δεδομένα που δεν είναι ευαίσθητα. Αν μπορεί επίσης να τροποποιήσει και να ανακτήσει ευαίσθητα δεδομένα όπως το περιεχόμενο των εγγράφων επιλέγεται όταν δημιουργείται και δεν μπορεί να αλλάξει μετά. Δεν μπορεί να συνδεθεί, να αλλάξει το λογαριασμό σας ή να διαχειριστεί τα σημεία πρόσβασης.</target>
+        <target>Ένα διακριτικό πρόσβασης επιτρέπει σε έναν πελάτη, όπως ένα σενάριο ή μια εφαρμογή, να ενεργεί εκ μέρους σας χωρίς το όνομα χρήστη και τον κωδικό πρόσβασής σας. Μπορεί να διαβάζει δεδομένα που δεν είναι ευαίσθητα. Το αν μπορεί επίσης να τροποποιεί και να ανακτά ευαίσθητα δεδομένα, όπως το περιεχόμενο εγγράφων, επιλέγεται κατά τη δημιουργία του και δεν μπορεί να αλλάξει αργότερα. Δεν μπορεί να συνδεθεί, να αλλάξει τον λογαριασμό σας ή να διαχειριστεί διακριτικά πρόσβασης.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.name">
@@ -278,7 +278,7 @@
       </notes>
       <segment state="translated">
         <source>Generate access token</source>
-        <target>Δημιουργία υποδοχής πρόσβασης</target>
+        <target>Δημιουργία διακριτικού πρόσβασης</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.generated">
@@ -287,7 +287,7 @@
       </notes>
       <segment state="translated">
         <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
-        <target>Ελήφθη το νέο σημείο πρόσβασης τώρα. Δεν φαίνεται ξανά. Σημειώστε επίσης την ταυτότητα του, ο παρακάτω κατάλογος προσδιορίζει το σύμβολο μόνο με την ταυτότητά του.</target>
+        <target>Αντιγράψτε τώρα το νέο διακριτικό πρόσβασης. Δεν θα εμφανιστεί ξανά. Σημειώστε και το αναγνωριστικό του, καθώς η παρακάτω λίστα αναγνωρίζει το διακριτικό μόνο από το αναγνωριστικό.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.id">
@@ -296,7 +296,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ταυτότητα</target>
+        <target>Αναγνωριστικό</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.value">
@@ -305,7 +305,7 @@
       </notes>
       <segment state="translated">
         <source>Access token</source>
-        <target>Ένδειξη πρόσβασης</target>
+        <target>Διακριτικό πρόσβασης</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.none">
@@ -314,7 +314,7 @@
       </notes>
       <segment state="translated">
         <source>You have not generated an access token yet.</source>
-        <target>Δεν έχετε δημιουργήσει ακόμα ένα στοιχείο πρόσβασης.</target>
+        <target>Δεν έχετε δημιουργήσει ακόμα διακριτικό πρόσβασης.</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.name">
@@ -332,7 +332,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ταυτότητα</target>
+        <target>Αναγνωριστικό</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.header.expiredmoment">
@@ -407,7 +407,7 @@
       </notes>
       <segment state="translated">
         <source>Delete access token</source>
-        <target>Διαγραφή υποδοχής πρόσβασης</target>
+        <target>Διαγραφή διακριτικού πρόσβασης</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -425,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Θέλετε να διαγράψετε αυτό το αντικείμενο?</target>
+        <target>Θέλετε να διαγράψετε αυτό το στοιχείο;</target>
       </segment>
     </unit>
     <unit id="no">
@@ -452,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>έγγραφο(-α)</target>
+        <target>έγγραφο(α)</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -470,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Δεν ορίζονται προσαρμοσμένα πεδία μεταδεδομένων για την τοποθεσία αποθήκευσης του παρόντος εγγράφου.</target>
+        <target>Δεν έχουν οριστεί προσαρμοσμένα πεδία μεταδεδομένων για την τοποθεσία αποθήκευσης αυτού του εγγράφου.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -506,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Τα μεταδεδομένα αυτού του εγγράφου δεν μπορούσαν να τροποποιηθούν.</target>
+        <target>Τα μεταδεδομένα αυτού του εγγράφου δεν ήταν δυνατό να αλλάξουν.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -542,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Εφόσον η ημερομηνία πριν από την οποία δεν πρέπει να διαγραφεί το έγγραφο είναι στο μέλλον, το έγγραφο δεν μπορεί να διαγραφεί. Όταν η ημερομηνία μετά την οποία πρέπει να διαγραφεί, διαγράφεται αυτόματα.</target>
+        <target>Όσο η ημερομηνία πριν από την οποία το έγγραφο δεν επιτρέπεται να διαγραφεί βρίσκεται στο μέλλον, το έγγραφο δεν μπορεί να διαγραφεί. Όταν φτάσει η ημερομηνία μετά την οποία πρέπει να διαγραφεί, διαγράφεται αυτόματα.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -551,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Δεν πρέπει να διαγραφεί πριν</target>
+        <target>Δεν επιτρέπεται διαγραφή πριν από</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -560,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Πρέπει να διαγραφεί μετά</target>
+        <target>Πρέπει να διαγραφεί μετά από</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -569,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Αποθήκευση κατακράτησης</target>
+        <target>Αποθήκευση διατήρησης</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -578,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Η διατήρηση αυτού του εγγράφου δεν μπορούσε να αλλάξει.</target>
+        <target>Η διατήρηση αυτού του εγγράφου δεν ήταν δυνατό να αλλάξει.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -587,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Ταυτότητα</target>
+        <target>Αναγνωριστικό</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -614,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Δημιουργία στο</target>
+        <target>Δημιουργήθηκε στις</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -650,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Δεν έχουν αποδοθεί ακόμα ετικέτες σε αυτό το έγγραφο.</target>
+        <target>Δεν έχουν ανατεθεί ακόμα ετικέτες σε αυτό το έγγραφο.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -677,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Ορισμός ετικέτας</target>
+        <target>Ανάθεση ετικέτας</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -713,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Οι ετικέτες αυτού του εγγράφου δεν μπορούσαν να τροποποιηθούν.</target>
+        <target>Οι ετικέτες αυτού του εγγράφου δεν ήταν δυνατό να αλλάξουν.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -722,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Τελευταία έγγραφα</target>
+        <target>Πρόσφατα έγγραφα</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -731,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Αποστολή εγγράφου</target>
+        <target>Μεταφόρτωση εγγράφου</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -758,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Επεξεργασία δοχείου</target>
+        <target>Επεξεργασία φακέλου</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -777,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Εγκατάλειψη</target>
+        <target>Ακύρωση</target>
       </segment>
     </unit>
     <unit id="save">
@@ -879,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Δεν έχουν καθοριστεί προσαρμοσμένα πεδία μεταδεδομένων για αυτή την τοποθεσία αποθήκευσης.</target>
+        <target>Δεν έχουν οριστεί ακόμα προσαρμοσμένα πεδία μεταδεδομένων για αυτή την τοποθεσία αποθήκευσης.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -987,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Μόνο ένας συντονιστής της θέσης αποθήκευσης μπορεί να αλλάξει τα πεδία μεταδεδομένων του.</target>
+        <target>Μόνο ένας συντονιστής της τοποθεσίας αποθήκευσης μπορεί να αλλάξει τα πεδία μεταδεδομένων της.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -1070,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>παγκόσμιο</target>
+        <target>καθολική</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -1079,7 +1079,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>ιδιότητες</target>
+        <target>δική μου</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -1088,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Τροποποίηση ετικέτας</target>
+        <target>Αλλαγή ετικέτας</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -1124,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Η ετικέτα δεν μπορεί να αλλαχθεί.</target>
+        <target>Η ετικέτα δεν ήταν δυνατό να αλλάξει.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -1151,7 +1151,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you have access to</source>
-        <target>Θέσεις αποθήκευσης έχετε πρόσβαση σε</target>
+        <target>Τοποθεσίες αποθήκευσης στις οποίες έχετε πρόσβαση</target>
       </segment>
     </unit>
     <unit id="dashboard_owned_storage_locations">
@@ -1160,7 +1160,7 @@
       </notes>
       <segment state="translated">
         <source>Storage locations you own</source>
-        <target>Θέσεις αποθήκευσης που έχετε</target>
+        <target>Τοποθεσίες αποθήκευσης που σας ανήκουν</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -1188,7 +1188,7 @@
       </notes>
       <segment state="translated">
         <source>unset</source>
-        <target>χωρίς σύνολο</target>
+        <target>μη ορισμένο</target>
       </segment>
     </unit>
     <unit id="user.settings.notset">
@@ -1197,7 +1197,7 @@
       </notes>
       <segment state="translated">
         <source>Not set. Default:</source>
-        <target>Δεν είναι έτοιμο. Προκαθορισμένο:</target>
+        <target>Δεν έχει οριστεί. Προεπιλογή:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -1206,7 +1206,7 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Σχέδιο χρωμάτων</target>
+        <target>Χρωματικό σχήμα</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme.system">
@@ -1252,7 +1252,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Αμερικάνικο</target>
+        <target>Αμερικανική</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1271,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Προκαθορισμένος φάκελος για νέα έγγραφα</target>
+        <target>Προεπιλεγμένος φάκελος για νέα έγγραφα</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1280,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Καμία</target>
+        <target>Κανένας</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1316,7 +1316,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Τεχνική ταυτότητα:</target>
+        <target>Τεχνικό αναγνωριστικό:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1388,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Δημιουργία περίληψης AI..</target>
+        <target>Δημιουργία περίληψης AI…</target>
       </segment>
     </unit>
   </file>

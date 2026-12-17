@@ -15,6 +15,10 @@ using System.Collections.Generic;
 namespace OpenDMSBackend.Core.Configuration
 {
     /// <summary>Holds all code-unit-specific runtime configuration values for the OpenDMS backend.</summary>
+    /// <remarks>
+    /// The type is instantiated by its parameterless constructor (by the configuration-deserializer and by the code which creates the initial configuration)
+    /// and filled afterwards. Therefore the mandatory properties can not be assigned by the constructor and are declared with <c>null!</c>.
+    /// </remarks>
     public class CodeUnitSpecificConfiguration : ISupportRequestLoggingMiddleware, ISupportExceptionManagerMiddleware, ISupportAuthenticationMiddleware, ISupportAuthorizationMiddleware
     {
         public bool RegistrationIsEnabled { get; set; }
@@ -26,24 +30,24 @@ namespace OpenDMSBackend.Core.Configuration
         /// Leave empty to disable OIDC login entirely.
         /// </summary>
         public IList<OIDCProviderEntry> OIDCProviders { get; set; } = new List<OIDCProviderEntry>();
-        public IDatabasePersistenceConfiguration DatabasePersistenceConfiguration { get; set; }
-        public ICommonRoutesInformation CommonRoutesInformation { get; set; }
-        public IMaintenanceRoutesInformation MaintenanceRoutesInformation { get; set; }
-        public IDRequestLoggingConfiguration ConfigurationForDLoggingMiddleware { get; set; }
+        public IDatabasePersistenceConfiguration DatabasePersistenceConfiguration { get; set; } = null!;
+        public ICommonRoutesInformation CommonRoutesInformation { get; set; } = null!;
+        public IMaintenanceRoutesInformation MaintenanceRoutesInformation { get; set; } = null!;
+        public IDRequestLoggingConfiguration ConfigurationForDLoggingMiddleware { get; set; } = null!;
         public IRequestLoggingConfiguration ConfigurationForLoggingMiddleware { get { return this.ConfigurationForDLoggingMiddleware; } }
-        public IAutSRConfiguration AuthorizationConfiguration { get; set; }
+        public IAutSRConfiguration AuthorizationConfiguration { get; set; } = null!;
         public IAuthorizationConfiguration ConfigurationForAuthorizationMiddleware { get { return this.AuthorizationConfiguration; } }
-        public IAuthSConfiguration AuthenticationConfiguration { get; set; }
+        public IAuthSConfiguration AuthenticationConfiguration { get; set; } = null!;
         public IAuthenticationConfiguration ConfigurationForAuthenticationMiddleware { get { return this.AuthenticationConfiguration; } }
-        public IExceptionManagerConfiguration ConfigurationForExceptionManagerMiddleware { get; set; }
-        public IHeaderServiceConfiguration HeaderServiceConfiguration { get; set; }
-        public IGRYLogConfiguration AuditLogConfiguration { get; set; }
-        public IGRYLogConfiguration ManagementSchedulerServiceLogConfiguration { get; set; }
-        public IGRYLogConfiguration MetricsServiceLogConfiguration { get; set; }
-        public ISet<ImportDefinition> ImportDefinitions { get; set; }
-        public ISet<string> DefaultOCRLanguages { get; set; }
-        public string OCRDataServiceAddress { get; set; }
-        public string OCRDataServiceAPIKey { get; set; }
+        public IExceptionManagerConfiguration ConfigurationForExceptionManagerMiddleware { get; set; } = null!;
+        public IHeaderServiceConfiguration HeaderServiceConfiguration { get; set; } = null!;
+        public IGRYLogConfiguration AuditLogConfiguration { get; set; } = null!;
+        public IGRYLogConfiguration ManagementSchedulerServiceLogConfiguration { get; set; } = null!;
+        public IGRYLogConfiguration MetricsServiceLogConfiguration { get; set; } = null!;
+        public ISet<ImportDefinition> ImportDefinitions { get; set; } = null!;
+        public ISet<string> DefaultOCRLanguages { get; set; } = null!;
+        public string OCRDataServiceAddress { get; set; } = null!;
+        public string OCRDataServiceAPIKey { get; set; } = null!;
 
         /// <summary>Base-address of the OpenAI-compatible API-endpoint which is used to generate document-summaries. May be <see langword="null"/> or empty if no summary-service is configured.</summary>
         public string? AISummaryServiceAddress { get; set; }
