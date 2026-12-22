@@ -1,0 +1,24 @@
+/*
+ * The spinner only informs, so it does not block anything: the pointer reaches the elements below it. It is located above
+ * the dialogs of angular-material (z-index 1000), because an action can be triggered in a dialog as well.
+ */
+.request-spinner {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1100;
+  padding: 1rem;
+  border-radius: 50%;
+  background-color: var(--mat-sys-surface-container-high);
+  box-shadow: var(--mat-sys-level3);
+  pointer-events: none;
+  /* A request which is answered quickly does not show the spinner, because it would only flicker. */
+  animation: appear 150ms ease-in 250ms backwards;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}

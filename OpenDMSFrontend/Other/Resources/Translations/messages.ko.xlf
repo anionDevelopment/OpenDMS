@@ -218,6 +218,15 @@
         <target>로그인에 실패했습니다. 다시 시도해 주세요.</target>
       </segment>
     </unit>
+    <unit id="request_spinner_please_wait">
+      <notes>
+        <note category="location">src/app/modules/home-page/request-spinner/request-spinner.component.html:3</note>
+      </notes>
+      <segment state="translated">
+        <source>Please wait</source>
+        <target>오시는 길</target>
+      </segment>
+    </unit>
     <unit id="user.settings.accesstokens.title">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>

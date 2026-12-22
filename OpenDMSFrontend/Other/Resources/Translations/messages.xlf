@@ -194,6 +194,14 @@
         <source>Login failed. Please try again.</source>
       </segment>
     </unit>
+    <unit id="request_spinner_please_wait">
+      <notes>
+        <note category="location">src/app/modules/home-page/request-spinner/request-spinner.component.html:3</note>
+      </notes>
+      <segment>
+        <source>Please wait</source>
+      </segment>
+    </unit>
     <unit id="user.settings.accesstokens.title">
       <notes>
         <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>

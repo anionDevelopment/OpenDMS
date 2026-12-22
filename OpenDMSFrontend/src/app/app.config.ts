@@ -7,6 +7,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { BASE_PATH } from './generated/open-dms-backend/variables';
 import { logInterceptor } from './interceptors/log.interceptor';
+import { pendingRequestsInterceptor } from './interceptors/pending-requests.interceptor';
 import { Settings } from './static/Settings';
 
 export const appConfig: ApplicationConfig = {
@@ -24,6 +25,7 @@ export const appConfig: ApplicationConfig = {
     provideHttpClient(withXhr(), 
       withInterceptors([
         logInterceptor,
+        pendingRequestsInterceptor,
       ]),
     ),
     {
