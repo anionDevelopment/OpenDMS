@@ -23,11 +23,15 @@ p {
   margin-bottom: 1rem;
 }
 
+/* The id and the value of the generated token belong together, so there is no gap between them. The gap below them separates them from the list of all tokens. */
+.generated-access-token {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+}
+
 .generated-access-token-id,
 .generated-access-token-value {
   width: 100%;
 }
 
-.generated-access-token-id {
-  margin-bottom: 1rem;
-}
