@@ -43,7 +43,7 @@ namespace OpenDMSBackend.Core.Services
             this._ExampleDataCreator = exampleDataCreator;
             this._Persistence = persistence;
             this._IdGenerator = idGenerator;
-            this.SetInitializationState(new Uninitialized());
+            this._InitializationState = new Uninitialized();
         }
 
         /// <inheritdoc />

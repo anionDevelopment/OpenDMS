@@ -70,6 +70,36 @@ namespace OpenDMSBackend.Core.Misc
         }
 
         /// <inheritdoc />
+        public string GetScriptAddUserAccessToken()
+        {
+            return this.LoadSQLScript("AddUserAccessToken");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetUserAccessTokensOfUser()
+        {
+            return this.LoadSQLScript("GetUserAccessTokensOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetUserAccessTokenByValueHash()
+        {
+            return this.LoadSQLScript("GetUserAccessTokenByValueHash");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptDeleteUserAccessToken()
+        {
+            return this.LoadSQLScript("DeleteUserAccessToken");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptRemoveThemeOfUser()
+        {
+            return this.LoadSQLScript("RemoveThemeOfUser");
+        }
+
+        /// <inheritdoc />
         public string GetScriptGetTimeFormatOfUser()
         {
             return this.LoadSQLScript("GetTimeFormatOfUser");
@@ -79,6 +109,30 @@ namespace OpenDMSBackend.Core.Misc
         public string GetScriptSetTimeFormatOfUser()
         {
             return this.LoadSQLScript("SetTimeFormatOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptRemoveTimeFormatOfUser()
+        {
+            return this.LoadSQLScript("RemoveTimeFormatOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptGetCultureOfUser()
+        {
+            return this.LoadSQLScript("GetCultureOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptSetCultureOfUser()
+        {
+            return this.LoadSQLScript("SetCultureOfUser");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptRemoveCultureOfUser()
+        {
+            return this.LoadSQLScript("RemoveCultureOfUser");
         }
 
         /// <inheritdoc />

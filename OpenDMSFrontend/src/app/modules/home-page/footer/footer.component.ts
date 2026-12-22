@@ -11,6 +11,6 @@ import { Settings } from '../../../static/Settings';
 export class FooterComponent {
   public footer_text: string;
   constructor() {
-    this.footer_text = `${Settings.getAppName()} v${Settings.getAppVersion()}`
+    this.footer_text = `${Settings.getAppName()} v${Settings.getAppVersion()} (${Settings.getAppCommitId()})`
   }
 }

@@ -1,5 +1,6 @@
 import { environment } from "../../environments/environment";
 import packageInfo from '../../../package.json';
+import { codeunitCommitId } from './CodeunitCommitId';
 
 export class Settings {
     public static getAPIUrl(): string {
@@ -19,5 +20,8 @@ export class Settings {
     }
     public static getAppVersion(): string {
         return packageInfo.version;
+    }
+    public static getAppCommitId(): string {
+        return codeunitCommitId;
     }
 }

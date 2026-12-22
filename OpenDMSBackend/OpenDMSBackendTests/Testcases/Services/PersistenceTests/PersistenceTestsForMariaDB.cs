@@ -141,6 +141,13 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             this.NameOfPersonOfExternalUserIsStoredTrimmedAndLoaded();
         }
 
+        [TestMethod(DisplayName = nameof(UserAccessTokensAreGeneratedCheckedAndDeletedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void UserAccessTokensAreGeneratedCheckedAndDeletedTest()
+        {
+            this.UserAccessTokensAreGeneratedCheckedAndDeleted();
+        }
+
         [TestMethod(DisplayName = nameof(ThemeOfUserIsStoredAndOnlyAcceptsColorSchemesTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public override void ThemeOfUserIsStoredAndOnlyAcceptsColorSchemesTest()
@@ -153,6 +160,13 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
         public override void TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormatsTest()
         {
             this.TimeFormatOfUserIsStoredAndOnlyAcceptsDefinedFormats();
+        }
+
+        [TestMethod(DisplayName = nameof(CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiersTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiersTest()
+        {
+            this.CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiers();
         }
 
         [TestMethod(DisplayName = nameof(ProfilePictureOfUserIsStoredAndReplacedTest))]

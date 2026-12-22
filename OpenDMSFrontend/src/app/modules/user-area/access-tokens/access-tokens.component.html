@@ -1,0 +1,81 @@
+<h2 i18n="@@user.settings.accesstokens.title">Access tokens</h2>
+<p i18n="@@user.settings.accesstokens.description">An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</p>
+<form class="generate-access-token" (ngSubmit)="generateAccessToken()">
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label i18n="@@user.settings.accesstokens.name">Name</mat-label>
+    <input matInput name="name" [(ngModel)]="name" maxlength="255">
+  </mat-form-field>
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label i18n="@@user.settings.accesstokens.validuntil">Valid until</mat-label>
+    <input matInput type="date" name="validUntil" [(ngModel)]="validUntil">
+  </mat-form-field>
+  <mat-checkbox name="isAllowedToModify" [(ngModel)]="isAllowedToModify" i18n="@@user.settings.accesstokens.isallowedtomodify">Allowed to modify</mat-checkbox>
+  <mat-checkbox name="isAllowedToRetrieveSensitiveData" [(ngModel)]="isAllowedToRetrieveSensitiveData" i18n="@@user.settings.accesstokens.isallowedtoretrievesensitivedata">Allowed to retrieve sensitive data</mat-checkbox>
+  <button mat-flat-button type="submit" i18n="@@user.settings.accesstokens.generate">Generate access token</button>
+</form>
+@if (generatedAccessToken) {
+<div class="generated-access-token">
+  <p i18n="@@user.settings.accesstokens.generated">Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</p>
+  <mat-form-field class="generated-access-token-id" subscriptSizing="dynamic">
+    <mat-label i18n="@@user.settings.accesstokens.id">Id</mat-label>
+    <input matInput readonly [value]="generatedAccessToken.token?.id">
+  </mat-form-field>
+  <mat-form-field class="generated-access-token-value" subscriptSizing="dynamic">
+    <mat-label i18n="@@user.settings.accesstokens.value">Access token</mat-label>
+    <input matInput readonly [value]="generatedAccessToken.value">
+  </mat-form-field>
+</div>
+} @if (accessTokens.length === 0) {
+<p i18n="@@user.settings.accesstokens.none">You have not generated an access token yet.</p>
+} @else {
+<table mat-table [dataSource]="accessTokens">
+  <ng-container matColumnDef="name">
+    <th mat-header-cell *matHeaderCellDef i18n="@@user.settings.accesstokens.header.name">Name</th>
+    <td mat-cell *matCellDef="let element">{{element.name}}</td>
+  </ng-container>
+  <ng-container matColumnDef="id">
+    <th mat-header-cell *matHeaderCellDef i18n="@@user.settings.accesstokens.header.id">Id</th>
+    <td mat-cell *matCellDef="let element">{{element.id}}</td>
+  </ng-container>
+  <ng-container matColumnDef="expiredMoment">
+    <th mat-header-cell *matHeaderCellDef i18n="@@user.settings.accesstokens.header.expiredmoment">Expires</th>
+    <td mat-cell *matCellDef="let element">
+      @if (element.expiredMoment) {
+      <app-timestamp [timestamp]="element.expiredMoment" [timeFormat]="preferences.timeFormat"></app-timestamp>
+      } @else {
+      <span i18n="@@user.settings.accesstokens.never">Never</span>
+      }
+    </td>
+  </ng-container>
+  <ng-container matColumnDef="isAllowedToModify">
+    <th mat-header-cell *matHeaderCellDef i18n="@@user.settings.accesstokens.header.isallowedtomodify">Allowed to modify</th>
+    <td mat-cell *matCellDef="let element">
+      @if (element.isAllowedToModify) {
+      <span i18n="@@user.settings.accesstokens.yes">Yes</span>
+      } @else {
+      <span i18n="@@user.settings.accesstokens.no">No</span>
+      }
+    </td>
+  </ng-container>
+  <ng-container matColumnDef="isAllowedToRetrieveSensitiveData">
+    <th mat-header-cell *matHeaderCellDef i18n="@@user.settings.accesstokens.header.isallowedtoretrievesensitivedata">Allowed to retrieve sensitive data</th>
+    <td mat-cell *matCellDef="let element">
+      @if (element.isAllowedToRetrieveSensitiveData) {
+      <span i18n="@@user.settings.accesstokens.yes">Yes</span>
+      } @else {
+      <span i18n="@@user.settings.accesstokens.no">No</span>
+      }
+    </td>
+  </ng-container>
+  <ng-container matColumnDef="options">
+    <th mat-header-cell *matHeaderCellDef i18n="@@user.settings.accesstokens.header.options">Options</th>
+    <td mat-cell *matCellDef="let element">
+      <button mat-button (click)="deleteAccessToken(element)" aria-label="Delete access token" i18n-aria-label="@@user.settings.accesstokens.delete" matTooltip="Delete access token" i18n-matTooltip="@@user.settings.accesstokens.delete">
+        <mat-icon>delete</mat-icon>
+      </button>
+    </td>
+  </ng-container>
+  <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+  <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+</table>
+}

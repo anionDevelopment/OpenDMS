@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="fa">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>منوی مدیر:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>داشبورد Admin</target>
+        <target>داشبورد مدیر</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>خود-registration فعال می شود</target>
+        <target>ثبت‌نام خودکار فعال است</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>استفاده از تصاویر پروفایل کاربران از Gravatar زمانی که در دسترس است</target>
+        <target>در صورت وجود، از تصویر نمایهٔ کاربران در Gravatar استفاده شود</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>به طور خودکار تولید یک هوش مصنوعی هر زمان که یک سند اضافه شود یا تغییر کند</target>
+        <target>هنگام افزودن یا تغییر سند، خلاصهٔ هوش مصنوعی به‌طور خودکار ایجاد شود</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>کاربر کار می کند!</target>
+        <target>کاربر کار می‌کند!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>هر کاربر لیست شده است. یک جعبه چک به این معنی است که کاربر عضو این گروه است.</target>
+        <target>همهٔ کاربران فهرست شده‌اند. کادر علامت‌خورده یعنی کاربر عضو آن گروه است.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -98,7 +98,7 @@
       </notes>
       <segment state="translated">
         <source>Groups</source>
-        <target>گروه ها</target>
+        <target>گروه‌ها</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>شما باید برای این اقدام معتبر باشید.</target>
+        <target>برای این کار باید وارد شده باشید.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>شما برای این اقدام مجاز نیستید.</target>
+        <target>شما مجاز به انجام این کار نیستید.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>سایت یافت نشد</target>
+        <target>صفحه پیدا نشد</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Username</target>
+        <target>نام کاربری</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>مثال: Johndoe</target>
+        <target>مثال: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -152,7 +152,7 @@
       </notes>
       <segment state="translated">
         <source>Password</source>
-        <target>Password</target>
+        <target>گذرواژه</target>
       </segment>
     </unit>
     <unit id="login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>ورود با ارائه دهنده انتخاب شده</target>
+        <target>ورود با ارائه‌دهندهٔ انتخاب‌شده</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>لطفا منتظر بمانید ...</target>
+        <target>در حال تکمیل ورود، لطفاً صبر کنید...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>پارامترهای Callback OIDC.</target>
+        <target>پارامترهای بازگشتی OIDC وجود ندارند.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>ایالت Invalid OIDC سعی کنید دوباره وارد شوید.</target>
+        <target>وضعیت OIDC نامعتبر است. لطفاً دوباره وارد شوید.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>ورود شکست خورد. لطفا دوباره امتحان کنید.</target>
+        <target>ورود ناموفق بود. لطفاً دوباره تلاش کنید.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>توکن‌های دسترسی</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>توکن دسترسی به کلاینتی مانند یک اسکریپت یا برنامه اجازه می‌دهد بدون نام کاربری و گذرواژهٔ شما از طرف شما عمل کند. این توکن می‌تواند داده‌های غیرحساس را بخواند. اینکه بتواند داده‌های حساس، مانند محتوای اسناد، را نیز تغییر دهد و دریافت کند، هنگام ایجاد تعیین می‌شود و بعداً قابل تغییر نیست. این توکن نمی‌تواند وارد شود، حساب شما را تغییر دهد یا توکن‌های دسترسی را مدیریت کند.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>نام</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>معتبر تا</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>مجاز به تغییر</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>مجاز به دریافت داده‌های حساس</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>ایجاد توکن دسترسی</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>توکن دسترسی جدید را همین حالا کپی کنید. دوباره نمایش داده نخواهد شد. شناسهٔ آن را هم یادداشت کنید، زیرا فهرست زیر توکن را فقط با شناسه مشخص می‌کند.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>شناسه</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>توکن دسترسی</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>هنوز توکن دسترسی ایجاد نکرده‌اید.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>نام</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>شناسه</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>انقضا</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>هرگز</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>مجاز به تغییر</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>بله</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>خیر</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>مجاز به دریافت داده‌های حساس</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>گزینه‌ها</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>حذف توکن دسترسی</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -233,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>آیا دوست دارید این آیتم را حذف کنید؟?</target>
+        <target>آیا می‌خواهید این مورد را حذف کنید؟</target>
       </segment>
     </unit>
     <unit id="no">
@@ -242,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>هیچ</target>
+        <target>خیر</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>سند</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -269,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>Metadata</target>
+        <target>فراداده</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>هیچ فراداده سفارشی برای ذخیره سازی این سند تعریف نمی شود.</target>
+        <target>برای محل ذخیرهٔ این سند هیچ فیلد فرادادهٔ سفارشی تعریف نشده است.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -287,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>تنظیم نکردن</target>
+        <target>تنظیم نشده</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -305,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>هیچ</target>
+        <target>خیر</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -314,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>داده های این سند را نمی توان تغییر داد.</target>
+        <target>فراداده‌های این سند قابل تغییر نبودند.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -323,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>پیش نمایش</target>
+        <target>پیش‌نمایش</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -332,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>پیش نمایش بزرگ</target>
+        <target>پیش‌نمایش بزرگ</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>بازگشت</target>
+        <target>نگهداری</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>تا زمانی که تاریخ قبل از آن که سند نباید حذف شود در آینده است، سند نمی تواند حذف شود. هنگامی که تاریخ پس از آن باید حذف شود، به طور خودکار حذف می شود.</target>
+        <target>تا زمانی که تاریخ ممنوعیت حذف سند در آینده باشد، سند قابل حذف نیست. با رسیدن تاریخ الزام حذف، سند به‌طور خودکار حذف می‌شود.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>نباید قبل از حذف</target>
+        <target>حذف نباید پیش از این تاریخ انجام شود</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -368,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>باید پس از حذف</target>
+        <target>حذف باید پس از این تاریخ انجام شود</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>صرفه جویی در حفظ</target>
+        <target>ذخیرهٔ نگهداری</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>حفظ این سند نمی تواند تغییر کند.</target>
+        <target>نگهداری این سند قابل تغییر نبود.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>شناسه</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -404,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Preview</target>
+        <target>پیش‌نمایش</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -422,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>ساخته شده در</target>
+        <target>ایجاد شده در</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -440,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>گزینه های Options</target>
+        <target>گزینه‌ها</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -449,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>برچسب‌ها</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>هنوز هیچ تگی به این سند اختصاص داده نشده است.</target>
+        <target>هنوز هیچ برچسبی به این سند اختصاص داده نشده است.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>حذف تگ از سند</target>
+        <target>حذف برچسب از سند</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>برچسب های موجود</target>
+        <target>برچسب موجود</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>برچسب های برچسب</target>
+        <target>اختصاص برچسب</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -503,7 +695,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>رنگ رنگی</target>
+        <target>رنگ</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -521,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>برچسب های این سند را نمی توان تغییر داد.</target>
+        <target>برچسب‌های این سند قابل تغییر نبودند.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -539,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>ارسال سند</target>
+        <target>بارگذاری سند</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -548,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>تمام اسناد</target>
+        <target>همهٔ اسناد</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Edit container</target>
+        <target>ویرایش پوشه</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -584,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>انصراف</target>
       </segment>
     </unit>
     <unit id="save">
@@ -593,7 +785,7 @@
       </notes>
       <segment state="translated">
         <source>Save</source>
-        <target>Save</target>
+        <target>ذخیره</target>
       </segment>
     </unit>
     <unit id="add_folder">
@@ -602,7 +794,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>Add folder</target>
+        <target>افزودن پوشه</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -612,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>ویرایش Edit</target>
+        <target>ویرایش</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -649,7 +841,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>مشاهده سند</target>
+        <target>مشاهدهٔ سند</target>
       </segment>
     </unit>
     <unit id="download">
@@ -658,7 +850,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Download</target>
+        <target>دانلود</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -667,7 +859,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>Add Storage location</target>
+        <target>افزودن محل ذخیره</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Custom meta-fields</target>
+        <target>فیلدهای فرادادهٔ سفارشی</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>هیچ میدان سفارشی برای این مکان ذخیره سازی هنوز تعریف نشده است.</target>
+        <target>هنوز هیچ فیلد فرادادهٔ سفارشی برای این محل ذخیره تعریف نشده است.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -694,7 +886,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>فیلد-name</target>
+        <target>نام فیلد</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -703,7 +895,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>نام Save</target>
+        <target>ذخیرهٔ نام</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -712,7 +904,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>لغو</target>
+        <target>انصراف</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -721,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Rename meta-field</target>
+        <target>تغییر نام فیلد فراداده</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -730,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>حذف meta-field</target>
+        <target>حذف فیلد فراداده</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -757,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>بله / نه</target>
+        <target>بله/خیر</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -766,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>شماره</target>
+        <target>عدد</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -784,7 +976,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Add Field</target>
+        <target>افزودن فیلد</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>فقط یک تنظیم کننده مکان ذخیره سازی ممکن است فیلد های متاداده خود را تغییر دهد.</target>
+        <target>فقط مدیر محل ذخیره می‌تواند فیلدهای فرادادهٔ آن را تغییر دهد.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -802,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>جستجو</target>
+        <target>عبارت جستجو</target>
       </segment>
     </unit>
     <unit id="search">
@@ -821,7 +1013,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>Tags</target>
+        <target>برچسب‌ها</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -849,7 +1041,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>رنگ رنگی</target>
+        <target>رنگ</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -858,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>برچسب Save</target>
+        <target>ذخیرهٔ برچسب</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -867,7 +1059,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>لغو</target>
+        <target>انصراف</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -876,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>جهانی</target>
+        <target>سراسری</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -885,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>خود مالک</target>
+        <target>شخصی</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -894,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>تغییر تگ تغییر</target>
+        <target>تغییر برچسب</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -903,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>برچسب های حذف شده</target>
+        <target>حذف برچسب</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -930,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>برچسب ها را نمی توان تغییر داد.</target>
+        <target>برچسب قابل تغییر نبود.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -939,7 +1131,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>User-menu:</target>
+        <target>منوی کاربر:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>اسنادی که به آن‌ها دسترسی دارید</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>محل‌های ذخیره‌ای که به آن‌ها دسترسی دارید</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>محل‌های ذخیره‌ای که مالک آن‌ها هستید</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -958,7 +1177,25 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>خروج</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>تنظیم‌نشده</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>تنظیم نشده است. پیش‌فرض:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -967,7 +1204,16 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>طرح رنگی</target>
+        <target>طرح رنگ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>سیستم</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -986,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Time Format</target>
+        <target>قالب زمان</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1013,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>اروپا</target>
+        <target>اروپایی</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1023,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>پوشه پیش فرض برای اسناد جدید</target>
+        <target>پوشهٔ پیش‌فرض برای اسناد جدید</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1041,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>بایگانی برچسب ها:</target>
+        <target>فرادادهٔ سند:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1059,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>ID:</target>
+        <target>شناسه:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1068,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>شناسه فنی:</target>
+        <target>شناسهٔ فنی:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1077,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>نام فایل:</target>
+        <target>نام پرونده:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1086,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>نام فایل اصلی:</target>
+        <target>نام اصلی پرونده:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1095,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>تاریخ واردات:</target>
+        <target>تاریخ درون‌ریزی:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1113,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>تاریخ:</target>
+        <target>تاریخ نسخه:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>هوش مصنوعی:</target>
+        <target>خلاصهٔ هوش مصنوعی:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generate AI-summary</target>
+        <target>ایجاد خلاصهٔ هوش مصنوعی</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>تولید هوش مصنوعی ..</target>
+        <target>در حال ایجاد خلاصهٔ هوش مصنوعی…</target>
       </segment>
     </unit>
   </file>

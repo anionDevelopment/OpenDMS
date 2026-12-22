@@ -1,0 +1,1412 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="ha">
+  <file id="ngi18n" original="ng.template">
+    <unit id="admin_menu_label">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Admin-menu:</source>
+        <target>Menu na mai gudanarwa:</target>
+      </segment>
+    </unit>
+    <unit id="admin_dashboard">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Admin dashboard</source>
+        <target>Dashboard na mai gudanarwa</target>
+      </segment>
+    </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Self-registration is enabled</source>
+        <target>An kunna yin rajista da kai</target>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+        <target>Yi amfani da hotunan bayanan masu amfani daga Gravatar idan akwai</target>
+      </segment>
+    </unit>
+    <unit id="settings">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>settings</source>
+        <target>saituna</target>
+      </segment>
+    </unit>
+    <unit id="setting_auto_generate_ai_summary">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Automatically generate an AI-summary whenever a document is added or changed</source>
+        <target>Ƙirƙiri taƙaitaccen bayani na AI kai tsaye duk lokacin da aka ƙara ko aka canza takarda</target>
+      </segment>
+    </unit>
+    <unit id="admin_user_placeholder">
+      <notes>
+        <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>user works!</source>
+        <target>mai amfani yana aiki!</target>
+      </segment>
+    </unit>
+    <unit id="users">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Users</source>
+        <target>Masu amfani</target>
+      </segment>
+    </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+        <target>An jera kowane mai amfani. Akwatin da aka yi wa alama yana nufin mai amfani memba ne na wannan ƙungiyar.</target>
+      </segment>
+    </unit>
+    <unit id="users_col_name">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Suna</target>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Groups</source>
+        <target>Ƙungiyoyi</target>
+      </segment>
+    </unit>
+    <unit id="hint_not_authenticated">
+      <notes>
+        <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>You must be authenticated for this action.</source>
+        <target>Dole ne a tantance ka don wannan aikin.</target>
+      </segment>
+    </unit>
+    <unit id="hint_not_authorized">
+      <notes>
+        <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>You are not authorized for this action.</source>
+        <target>Ba ka da izini don wannan aikin.</target>
+      </segment>
+    </unit>
+    <unit id="hint_not_found">
+      <notes>
+        <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Site not found</source>
+        <target>Ba a sami shafin ba</target>
+      </segment>
+    </unit>
+    <unit id="username">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Username</source>
+        <target>Sunan mai amfani</target>
+      </segment>
+    </unit>
+    <unit id="login_username_placeholder">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Example: johndoe</source>
+        <target>Misali: johndoe</target>
+      </segment>
+    </unit>
+    <unit id="password">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Password</source>
+        <target>Kalmar sirri</target>
+      </segment>
+    </unit>
+    <unit id="login_button">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Login</source>
+        <target>Shiga</target>
+      </segment>
+    </unit>
+    <unit id="oidc_provider_label">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:17,18</note>
+      </notes>
+      <segment state="translated">
+        <source>Login with</source>
+        <target>Shiga da</target>
+      </segment>
+    </unit>
+    <unit id="oidc_login_button">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:23,24</note>
+      </notes>
+      <segment state="translated">
+        <source>Login with selected provider</source>
+        <target>Shiga da mai bayarwa da aka zaɓa</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_loading">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Completing login, please wait...</source>
+        <target>Ana kammala shiga, da fatan za a jira...</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_missing_params">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
+      </notes>
+      <segment state="translated">
+        <source>Missing OIDC callback parameters.</source>
+        <target>Ma'aunin OIDC callback sun ɓace.</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_state_mismatch">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
+      </notes>
+      <segment state="translated">
+        <source>Invalid OIDC state. Please try logging in again.</source>
+        <target>Yanayin OIDC bai inganta ba. Da fatan za a sake gwada shiga.</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_exchange_failed">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
+      </notes>
+      <segment state="translated">
+        <source>Login failed. Please try again.</source>
+        <target>Shiga ya gaza. Da fatan za a sake gwadawa.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Alamomin shiga</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>Alamar shiga tana ba abokin amfani kamar rubutaccen shiri ko manhaja damar yin aiki a madadinka ba tare da sunan mai amfani da kalmar sirrinka ba. Tana iya karanta bayanan da ba na sirri ba. Ko za ta iya gyara da kuma karɓar bayanan sirri kamar abubuwan da ke cikin takardu ana zaɓa lokacin ƙirƙirarta kuma ba za a iya canzawa daga baya ba. Ba za ta iya shiga, canza asusunka ko sarrafa alamomin shiga ba.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Suna</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Tana aiki har zuwa</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>An yarda a gyara</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>An yarda a karɓi bayanan sirri</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Ƙirƙiri alamar shiga</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Kwafi sabuwar alamar shiga yanzu. Ba za a sake nuna ta ba. Rubuta lambar ID ɗinta ma, jerin da ke ƙasa yana gane alamar ta ID ɗinta kawai.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Alamar shiga</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Ba ka ƙirƙiri alamar shiga ba tukuna.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Suna</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Tana ƙarewa</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Ba ta ƙarewa</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>An yarda a gyara</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Eh</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>A'a</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>An yarda a karɓi bayanan sirri</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Zaɓuɓɓuka</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Goge alamar shiga</target>
+      </segment>
+    </unit>
+    <unit id="delete_dialog_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete</source>
+        <target>Goge</target>
+      </segment>
+    </unit>
+    <unit id="delete_dialog_content">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Would you like to delete this item?</source>
+        <target>Kana so ka goge wannan abu?</target>
+      </segment>
+    </unit>
+    <unit id="no">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>A'a</target>
+      </segment>
+    </unit>
+    <unit id="yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Eh</target>
+      </segment>
+    </unit>
+    <unit id="content_view_document_count">
+      <notes>
+        <note category="location">src/app/modules/user-area/content-view/content-view.component.html:19,21</note>
+      </notes>
+      <segment state="translated">
+        <source>document(s)</source>
+        <target>takarda(u)</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Metadata</source>
+        <target>Metadata</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>No custom metadata-fields are defined for the storage-location of this document.</source>
+        <target>Ba a ayyana filayen metadata na musamman don wurin ajiyar wannan takardar ba.</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_boolean_not_set">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set</source>
+        <target>Ba a saita ba</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_boolean_true">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Eh</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_boolean_false">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,17</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>A'a</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:30,32</note>
+      </notes>
+      <segment state="translated">
+        <source>The metadata of this document could not be changed.</source>
+        <target>Ba a iya canza metadata na wannan takardar ba.</target>
+      </segment>
+    </unit>
+    <unit id="preview_alt">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
+      </notes>
+      <segment state="translated">
+        <source>preview</source>
+        <target>samfoti</target>
+      </segment>
+    </unit>
+    <unit id="large_preview_alt">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
+      </notes>
+      <segment state="translated">
+        <source>large preview</source>
+        <target>babban samfoti</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Retention</source>
+        <target>Riƙewa</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_description">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
+        <target>Muddin ranar da kafin ta bai kamata a goge takardar ba tana nan gaba, ba za a iya goge takardar ba. Idan ranar da bayanta dole ne a goge ta ta zo, ana goge ta kai tsaye.</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_delete_not_allowed_before_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Must not be deleted before</source>
+        <target>Kada a goge kafin</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_must_be_deleted_after_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Must be deleted after</source>
+        <target>Dole a goge bayan</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_save">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Save retention</source>
+        <target>Ajiye riƙewa</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
+      </notes>
+      <segment state="translated">
+        <source>The retention of this document could not be changed.</source>
+        <target>Ba a iya canza riƙewar wannan takardar ba.</target>
+      </segment>
+    </unit>
+    <unit id="col_id">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="col_preview">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Preview</source>
+        <target>Samfoti</target>
+      </segment>
+    </unit>
+    <unit id="col_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
+      </notes>
+      <segment state="translated">
+        <source>Title</source>
+        <target>Take</target>
+      </segment>
+    </unit>
+    <unit id="col_created_at">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Created at</source>
+        <target>An ƙirƙira a</target>
+      </segment>
+    </unit>
+    <unit id="col_last_edit_date">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:30,31</note>
+      </notes>
+      <segment state="translated">
+        <source>Last edited</source>
+        <target>An gyara na ƙarshe</target>
+      </segment>
+    </unit>
+    <unit id="col_options">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:36,37</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Zaɓuɓɓuka</target>
+      </segment>
+    </unit>
+    <unit id="document_tags_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Tags</source>
+        <target>Alamomi</target>
+      </segment>
+    </unit>
+    <unit id="document_tags_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>No tags are assigned to this document yet.</source>
+        <target>Ba a danganta alama ga wannan takardar ba tukuna.</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_unassign">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
+      </notes>
+      <segment state="translated">
+        <source>Remove tag from document</source>
+        <target>Cire alama daga takarda</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_existing_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:19,20</note>
+      </notes>
+      <segment state="translated">
+        <source>Existing tag</source>
+        <target>Alamar da ke akwai</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_assign">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:26,28</note>
+      </notes>
+      <segment state="translated">
+        <source>Assign tag</source>
+        <target>Danganta alama</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_new_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:30,31</note>
+      </notes>
+      <segment state="translated">
+        <source>New tag</source>
+        <target>Sabuwar alama</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_new_color_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:34,35</note>
+      </notes>
+      <segment state="translated">
+        <source>Color</source>
+        <target>Launi</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_create_and_assign">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:43,45</note>
+      </notes>
+      <segment state="translated">
+        <source>Create and assign</source>
+        <target>Ƙirƙira kuma danganta</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:46,48</note>
+      </notes>
+      <segment state="translated">
+        <source>The tags of this document could not be changed.</source>
+        <target>Ba a iya canza alamomin wannan takardar ba.</target>
+      </segment>
+    </unit>
+    <unit id="tab_latest_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Latest documents</source>
+        <target>Sababbin takardu</target>
+      </segment>
+    </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7</note>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Upload document</source>
+        <target>Ɗora takarda</target>
+      </segment>
+    </unit>
+    <unit id="tab_all_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:14,15</note>
+      </notes>
+      <segment state="translated">
+        <source>All documents</source>
+        <target>Dukkan takardu</target>
+      </segment>
+    </unit>
+    <unit id="tab_search">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:18</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>Bincike</target>
+      </segment>
+    </unit>
+    <unit id="edit_container_dialog_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Edit container</source>
+        <target>Gyara kwantena</target>
+      </segment>
+    </unit>
+    <unit id="container_title_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Title</source>
+        <target>Take</target>
+      </segment>
+    </unit>
+    <unit id="abort">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Abort</source>
+        <target>Soke</target>
+      </segment>
+    </unit>
+    <unit id="save">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Save</source>
+        <target>Ajiye</target>
+      </segment>
+    </unit>
+    <unit id="add_folder">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
+      </notes>
+      <segment state="translated">
+        <source>Add folder</source>
+        <target>Ƙara babban fayil</target>
+      </segment>
+    </unit>
+    <unit id="edit">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
+      </notes>
+      <segment state="translated">
+        <source>Edit</source>
+        <target>Gyara</target>
+      </segment>
+    </unit>
+    <unit id="delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete</source>
+        <target>Goge</target>
+      </segment>
+    </unit>
+    <unit id="edit_document_dialog_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Edit document</source>
+        <target>Gyara takarda</target>
+      </segment>
+    </unit>
+    <unit id="doc_title_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Title</source>
+        <target>Take</target>
+      </segment>
+    </unit>
+    <unit id="view_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
+      </notes>
+      <segment state="translated">
+        <source>View document</source>
+        <target>Duba takarda</target>
+      </segment>
+    </unit>
+    <unit id="download">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Download</source>
+        <target>Zazzage</target>
+      </segment>
+    </unit>
+    <unit id="add_storage_location">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
+      </notes>
+      <segment state="translated">
+        <source>Add storage location</source>
+        <target>Ƙara wurin ajiya</target>
+      </segment>
+    </unit>
+    <unit id="metadata_fields_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Custom metadata-fields</source>
+        <target>Filayen metadata na musamman</target>
+      </segment>
+    </unit>
+    <unit id="metadata_fields_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>No custom metadata-fields are defined for this storage-location yet.</source>
+        <target>Ba a ayyana filayen metadata na musamman don wannan wurin ajiyar ba tukuna.</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:11,12</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Field-name</source>
+        <target>Sunan fili</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_rename_save">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Save name</source>
+        <target>Ajiye suna</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_rename_cancel">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Cancel</source>
+        <target>Soke</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_rename">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
+      </notes>
+      <segment state="translated">
+        <source>Rename metadata-field</source>
+        <target>Sake sunan filin metadata</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_remove">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
+      </notes>
+      <segment state="translated">
+        <source>Remove metadata-field</source>
+        <target>Cire filin metadata</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:37,38</note>
+      </notes>
+      <segment state="translated">
+        <source>Type</source>
+        <target>Nau'i</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_string">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:39,40</note>
+      </notes>
+      <segment state="translated">
+        <source>Text</source>
+        <target>Rubutu</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_boolean">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:40,41</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes/No</source>
+        <target>Eh/A'a</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_double">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
+      </notes>
+      <segment state="translated">
+        <source>Number</source>
+        <target>Lamba</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_timestamp">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
+      </notes>
+      <segment state="translated">
+        <source>Date and time</source>
+        <target>Kwanan wata da lokaci</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_add">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:45,47</note>
+      </notes>
+      <segment state="translated">
+        <source>Add field</source>
+        <target>Ƙara fili</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:48,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Only a moderator of the storage-location may change its metadata-fields.</source>
+        <target>Mai kula da wurin ajiya ne kawai zai iya canza filayen metadata ɗinsa.</target>
+      </segment>
+    </unit>
+    <unit id="search_term">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Search term</source>
+        <target>Kalmar bincike</target>
+      </segment>
+    </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>Bincika</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Tags</source>
+        <target>Alamomi</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>There are no tags yet.</source>
+        <target>Babu alamomi tukuna.</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Suna</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_color_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
+      </notes>
+      <segment state="translated">
+        <source>Color</source>
+        <target>Launi</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_save">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Save tag</source>
+        <target>Ajiye alama</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_cancel">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
+      </notes>
+      <segment state="translated">
+        <source>Cancel</source>
+        <target>Soke</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_scope_global">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>global</source>
+        <target>na kowa</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_scope_own">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
+      </notes>
+      <segment state="translated">
+        <source>own</source>
+        <target>na kai</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_change">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
+      </notes>
+      <segment state="translated">
+        <source>Change tag</source>
+        <target>Canza alama</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete tag</source>
+        <target>Goge alama</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_new_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
+      </notes>
+      <segment state="translated">
+        <source>New tag</source>
+        <target>Sabuwar alama</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_create">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
+      </notes>
+      <segment state="translated">
+        <source>Create tag</source>
+        <target>Ƙirƙiri alama</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
+      </notes>
+      <segment state="translated">
+        <source>The tag could not be changed.</source>
+        <target>Ba a iya canza alamar ba.</target>
+      </segment>
+    </unit>
+    <unit id="user_menu_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>User-menu:</source>
+        <target>Menu na mai amfani:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Takardun da za ka iya shiga</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Wuraren ajiya da za ka iya shiga</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Wuraren ajiya da kake da su</target>
+      </segment>
+    </unit>
+    <unit id="hello_user">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Hello</source>
+        <target>Sannu</target>
+      </segment>
+    </unit>
+    <unit id="logout">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:10,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Logout</source>
+        <target>Fita</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>ba a saita ba</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Ba a saita ba. Na asali:</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Color scheme</source>
+        <target>Tsarin launi</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>Tsarin na'ura</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.language">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:7</note>
+      </notes>
+      <segment state="translated">
+        <source>Language</source>
+        <target>Harshe</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:11</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14</note>
+      </notes>
+      <segment state="translated">
+        <source>Time format</source>
+        <target>Tsarin lokaci</target>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:11</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16,18</note>
+      </notes>
+      <segment state="translated">
+        <source>ISO 8601</source>
+        <target>ISO 8601</target>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:22,24</note>
+      </notes>
+      <segment state="translated">
+        <source>American</source>
+        <target>Na Amurka</target>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:28,30</note>
+      </notes>
+      <segment state="translated">
+        <source>European</source>
+        <target>Na Turai</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:36</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:39</note>
+      </notes>
+      <segment state="translated">
+        <source>Default folder for new documents</source>
+        <target>Babban fayil na asali don sababbin takardu</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:36</note>
+      </notes>
+      <segment state="translated">
+        <source>None</source>
+        <target>Babu</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_heading">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Document meta-data:</source>
+        <target>Metadata na takarda:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_title_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Title:</source>
+        <target>Take:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_id_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>ID:</source>
+        <target>ID:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_technical_id_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Technical ID:</source>
+        <target>ID na fasaha:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_filename_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Filename:</source>
+        <target>Sunan fayil:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_original_filename_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Original filename:</source>
+        <target>Sunan fayil na asali:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_import_date_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
+      </notes>
+      <segment state="translated">
+        <source>Import-date:</source>
+        <target>Ranar shigo da shi:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_version_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,26</note>
+      </notes>
+      <segment state="translated">
+        <source>Version:</source>
+        <target>Fasali:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_version_date_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,29</note>
+      </notes>
+      <segment state="translated">
+        <source>Version-date:</source>
+        <target>Ranar fasali:</target>
+      </segment>
+    </unit>
+    <unit id="doc_ai_summary_heading">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:37,39</note>
+      </notes>
+      <segment state="translated">
+        <source>AI-summary:</source>
+        <target>Taƙaitaccen bayani na AI:</target>
+      </segment>
+    </unit>
+    <unit id="doc_ai_summary_generate_button">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,47</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate AI-summary</source>
+        <target>Ƙirƙiri taƙaitaccen bayani na AI</target>
+      </segment>
+    </unit>
+    <unit id="doc_ai_summary_generating_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:48,52</note>
+      </notes>
+      <segment state="translated">
+        <source>Generating AI-summary…</source>
+        <target>Ana ƙirƙirar taƙaitaccen bayani na AI…</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

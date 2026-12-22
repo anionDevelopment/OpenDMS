@@ -1,0 +1,1411 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="lb">
+  <file id="ngi18n" original="ng.template">
+    <unit id="admin_menu_label">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-area-container/admin-area-container.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Admin-menu:</source>
+        <target>Admin-Menü:</target>
+      </segment>
+    </unit>
+    <unit id="admin_dashboard">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Admin dashboard</source>
+        <target>Admin-Dashboard</target>
+      </segment>
+    </unit>
+    <unit id="setting_self_registration_is_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Self-registration is enabled</source>
+        <target>Selbstregistréierung ass aktivéiert</target>
+      </segment>
+    </unit>
+    <unit id="setting_profile_pictures_from_gravatar_are_enabled">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Use the profile-pictures of the users from Gravatar when available</source>
+        <target>Profilbiller vun de Benotzer vu Gravatar benotzen, wann se disponibel sinn</target>
+      </segment>
+    </unit>
+    <unit id="settings">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:3,4</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>settings</source>
+        <target>Astellungen</target>
+      </segment>
+    </unit>
+    <unit id="setting_auto_generate_ai_summary">
+      <notes>
+        <note category="location">src/app/modules/admin-area/admin-settings/admin-settings.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Automatically generate an AI-summary whenever a document is added or changed</source>
+        <target>Automatesch eng KI-Zesummefaassung generéieren, wann en Dokument derbäigesat oder geännert gëtt</target>
+      </segment>
+    </unit>
+    <unit id="admin_user_placeholder">
+      <notes>
+        <note category="location">src/app/modules/admin-area/user/user.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>user works!</source>
+        <target>Benotzer funktionéiert!</target>
+      </segment>
+    </unit>
+    <unit id="users">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Users</source>
+        <target>Benotzer</target>
+      </segment>
+    </unit>
+    <unit id="users_description">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+        <target>All Benotzer sinn opgelëscht. Eng ugekräizt Këscht bedeit, dass de Benotzer Member vun där Grupp ass.</target>
+      </segment>
+    </unit>
+    <unit id="users_col_name">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Numm</target>
+      </segment>
+    </unit>
+    <unit id="users_col_groups">
+      <notes>
+        <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Groups</source>
+        <target>Gruppen</target>
+      </segment>
+    </unit>
+    <unit id="hint_not_authenticated">
+      <notes>
+        <note category="location">src/app/modules/home-page/hint-not-authenticated/hint-not-authenticated.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>You must be authenticated for this action.</source>
+        <target>Dir musst fir dës Aktioun authentifizéiert sinn.</target>
+      </segment>
+    </unit>
+    <unit id="hint_not_authorized">
+      <notes>
+        <note category="location">src/app/modules/home-page/hint-not-authorized/hint-not-authorized.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>You are not authorized for this action.</source>
+        <target>Dir sidd fir dës Aktioun net autoriséiert.</target>
+      </segment>
+    </unit>
+    <unit id="hint_not_found">
+      <notes>
+        <note category="location">src/app/modules/home-page/hint-not-found/hint-not-found.component.html:3,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Site not found</source>
+        <target>Säit net fonnt</target>
+      </segment>
+    </unit>
+    <unit id="username">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Username</source>
+        <target>Benotzernumm</target>
+      </segment>
+    </unit>
+    <unit id="login_username_placeholder">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Example: johndoe</source>
+        <target>Beispill: johndoe</target>
+      </segment>
+    </unit>
+    <unit id="password">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Password</source>
+        <target>Passwuert</target>
+      </segment>
+    </unit>
+    <unit id="login_button">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:12,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Login</source>
+        <target>Umellen</target>
+      </segment>
+    </unit>
+    <unit id="oidc_provider_label">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:17,18</note>
+      </notes>
+      <segment state="translated">
+        <source>Login with</source>
+        <target>Umellen mat</target>
+      </segment>
+    </unit>
+    <unit id="oidc_login_button">
+      <notes>
+        <note category="location">src/app/modules/home-page/login-form/login-form.component.html:23,24</note>
+      </notes>
+      <segment state="translated">
+        <source>Login with selected provider</source>
+        <target>Mam ausgewielte Provider umellen</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_loading">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Completing login, please wait...</source>
+        <target>D'Umeldung gëtt ofgeschloss, w.e.g. waarden …</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_missing_params">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
+      </notes>
+      <segment state="translated">
+        <source>Missing OIDC callback parameters.</source>
+        <target>OIDC-Callback-Parameteren fehlen.</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_state_mismatch">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
+      </notes>
+      <segment state="translated">
+        <source>Invalid OIDC state. Please try logging in again.</source>
+        <target>Ongülteg OIDC-State. Probéiert Iech w.e.g. nach eng Kéier unzemellen.</target>
+      </segment>
+    </unit>
+    <unit id="oidc_callback_exchange_failed">
+      <notes>
+        <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
+      </notes>
+      <segment state="translated">
+        <source>Login failed. Please try again.</source>
+        <target>Umeldung feelgeschloen. Probéiert et w.e.g. nach eng Kéier.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Zougangstokenen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>E Zougangstoken erlaabt engem Client, wéi engem Skript oder enger App, an Ärem Numm ze handelen, ouni Äre Benotzernumm an Äert Passwuert. Hie kann Daten liesen, déi net sensibel sinn. Ob hien och sensibel Daten, wéi den Inhalt vun Dokumenter, änneren an ofruffe kann, gëtt beim Generéiere festgeluecht a kann duerno net méi geännert ginn. Hie kann sech net umellen, Äre Kont net änneren an keng Zougangstokenen verwalten.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Numm</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Gülteg bis</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Däerf änneren</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Däerf sensibel Daten ofruffen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Zougangstoken generéieren</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Kopéiert den neien Zougangstoken elo. Hie gëtt net nach eng Kéier ugewisen. Notéiert och seng ID, well d'Lëscht hei drënner den Token nëmmen un der ID identifizéiert.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Zougangstoken</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Dir hutt nach keen Zougangstoken generéiert.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Numm</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Leeft of</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Ni</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Däerf änneren</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Jo</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Neen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Däerf sensibel Daten ofruffen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Optiounen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Zougangstoken läschen</target>
+      </segment>
+    </unit>
+    <unit id="delete_dialog_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:1,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete</source>
+        <target>Läschen</target>
+      </segment>
+    </unit>
+    <unit id="delete_dialog_content">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:3,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Would you like to delete this item?</source>
+        <target>Wëllt Dir dëst Element läschen?</target>
+      </segment>
+    </unit>
+    <unit id="no">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:6,7</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Neen</target>
+      </segment>
+    </unit>
+    <unit id="yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/confirmation-dialog/confirmation-dialog.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Jo</target>
+      </segment>
+    </unit>
+    <unit id="content_view_document_count">
+      <notes>
+        <note category="location">src/app/modules/user-area/content-view/content-view.component.html:19,21</note>
+      </notes>
+      <segment state="translated">
+        <source>document(s)</source>
+        <target>Dokument(er)</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Metadata</source>
+        <target>Metadaten</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>No custom metadata-fields are defined for the storage-location of this document.</source>
+        <target>Fir de Späicherplaz vun dësem Dokument sinn keng eegene Metadatefelder definéiert.</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_boolean_not_set">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set</source>
+        <target>Net festgeluecht</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_boolean_true">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Jo</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_boolean_false">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,17</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Neen</target>
+      </segment>
+    </unit>
+    <unit id="document_metadata_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:30,32</note>
+      </notes>
+      <segment state="translated">
+        <source>The metadata of this document could not be changed.</source>
+        <target>D'Metadate vun dësem Dokument konnten net geännert ginn.</target>
+      </segment>
+    </unit>
+    <unit id="preview_alt">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:3</note>
+      </notes>
+      <segment state="translated">
+        <source>preview</source>
+        <target>Virschau</target>
+      </segment>
+    </unit>
+    <unit id="large_preview_alt">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-preview/document-preview.component.html:6</note>
+      </notes>
+      <segment state="translated">
+        <source>large preview</source>
+        <target>Grouss Virschau</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Retention</source>
+        <target>Opbewahrung</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_description">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
+      </notes>
+      <segment state="translated">
+        <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
+        <target>Solaang d'Datum, virun deem d'Dokument net geläscht däerf ginn, an der Zukunft läit, kann d'Dokument net geläscht ginn. Wann d'Datum erreecht ass, no deem et geläscht musse ginn, gëtt et automatesch geläscht.</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_delete_not_allowed_before_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
+      </notes>
+      <segment state="translated">
+        <source>Must not be deleted before</source>
+        <target>Däerf net geläscht ginn virun</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_must_be_deleted_after_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Must be deleted after</source>
+        <target>Muss geläscht ginn no</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_save">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Save retention</source>
+        <target>Opbewahrung späicheren</target>
+      </segment>
+    </unit>
+    <unit id="document_retention_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
+      </notes>
+      <segment state="translated">
+        <source>The retention of this document could not be changed.</source>
+        <target>D'Opbewahrung vun dësem Dokument konnt net geännert ginn.</target>
+      </segment>
+    </unit>
+    <unit id="col_id">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="col_preview">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Preview</source>
+        <target>Virschau</target>
+      </segment>
+    </unit>
+    <unit id="col_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:15,16</note>
+      </notes>
+      <segment state="translated">
+        <source>Title</source>
+        <target>Titel</target>
+      </segment>
+    </unit>
+    <unit id="col_created_at">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Created at</source>
+        <target>Erstallt um</target>
+      </segment>
+    </unit>
+    <unit id="col_last_edit_date">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:30,31</note>
+      </notes>
+      <segment state="translated">
+        <source>Last edited</source>
+        <target>Zuletzt geännert</target>
+      </segment>
+    </unit>
+    <unit id="col_options">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-table/document-table.component.html:36,37</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Optiounen</target>
+      </segment>
+    </unit>
+    <unit id="document_tags_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Tags</source>
+        <target>Tags</target>
+      </segment>
+    </unit>
+    <unit id="document_tags_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>No tags are assigned to this document yet.</source>
+        <target>Dësem Dokument sinn nach keng Tags zougeuerdnet.</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_unassign">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:10</note>
+      </notes>
+      <segment state="translated">
+        <source>Remove tag from document</source>
+        <target>Tag vum Dokument ewechhuelen</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_existing_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:19,20</note>
+      </notes>
+      <segment state="translated">
+        <source>Existing tag</source>
+        <target>Bestehenden Tag</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_assign">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:26,28</note>
+      </notes>
+      <segment state="translated">
+        <source>Assign tag</source>
+        <target>Tag zouweisen</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_new_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:30,31</note>
+      </notes>
+      <segment state="translated">
+        <source>New tag</source>
+        <target>Neien Tag</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_new_color_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:34,35</note>
+      </notes>
+      <segment state="translated">
+        <source>Color</source>
+        <target>Faarf</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_create_and_assign">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:43,45</note>
+      </notes>
+      <segment state="translated">
+        <source>Create and assign</source>
+        <target>Erstellen a zouweisen</target>
+      </segment>
+    </unit>
+    <unit id="document_tag_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:46,48</note>
+      </notes>
+      <segment state="translated">
+        <source>The tags of this document could not be changed.</source>
+        <target>D'Tags vun dësem Dokument konnten net geännert ginn.</target>
+      </segment>
+    </unit>
+    <unit id="tab_latest_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Latest documents</source>
+        <target>Lescht Dokumenter</target>
+      </segment>
+    </unit>
+    <unit id="upload_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7</note>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:7</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Upload document</source>
+        <target>Dokument eroplueden</target>
+      </segment>
+    </unit>
+    <unit id="tab_all_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:14,15</note>
+      </notes>
+      <segment state="translated">
+        <source>All documents</source>
+        <target>All Dokumenter</target>
+      </segment>
+    </unit>
+    <unit id="tab_search">
+      <notes>
+        <note category="location">src/app/modules/user-area/documents-list/documents-list.component.html:18</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>Sichen</target>
+      </segment>
+    </unit>
+    <unit id="edit_container_dialog_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:1,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Edit container</source>
+        <target>Container änneren</target>
+      </segment>
+    </unit>
+    <unit id="container_title_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Title</source>
+        <target>Titel</target>
+      </segment>
+    </unit>
+    <unit id="abort">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:9,10</note>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Abort</source>
+        <target>Ofbriechen</target>
+      </segment>
+    </unit>
+    <unit id="save">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-dialog/edit-container-dialog.component.html:10,11</note>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:10,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Save</source>
+        <target>Späicheren</target>
+      </segment>
+    </unit>
+    <unit id="add_folder">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:1</note>
+      </notes>
+      <segment state="translated">
+        <source>Add folder</source>
+        <target>Dossier derbäisetzen</target>
+      </segment>
+    </unit>
+    <unit id="edit">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:8</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:7</note>
+      </notes>
+      <segment state="translated">
+        <source>Edit</source>
+        <target>Änneren</target>
+      </segment>
+    </unit>
+    <unit id="delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
+        <note category="location">src/app/modules/user-area/edit-container-menu/edit-container-menu.component.html:11</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:10</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete</source>
+        <target>Läschen</target>
+      </segment>
+    </unit>
+    <unit id="edit_document_dialog_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:1,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Edit document</source>
+        <target>Dokument änneren</target>
+      </segment>
+    </unit>
+    <unit id="doc_title_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-dialog/edit-document-dialog.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>Title</source>
+        <target>Titel</target>
+      </segment>
+    </unit>
+    <unit id="view_document">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:1</note>
+      </notes>
+      <segment state="translated">
+        <source>View document</source>
+        <target>Dokument weisen</target>
+      </segment>
+    </unit>
+    <unit id="download">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
+        <note category="location">src/app/modules/user-area/edit-document-menu/edit-document-menu.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>Download</source>
+        <target>Eroflueden</target>
+      </segment>
+    </unit>
+    <unit id="add_storage_location">
+      <notes>
+        <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
+        <note category="location">src/app/modules/user-area/edit-storage-location-menu/edit-storage-location-menu.component.html:1</note>
+      </notes>
+      <segment state="translated">
+        <source>Add storage location</source>
+        <target>Späicherplaz derbäisetzen</target>
+      </segment>
+    </unit>
+    <unit id="metadata_fields_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:2,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Custom metadata-fields</source>
+        <target>Eegen Metadatefelder</target>
+      </segment>
+    </unit>
+    <unit id="metadata_fields_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>No custom metadata-fields are defined for this storage-location yet.</source>
+        <target>Fir dëse Späicherplaz sinn nach keng eegen Metadatefelder definéiert.</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:11,12</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Field-name</source>
+        <target>Feldnumm</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_rename_save">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Save name</source>
+        <target>Numm späicheren</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_rename_cancel">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Cancel</source>
+        <target>Ofbriechen</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_rename">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
+      </notes>
+      <segment state="translated">
+        <source>Rename metadata-field</source>
+        <target>Metadatefeld ëmbenennen</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_remove">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:23</note>
+      </notes>
+      <segment state="translated">
+        <source>Remove metadata-field</source>
+        <target>Metadatefeld ewechhuelen</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:37,38</note>
+      </notes>
+      <segment state="translated">
+        <source>Type</source>
+        <target>Typ</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_string">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:39,40</note>
+      </notes>
+      <segment state="translated">
+        <source>Text</source>
+        <target>Text</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_boolean">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:40,41</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes/No</source>
+        <target>Jo/Neen</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_double">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
+      </notes>
+      <segment state="translated">
+        <source>Number</source>
+        <target>Zuel</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_type_timestamp">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
+      </notes>
+      <segment state="translated">
+        <source>Date and time</source>
+        <target>Datum an Auerzäit</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_add">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:45,47</note>
+      </notes>
+      <segment state="translated">
+        <source>Add field</source>
+        <target>Feld derbäisetzen</target>
+      </segment>
+    </unit>
+    <unit id="metadata_field_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:48,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Only a moderator of the storage-location may change its metadata-fields.</source>
+        <target>Nëmmen e Moderator vum Späicherplaz däerf seng Metadatefelder änneren.</target>
+      </segment>
+    </unit>
+    <unit id="search_term">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>Search term</source>
+        <target>Sichbegrëff</target>
+      </segment>
+    </unit>
+    <unit id="search">
+      <notes>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+        <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
+      </notes>
+      <segment state="translated">
+        <source>Search</source>
+        <target>Sichen</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_title">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
+      </notes>
+      <segment state="translated">
+        <source>Tags</source>
+        <target>Tags</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_none">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>There are no tags yet.</source>
+        <target>Et gëtt nach keng Tags.</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Numm</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_color_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
+      </notes>
+      <segment state="translated">
+        <source>Color</source>
+        <target>Faarf</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_save">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Save tag</source>
+        <target>Tag späicheren</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_cancel">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
+      </notes>
+      <segment state="translated">
+        <source>Cancel</source>
+        <target>Ofbriechen</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_scope_global">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>global</source>
+        <target>global</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_scope_own">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
+      </notes>
+      <segment state="translated">
+        <source>own</source>
+        <target>eegen</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_change">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
+      </notes>
+      <segment state="translated">
+        <source>Change tag</source>
+        <target>Tag änneren</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete tag</source>
+        <target>Tag läschen</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_new_name_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
+      </notes>
+      <segment state="translated">
+        <source>New tag</source>
+        <target>Neien Tag</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_create">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
+      </notes>
+      <segment state="translated">
+        <source>Create tag</source>
+        <target>Tag erstellen</target>
+      </segment>
+    </unit>
+    <unit id="tag_management_change_not_allowed">
+      <notes>
+        <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
+      </notes>
+      <segment state="translated">
+        <source>The tag could not be changed.</source>
+        <target>Den Tag konnt net geännert ginn.</target>
+      </segment>
+    </unit>
+    <unit id="user_menu_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-area-container/user-area-container.component.html:4,5</note>
+      </notes>
+      <segment state="translated">
+        <source>User-menu:</source>
+        <target>Benotzermenü:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Dokumenter, op déi Dir Zougrëff hutt</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Späicherplazen, op déi Dir Zougrëff hutt</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Späicherplazen, déi Iech gehéieren</target>
+      </segment>
+    </unit>
+    <unit id="hello_user">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:6,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Hello</source>
+        <target>Hallo</target>
+      </segment>
+    </unit>
+    <unit id="logout">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-icon/user-icon.component.html:10,11</note>
+      </notes>
+      <segment state="translated">
+        <source>Logout</source>
+        <target>Ofmellen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>net festgeluecht</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Net festgeluecht. Standard:</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Color scheme</source>
+        <target>Faarfschema</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.language">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Language</source>
+        <target>Sprooch</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.timeformat">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,15</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:17</note>
+      </notes>
+      <segment state="translated">
+        <source>Time format</source>
+        <target>Zäitformat</target>
+      </segment>
+    </unit>
+    <unit id="time_format_iso8601">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:19,21</note>
+      </notes>
+      <segment state="translated">
+        <source>ISO 8601</source>
+        <target>ISO 8601</target>
+      </segment>
+    </unit>
+    <unit id="time_format_american">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:25,27</note>
+      </notes>
+      <segment state="translated">
+        <source>American</source>
+        <target>Amerikanesch</target>
+      </segment>
+    </unit>
+    <unit id="time_format_european">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:31,33</note>
+      </notes>
+      <segment state="translated">
+        <source>European</source>
+        <target>Europäesch</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:40,41</note>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:43</note>
+      </notes>
+      <segment state="translated">
+        <source>Default folder for new documents</source>
+        <target>Standarddossier fir nei Dokumenter</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.defaultcontainer.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:44,45</note>
+      </notes>
+      <segment state="translated">
+        <source>None</source>
+        <target>Keen</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_heading">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:4,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Document meta-data:</source>
+        <target>Dokumentmetadaten:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_title_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:6,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Title:</source>
+        <target>Titel:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_id_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:9,11</note>
+      </notes>
+      <segment state="translated">
+        <source>ID:</source>
+        <target>ID:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_technical_id_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:12,15</note>
+      </notes>
+      <segment state="translated">
+        <source>Technical ID:</source>
+        <target>Technesch ID:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_filename_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:15,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Filename:</source>
+        <target>Dateinumm:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_original_filename_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:18,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Original filename:</source>
+        <target>Original-Dateinumm:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_import_date_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:21,22</note>
+      </notes>
+      <segment state="translated">
+        <source>Import-date:</source>
+        <target>Importdatum:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_version_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:24,26</note>
+      </notes>
+      <segment state="translated">
+        <source>Version:</source>
+        <target>Versioun:</target>
+      </segment>
+    </unit>
+    <unit id="doc_metadata_version_date_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:27,29</note>
+      </notes>
+      <segment state="translated">
+        <source>Version-date:</source>
+        <target>Versiounsdatum:</target>
+      </segment>
+    </unit>
+    <unit id="doc_ai_summary_heading">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:37,39</note>
+      </notes>
+      <segment state="translated">
+        <source>AI-summary:</source>
+        <target>KI-Zesummefaassung:</target>
+      </segment>
+    </unit>
+    <unit id="doc_ai_summary_generate_button">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:46,47</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate AI-summary</source>
+        <target>KI-Zesummefaassung generéieren</target>
+      </segment>
+    </unit>
+    <unit id="doc_ai_summary_generating_label">
+      <notes>
+        <note category="location">src/app/modules/user-area/view-document/view-document.component.html:48,52</note>
+      </notes>
+      <segment state="translated">
+        <source>Generating AI-summary…</source>
+        <target>KI-Zesummefaassung gëtt generéiert …</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

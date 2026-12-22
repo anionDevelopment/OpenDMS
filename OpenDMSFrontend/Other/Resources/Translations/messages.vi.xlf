@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="vi">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Quản trị:</target>
+        <target>Menu quản trị:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Bảng điều khiển</target>
+        <target>Bảng điều khiển quản trị</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Comment</target>
+        <target>Cho phép tự đăng ký</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Dùng hình ảnh hồ sơ của người dùng từ Gravatar khi sẵn sàng</target>
+        <target>Dùng ảnh đại diện của người dùng từ Gravatar khi có</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>thiết lập</target>
+        <target>Cài đặt</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Tự động tạo một cơ sở dữ liệu AI khi một tài liệu được thêm hay thay đổi</target>
+        <target>Tự động tạo bản tóm tắt AI mỗi khi tài liệu được thêm hoặc thay đổi</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>người dùng làm việc!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>người dùng</target>
+        <target>Người dùng</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Mọi người dùng đều được liệt kê. Một hộp đã chọn có nghĩa người dùng là thành viên của nhóm đó.</target>
+        <target>Mọi người dùng đều được liệt kê. Ô được đánh dấu nghĩa là người dùng là thành viên của nhóm đó.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Bạn phải được xác thực cho hành động này.</target>
+        <target>Bạn phải đăng nhập để thực hiện thao tác này.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Anh không được phép hành động này.</target>
+        <target>Bạn không có quyền thực hiện thao tác này.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Không tìm thấy chỗ ngồi</target>
+        <target>Không tìm thấy trang</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Ví dụ: Johndoe</target>
+        <target>Ví dụ: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Đăng nhập với</target>
+        <target>Đăng nhập bằng</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Đăng nhập với nhà cung cấp đã chọn</target>
+        <target>Đăng nhập bằng nhà cung cấp đã chọn</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Đang hoàn tất việc đăng nhập, xin đợi...</target>
+        <target>Đang hoàn tất đăng nhập, vui lòng đợi...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Thiếu thông số gọi ngược của OIDC.</target>
+        <target>Thiếu tham số callback OIDC.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Tình trạng OIDC không hợp lệ Hãy thử đăng nhập lần nữa.</target>
+        <target>Trạng thái OIDC không hợp lệ. Vui lòng thử đăng nhập lại.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Lỗi đăng nhập. Xin hãy thử lại.</target>
+        <target>Đăng nhập không thành công. Vui lòng thử lại.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Token truy cập</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>Token truy cập cho phép một ứng dụng khách như một tập lệnh hoặc ứng dụng hành động thay mặt bạn mà không cần tên người dùng và mật khẩu của bạn. Token có thể đọc dữ liệu không nhạy cảm. Việc token có thể sửa đổi và truy xuất dữ liệu nhạy cảm như nội dung tài liệu hay không được chọn khi tạo và không thể thay đổi sau đó. Token không thể đăng nhập, thay đổi tài khoản của bạn hoặc quản lý token truy cập.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Tên</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Có hiệu lực đến</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Được phép sửa đổi</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Được phép truy xuất dữ liệu nhạy cảm</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Tạo token truy cập</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Hãy sao chép token truy cập mới ngay bây giờ. Token sẽ không được hiển thị lại. Hãy ghi lại cả ID của nó, vì danh sách bên dưới chỉ nhận diện token qua ID.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Token truy cập</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Bạn chưa tạo token truy cập nào.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Tên</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Hết hạn</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Không bao giờ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Được phép sửa đổi</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Có</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Không</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Được phép truy xuất dữ liệu nhạy cảm</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Tùy chọn</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Xóa token truy cập</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -224,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Xoá</target>
+        <target>Xóa</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -233,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Bạn có muốn xoá mục này không?</target>
+        <target>Bạn có muốn xóa mục này không?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -251,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Vâng</target>
+        <target>Có</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>tài liệu</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Không có trường siêu dữ liệu tự chọn nào được định nghĩa để lưu trữ tài liệu này.</target>
+        <target>Chưa có trường siêu dữ liệu tùy chỉnh nào được định nghĩa cho vị trí lưu trữ của tài liệu này.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -296,7 +488,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>Vâng</target>
+        <target>Có</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
@@ -323,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>ô xem thử</target>
+        <target>bản xem trước</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -332,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>ô xem thử lớn</target>
+        <target>bản xem trước lớn</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Nhớ</target>
+        <target>Thời hạn lưu giữ</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Miễn là ngày trước đó tài liệu không cần xoá đi là trong tương lai, tài liệu không thể bị xoá bỏ. Khi tới ngày sau đó cần phải xoá nó, nó sẽ bị xoá tự động.</target>
+        <target>Chừng nào ngày trước đó tài liệu không được phép xóa còn ở tương lai, tài liệu không thể bị xóa. Khi đến ngày mà sau đó tài liệu phải bị xóa, tài liệu sẽ được xóa tự động.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Không được xoá trước</target>
+        <target>Không được xóa trước</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -368,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Phải xoá sau</target>
+        <target>Phải xóa sau</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Lưu nhớ</target>
+        <target>Lưu thời hạn lưu giữ</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Không thể thay đổi sự ghi nhớ của tài liệu này.</target>
+        <target>Không thể thay đổi thời hạn lưu giữ của tài liệu này.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -404,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Xem thử</target>
+        <target>Xem trước</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -413,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Tựa</target>
+        <target>Tiêu đề</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -422,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Tạo tại</target>
+        <target>Ngày tạo</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -431,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Sửa đổi cuối cùng</target>
+        <target>Sửa lần cuối</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Chưa gán thẻ cho tài liệu này.</target>
+        <target>Chưa có thẻ nào được gán cho tài liệu này.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Gỡ bỏ thẻ khỏi tài liệu</target>
+        <target>Gỡ thẻ khỏi tài liệu</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Thẻ đã tồn tại</target>
+        <target>Thẻ hiện có</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -539,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Tải lên tài liệu</target>
+        <target>Tải tài liệu lên</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -548,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>Mọi tài liệu</target>
+        <target>Tất cả tài liệu</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Sửa hộp</target>
+        <target>Sửa vùng chứa</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -575,7 +767,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Tựa</target>
+        <target>Tiêu đề</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -622,7 +814,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Xoá</target>
+        <target>Xóa</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -640,7 +832,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Tựa</target>
+        <target>Tiêu đề</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -658,7 +850,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Tải về</target>
+        <target>Tải xuống</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Tự chọn</target>
+        <target>Trường siêu dữ liệu tùy chỉnh</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Chưa định nghĩa trường siêu dữ liệu tự chọn cho việc cất giữ này.</target>
+        <target>Chưa có trường siêu dữ liệu tùy chỉnh nào được định nghĩa cho vị trí lưu trữ này.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -712,7 +904,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Thôi</target>
+        <target>Hủy</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -721,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Thay tên trường siêu dữ liệu</target>
+        <target>Đổi tên trường siêu dữ liệu</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -730,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Bỏ</target>
+        <target>Xóa trường siêu dữ liệu</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -775,7 +967,7 @@
       </notes>
       <segment state="translated">
         <source>Date and time</source>
-        <target>Ngày và Giờ</target>
+        <target>Ngày và giờ</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Chỉ có một người điều khiển kho lưu trữ mới có thể thay đổi khu vực siêu dữ liệu.</target>
+        <target>Chỉ người điều hành vị trí lưu trữ mới được thay đổi các trường siêu dữ liệu của nó.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -802,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Tìm kiếm</target>
+        <target>Từ khóa tìm kiếm</target>
       </segment>
     </unit>
     <unit id="search">
@@ -830,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Vẫn chưa có thẻ.</target>
+        <target>Chưa có thẻ nào.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -867,7 +1059,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Thôi</target>
+        <target>Hủy</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -876,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>toàn cục</target>
+        <target>chung</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -885,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>sở hữu</target>
+        <target>riêng</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -894,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Thay đổi</target>
+        <target>Đổi thẻ</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -903,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Xoá</target>
+        <target>Xóa thẻ</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -939,7 +1131,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Người dùng- menu:</target>
+        <target>Menu người dùng:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Tài liệu bạn có quyền truy cập</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Vị trí lưu trữ bạn có quyền truy cập</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Vị trí lưu trữ bạn sở hữu</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -961,13 +1180,40 @@
         <target>Đăng xuất</target>
       </segment>
     </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>chưa đặt</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Chưa đặt. Mặc định:</target>
+      </segment>
+    </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Bộ màu</target>
+        <target>Bảng màu</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>Hệ thống</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -986,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Định dạng giờ</target>
+        <target>Định dạng thời gian</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -995,7 +1241,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>PAGE SIZE</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1004,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Mỹ</target>
+        <target>Kiểu Mỹ</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1013,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Âu Châu</target>
+        <target>Kiểu châu Âu</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1050,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>Tựa:</target>
+        <target>Tiêu đề:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1077,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Tên</target>
+        <target>Tên tệp:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1086,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Tên tập tin gốc:</target>
+        <target>Tên tệp gốc:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1095,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Nhập ngày:</target>
+        <target>Ngày nhập:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Cơ sở dữ liệu:</target>
+        <target>Tóm tắt AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Tạo ra cơ sở dữ liệu AI</target>
+        <target>Tạo tóm tắt AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Đang tạo ra cơ sở dữ liệu..</target>
+        <target>Đang tạo tóm tắt AI…</target>
       </segment>
     </unit>
   </file>

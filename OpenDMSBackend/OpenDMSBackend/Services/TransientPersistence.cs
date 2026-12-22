@@ -22,7 +22,9 @@ namespace OpenDMSBackend.Core.Services
         private readonly IDictionary<string/*storagelocation-id*/, ISet<string>/*user-ids*/> _StorageLocationEditGrants;
         private readonly IDictionary<string/*key*/, string/*value*/> _Settings;
         private readonly IDictionary<string/*userid*/, string/*theme*/> _ThemesOfUsers;
+        private readonly IDictionary<string/*id*/, UserAccessToken> _UserAccessTokens = new Dictionary<string, UserAccessToken>();
         private readonly IDictionary<string/*userid*/, TimeFormat> _TimeFormatsOfUsers;
+        private readonly IDictionary<string/*userid*/, string/*culture*/> _CulturesOfUsers;
         private readonly IDictionary<string/*userid*/, string/*containerid*/> _DefaultContainersOfUsers;
         private readonly IDictionary<string/*userid*/, ProfilePicture> _ProfilePicturesOfUsers;
         private readonly IDictionary<string/*field-definition-id*/, MetadataFieldDefinition> _MetadataFieldDefinitions;
@@ -49,6 +51,7 @@ namespace OpenDMSBackend.Core.Services
             this._Settings = new Dictionary<string, string>();
             this._ThemesOfUsers = new Dictionary<string, string>();
             this._TimeFormatsOfUsers = new Dictionary<string, TimeFormat>();
+            this._CulturesOfUsers = new Dictionary<string, string>();
             this._DefaultContainersOfUsers = new Dictionary<string, string>();
             this._ProfilePicturesOfUsers = new Dictionary<string, ProfilePicture>();
             this._MetadataFieldDefinitions = new Dictionary<string, MetadataFieldDefinition>();
@@ -77,6 +80,7 @@ namespace OpenDMSBackend.Core.Services
             this._StorageLocationEditGrants.Clear();
             this._Settings.Clear();
             this._ThemesOfUsers.Clear();
+            this._UserAccessTokens.Clear();
             this._TimeFormatsOfUsers.Clear();
             this._DefaultContainersOfUsers.Clear();
             this._ProfilePicturesOfUsers.Clear();
@@ -803,6 +807,43 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void AddUserAccessToken(UserAccessToken userAccessToken)
+        {
+            //the same constraints as in the database.
+            if (this._UserAccessTokens.ContainsKey(userAccessToken.Id))
+            {
+                throw new ArgumentException($"An access-token with id '{userAccessToken.Id}' already exists.");
+            }
+            if (this._UserAccessTokens.Values.Any(token => token.ValueHash == userAccessToken.ValueHash))
+            {
+                throw new ArgumentException("An access-token with the same value already exists.");
+            }
+            this._UserAccessTokens[userAccessToken.Id] = userAccessToken;
+        }
+
+        /// <inheritdoc />
+        public IList<UserAccessToken> GetUserAccessTokensOfUser(string userId)
+        {
+            return this._UserAccessTokens.Values.Where(token => token.UserId == userId).OrderBy(token => token.Id, StringComparer.Ordinal).ToList();
+        }
+
+        /// <inheritdoc />
+        public UserAccessToken? GetUserAccessTokenByValueHash(string valueHash)
+        {
+            return this._UserAccessTokens.Values.SingleOrDefault(token => token.ValueHash == valueHash);
+        }
+
+        /// <inheritdoc />
+        public bool DeleteUserAccessToken(string userId, string userAccessTokenId)
+        {
+            if (this._UserAccessTokens.TryGetValue(userAccessTokenId, out UserAccessToken? token) && token.UserId == userId)
+            {
+                return this._UserAccessTokens.Remove(userAccessTokenId);
+            }
+            return false;
+        }
+
+        /// <inheritdoc />
         public string? GetThemeOfUser(string userId)
         {
             lock (_Lock)
@@ -821,6 +862,15 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public void RemoveThemeOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._ThemesOfUsers.Remove(userId);
+            }
+        }
+
+        /// <inheritdoc />
         public TimeFormat? GetTimeFormatOfUser(string userId)
         {
             lock (_Lock)
@@ -835,6 +885,42 @@ namespace OpenDMSBackend.Core.Services
             lock (_Lock)
             {
                 this._TimeFormatsOfUsers[userId] = timeFormat;
+            }
+        }
+
+        /// <inheritdoc />
+        public void RemoveTimeFormatOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._TimeFormatsOfUsers.Remove(userId);
+            }
+        }
+
+        /// <inheritdoc />
+        public string? GetCultureOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                return this._CulturesOfUsers.TryGetValue(userId, out string? culture) ? culture : null;
+            }
+        }
+
+        /// <inheritdoc />
+        public void SetCultureOfUser(string userId, string culture)
+        {
+            lock (_Lock)
+            {
+                this._CulturesOfUsers[userId] = culture;
+            }
+        }
+
+        /// <inheritdoc />
+        public void RemoveCultureOfUser(string userId)
+        {
+            lock (_Lock)
+            {
+                this._CulturesOfUsers.Remove(userId);
             }
         }
 

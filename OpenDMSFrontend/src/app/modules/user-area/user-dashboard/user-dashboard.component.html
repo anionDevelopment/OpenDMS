@@ -1,9 +1,14 @@
 <app-frame-work>
   <app-user-area-container>
-    <span>
-      <span i18n="@@hello_user">Hello</span>
-      &ngsp;
-      <app-user-display-name [user]="this.namesOfUser"></app-user-display-name>
-    </span>
+    @if (statistics) {
+    <dl class="statistics">
+      <dt i18n="@@dashboard_accessible_documents">Documents you have access to</dt>
+      <dd class="accessible-documents">{{statistics.amountOfAccessibleDocuments}}</dd>
+      <dt i18n="@@dashboard_accessible_storage_locations">Storage locations you have access to</dt>
+      <dd class="accessible-storage-locations">{{statistics.amountOfAccessibleStorageLocations}}</dd>
+      <dt i18n="@@dashboard_owned_storage_locations">Storage locations you own</dt>
+      <dd class="owned-storage-locations">{{statistics.amountOfOwnedStorageLocations}}</dd>
+    </dl>
+    }
   </app-user-area-container>
 </app-frame-work>

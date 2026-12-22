@@ -3,7 +3,7 @@ import { StorageService } from '../../../services/storage.service';
 import { DocumentDTO, DocumentPreviewDTO, OpenDMSBackendService, TagDTO } from '../../../generated/open-dms-backend';
 import { ActivatedRoute, Router } from '@angular/router';
 import { UserPreferencesService } from '../../../services/user-preferences.service';
-import { TimeFormat } from '../timestamp/time-format';
+import { TimeFormat, defaultTimeFormat } from '../timestamp/time-format';
 import { Observable, map } from 'rxjs';
 @Component({
   selector: 'app-view-document',
@@ -14,7 +14,7 @@ import { Observable, map } from 'rxjs';
 })
 export class ViewDocumentComponent {
   /** The format in which the user wants timestamps to be shown. */
-  readonly timeFormat$: Observable<TimeFormat> = inject(UserPreferencesService).getPreferences().pipe(map(preferences => preferences.timeFormat));
+  readonly timeFormat$: Observable<TimeFormat> = inject(UserPreferencesService).getPreferences().pipe(map(preferences => preferences.timeFormat ?? defaultTimeFormat));
   doc: DocumentDTO | null = null;
   documentPreview: DocumentPreviewDTO | null = null;
   aiSummaryIsGenerating = false;

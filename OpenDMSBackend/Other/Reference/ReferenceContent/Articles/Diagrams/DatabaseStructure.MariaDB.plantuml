@@ -121,12 +121,29 @@ entity "Tags" {
   OwnerUserId : varchar
 }
 
+entity "UserAccessTokens" {
+  * Id : varchar <<PK>>
+  --
+  ExpiredMoment : datetime
+  IsAllowedToModify : tinyint <<NOT NULL>>
+  IsAllowedToRetrieveSensitiveData : tinyint <<NOT NULL>>
+  Name : varchar
+  UserId : varchar <<NOT NULL>>
+  ValueHash : varchar <<NOT NULL>>
+}
+
 entity "UserProfilePictures" {
   * UserId : varchar <<PK>>
   --
   LastRetrievalMoment : datetime <<NOT NULL>>
   MimeType : varchar
   PictureAsBase64 : longtext
+}
+
+entity "UserSettingsCulture" {
+  * UserId : varchar <<PK>>
+  --
+  Culture : varchar <<NOT NULL>>
 }
 
 entity "UserSettingsDefaultContainer" {
@@ -174,7 +191,9 @@ entity "Users" {
 "RefreshToken" }o--|| "Users" : UserId
 "Role_InheritedRoles" }o--|| "Roles" : InheritedRoleId
 "Role_InheritedRoles" }o--|| "Roles" : RoleId
+"UserAccessTokens" }o--|| "Users" : UserId
 "UserProfilePictures" }o--|| "Users" : UserId
+"UserSettingsCulture" }o--|| "Users" : UserId
 "UserSettingsDefaultContainer" }o--|| "Users" : UserId
 "UserSettingsTimeFormat" }o--|| "Users" : UserId
 "User_Roles" }o--|| "Roles" : RoleId

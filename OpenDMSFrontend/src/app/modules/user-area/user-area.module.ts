@@ -6,6 +6,7 @@ import { CommonModule } from '@angular/common';
 import { TimestampComponent } from './timestamp/timestamp.component';
 import { UserDashboardComponent } from './user-dashboard/user-dashboard.component';
 import { UserSettingsComponent } from './user-settings/user-settings.component';
+import { UserSettingComponent } from './user-setting/user-setting.component';
 import { MatSidenavModule } from '@angular/material/sidenav';
 import { MatButtonModule } from '@angular/material/button';
 import { MatTabsModule } from '@angular/material/tabs';
@@ -47,6 +48,7 @@ import { DocumentMetadataComponent } from './document-metadata/document-metadata
 import { DocumentTagsComponent } from './document-tags/document-tags.component';
 import { DocumentRetentionComponent } from './document-retention/document-retention.component';
 import { TagManagementComponent } from './tag-management/tag-management.component';
+import { AccessTokensComponent } from './access-tokens/access-tokens.component';
 import { UserDisplayNameComponent } from './user-display-name/user-display-name.component';
 
 @NgModule({
@@ -73,7 +75,9 @@ import { UserDisplayNameComponent } from './user-display-name/user-display-name.
     UserAreaContainerComponent,
     UserDashboardComponent,
     UserDisplayNameComponent,
+    UserSettingComponent,
     UserSettingsComponent,
+    AccessTokensComponent,
     SearchComponent,
     TagManagementComponent,
     ViewDocumentComponent,

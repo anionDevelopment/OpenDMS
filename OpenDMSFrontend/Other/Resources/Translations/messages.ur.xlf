@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="ur">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>ایڈمین-مینو (انگریزی:</target>
+        <target>ایڈمن مینو:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>یمن</target>
+        <target>ایڈمن ڈیش بورڈ</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>خود کار طور پر قابل قبول ہے۔</target>
+        <target>خود رجسٹریشن فعال ہے</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>دستیاب وقت میں صارفین کی جانب سے profile-pictures کا استعمال کریں۔</target>
+        <target>دستیاب ہونے پر صارفین کی پروفائل تصاویر Gravatar سے استعمال کریں</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>جگہ</target>
+        <target>ترتیبات</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>خودکار طور پر AI-sumary پیدا کرتا ہے جب بھی کوئی دستاویز شامل ہو یا تبدیل ہو۔</target>
+        <target>جب بھی کوئی دستاویز شامل یا تبدیل ہو تو خودکار طور پر AI خلاصہ بنائیں</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>صارف کام کرتا ہے!</target>
+        <target>صارف کام کر رہا ہے!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>ہر صارف کی فہرست ہے۔ ایک چیک باکس کا مطلب ہے کہ صارف اس گروپ میں شامل ہے۔.</target>
+        <target>ہر صارف درج ہے۔ نشان زد خانے کا مطلب ہے کہ صارف اس گروپ کا رکن ہے۔</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -98,7 +98,7 @@
       </notes>
       <segment state="translated">
         <source>Groups</source>
-        <target>گروپ</target>
+        <target>گروپس</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>آپ کو اس عمل کے لئے ایک متنازع ہونا ضروری ہے.</target>
+        <target>اس کارروائی کے لیے آپ کا تصدیق شدہ ہونا ضروری ہے۔</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>آپ کو اس کارروائی کے لئے اجازت نہیں ہے.</target>
+        <target>آپ کو اس کارروائی کی اجازت نہیں ہے۔</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>مت تلاش کریں</target>
+        <target>صفحہ نہیں ملا</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>پرنٹ</target>
+        <target>صارف نام</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>مثال : جی‌ہاں ۔</target>
+        <target>مثال: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>لاگ ان</target>
+        <target>لاگ اِن</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>لاگ ان</target>
+        <target>اس کے ذریعے لاگ اِن کریں</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>منتخب کردہ فراہم کُنندہ سے لاگس رکھتا ہے</target>
+        <target>منتخب فراہم کنندہ کے ذریعے لاگ اِن کریں</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>خالی لاگس، انتظار فرمائیں...</target>
+        <target>لاگ اِن مکمل ہو رہا ہے، براہ کرم انتظار کریں...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>مفقود OIDC کال پیرامیٹرز.</target>
+        <target>OIDC کال بیک کے پیرامیٹرز غائب ہیں۔</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>انتہائی نقصان دہ حالت میں. براہ مہربانی دوبارہ کوشش کریں.</target>
+        <target>OIDC اسٹیٹ درست نہیں ہے۔ براہ کرم دوبارہ لاگ اِن کرنے کی کوشش کریں۔</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>لاگ ان ناکام ہوا۔ براہ مہربانی دوبارہ کوشش کریں.</target>
+        <target>لاگ اِن ناکام ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>رسائی ٹوکنز</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>رسائی ٹوکن کسی اسکرپٹ یا ایپ جیسے کلائنٹ کو آپ کے صارف نام اور پاس ورڈ کے بغیر آپ کی طرف سے کام کرنے دیتا ہے۔ یہ غیر حساس ڈیٹا پڑھ سکتا ہے۔ آیا یہ حساس ڈیٹا، مثلاً دستاویزات کے مواد، میں ترمیم اور اسے حاصل بھی کر سکتا ہے، اس کا فیصلہ بناتے وقت ہوتا ہے اور بعد میں تبدیل نہیں کیا جا سکتا۔ یہ لاگ اِن نہیں کر سکتا، آپ کا اکاؤنٹ تبدیل نہیں کر سکتا اور رسائی ٹوکنز کا انتظام نہیں کر سکتا۔</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>نام</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>درست تا</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>ترمیم کی اجازت</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>حساس ڈیٹا حاصل کرنے کی اجازت</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>رسائی ٹوکن بنائیں</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>نیا رسائی ٹوکن ابھی کاپی کریں۔ یہ دوبارہ نہیں دکھایا جائے گا۔ اس کی Id بھی نوٹ کر لیں، نیچے دی گئی فہرست ٹوکن کو صرف اس کی Id سے پہچانتی ہے۔</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>Id</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>رسائی ٹوکن</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>آپ نے ابھی تک کوئی رسائی ٹوکن نہیں بنایا۔</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>نام</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>Id</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>میعاد ختم ہونے کی تاریخ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>کبھی نہیں</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>ترمیم کی اجازت</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>ہاں</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>نہیں</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>حساس ڈیٹا حاصل کرنے کی اجازت</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>اختیارات</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>رسائی ٹوکن حذف کریں</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -224,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>حذف</target>
+        <target>حذف کریں</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -233,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>کیا آپ اس چیز کو حذف کرنا چاہتے ہیں ؟?</target>
+        <target>کیا آپ اس آئٹم کو حذف کرنا چاہتے ہیں؟</target>
       </segment>
     </unit>
     <unit id="no">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>دستاویز/دستاویزات</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -269,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>ملتاٹا</target>
+        <target>میٹا ڈیٹا</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>اس دستاویز کی ذخیرہ کاری کے لیے کسی بھی رسم الخط کا تعین نہیں کیا گیا۔.</target>
+        <target>اس دستاویز کے اسٹوریج مقام کے لیے کوئی حسب ضرورت میٹا ڈیٹا فیلڈ متعین نہیں ہے۔</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -287,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>جگہ</target>
+        <target>مقرر نہیں</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -314,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>اس دستاویز کا میٹاڈا نہیں بدلا جا سکا۔.</target>
+        <target>اس دستاویز کا میٹا ڈیٹا تبدیل نہیں کیا جا سکا۔</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -323,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>پیشگی منظر</target>
+        <target>پیش منظر</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -332,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>پیشگی منظر</target>
+        <target>بڑا پیش منظر</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>دوبارہ شروع</target>
+        <target>برقرار رکھنے کی مدت</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>جتنی دیر قبل اس دستاویز کو حذف نہیں کیا جانا چاہیے وہ مستقبل میں موجود ہے، اس دستاویز کو حذف نہیں کیا جا سکتا۔ جب اس کو حذف کرنا چاہیے تو اسے خودبخود ختم کر دیا جاتا ہے۔.</target>
+        <target>جب تک وہ تاریخ مستقبل میں ہے جس سے پہلے دستاویز کو حذف نہیں کیا جا سکتا، دستاویز حذف نہیں کی جا سکتی۔ جب وہ تاریخ آ جائے جس کے بعد اسے حذف کیا جانا ضروری ہے، تو اسے خودکار طور پر حذف کر دیا جاتا ہے۔</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>قبل اس کے کہ خارج نہ کیا جائے</target>
+        <target>اس سے پہلے حذف نہیں کیا جا سکتا</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -368,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>اس کے بعد حذف ہونا ضروری ہے</target>
+        <target>اس کے بعد حذف کرنا لازم ہے</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>محفوظ کریں</target>
+        <target>برقرار رکھنے کی مدت محفوظ کریں</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>اِس دستاویز کو بدل نہیں دیا جا سکتا تھا ۔.</target>
+        <target>اس دستاویز کی برقرار رکھنے کی مدت تبدیل نہیں کی جا سکی۔</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>وائیرڈ</target>
+        <target>Id</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -404,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>تفصیل</target>
+        <target>پیش منظر</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -413,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>فائلز</target>
+        <target>عنوان</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -422,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>خلق کیا گیا ہے۔</target>
+        <target>تخلیق کی تاریخ</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -431,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>آخری ترمیم شدہ</target>
+        <target>آخری ترمیم</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -449,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>تاج</target>
+        <target>ٹیگز</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>ابھی تک اس دستاویز میں کوئی ٹیگ نہیں لگایا گیا ہے۔.</target>
+        <target>اس دستاویز کو ابھی تک کوئی ٹیگ تفویض نہیں کیا گیا۔</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>دستاویز سے ٹیکس ہٹا دیں</target>
+        <target>دستاویز سے ٹیگ ہٹائیں</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>ٹیگ بنانا</target>
+        <target>موجودہ ٹیگ</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>طےشدہ</target>
+        <target>ٹیگ تفویض کریں</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -512,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>بنائیں اور بنائیں</target>
+        <target>بنائیں اور تفویض کریں</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -521,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>اس دستاویز کے ٹیکس تبدیل نہیں کیے جا سکے۔.</target>
+        <target>اس دستاویز کے ٹیگز تبدیل نہیں کیے جا سکے۔</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -530,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>حالیہ دستاویز</target>
+        <target>تازہ ترین دستاویزات</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -539,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>اپ لوڈ شدہ دستاویز</target>
+        <target>دستاویز اپ لوڈ کریں</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -548,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>تمام دستاویز</target>
+        <target>تمام دستاویزات</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>ٹریلر مرتب کرو</target>
+        <target>فولڈر میں ترمیم کریں</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -575,7 +767,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>فائلز</target>
+        <target>عنوان</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -584,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>روکیں</target>
       </segment>
     </unit>
     <unit id="save">
@@ -612,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>مرتب</target>
+        <target>ترمیم کریں</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -622,7 +814,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>حذف</target>
+        <target>حذف کریں</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -631,7 +823,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>دستاویز مرتب کریں</target>
+        <target>دستاویز میں ترمیم کریں</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -640,7 +832,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>فائلز</target>
+        <target>عنوان</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -649,7 +841,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>ہدایات دیکھیں</target>
+        <target>دستاویز دیکھیں</target>
       </segment>
     </unit>
     <unit id="download">
@@ -658,7 +850,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>اوپر لکھیں</target>
+        <target>ڈاؤن لوڈ کریں</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -667,7 +859,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>جگہ</target>
+        <target>اسٹوریج مقام شامل کریں</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>بین الاقوامی علاقہ جات -</target>
+        <target>حسب ضرورت میٹا ڈیٹا فیلڈز</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>ابھی تک اس ذخیرہ کاری کے لیے کوئی رسمی میٹاڈاٹا-فیلڈس مقرر نہیں کیے گئے ہیں۔.</target>
+        <target>اس اسٹوریج مقام کے لیے ابھی تک کوئی حسب ضرورت میٹا ڈیٹا فیلڈ متعین نہیں ہے۔</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -694,7 +886,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>فیلڈ-نام</target>
+        <target>فیلڈ کا نام</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -703,7 +895,7 @@
       </notes>
       <segment state="translated">
         <source>Save name</source>
-        <target>محفوظ کریں</target>
+        <target>نام محفوظ کریں</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
@@ -712,7 +904,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>منسوخ</target>
+        <target>منسوخ کریں</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -721,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>نام metadata-field</target>
+        <target>میٹا ڈیٹا فیلڈ کا نام تبدیل کریں</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -730,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>میتادا-فیلڈ کو ہٹا دو</target>
+        <target>میٹا ڈیٹا فیلڈ ہٹائیں</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -757,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>جی ہاں/کچھ نہیں</target>
+        <target>ہاں/نہیں</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -766,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>تعداد</target>
+        <target>عدد</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>ذخیرہ کرنے کے عمل کا صرف ایک موڈٹر اس کے میٹاڈاٹا-فیلڈ تبدیل کر سکتا ہے۔.</target>
+        <target>صرف اسٹوریج مقام کا ماڈریٹر اس کے میٹا ڈیٹا فیلڈز تبدیل کر سکتا ہے۔</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -802,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>تلاش کی میعاد</target>
+        <target>تلاش کی اصطلاح</target>
       </segment>
     </unit>
     <unit id="search">
@@ -821,7 +1013,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>تاج</target>
+        <target>ٹیگز</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -830,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>ابھی تک کوئی ٹیگ نہیں ہیں۔.</target>
+        <target>ابھی تک کوئی ٹیگ نہیں ہے۔</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -867,7 +1059,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>منسوخ</target>
+        <target>منسوخ کریں</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -876,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>عالمی</target>
+        <target>عمومی</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -930,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>یہ ٹیگ تبدیل نہیں ہو سکا۔.</target>
+        <target>ٹیگ تبدیل نہیں کیا جا سکا۔</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -939,7 +1131,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>صارف-مینو (انگریزی:</target>
+        <target>صارف مینو:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>وہ دستاویزات جن تک آپ کو رسائی حاصل ہے</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>وہ اسٹوریج مقامات جن تک آپ کو رسائی حاصل ہے</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>وہ اسٹوریج مقامات جن کے آپ مالک ہیں</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -958,7 +1177,25 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>لاگ ان</target>
+        <target>لاگ آؤٹ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>غیر مقرر</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>مقرر نہیں۔ ڈیفالٹ:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -967,7 +1204,16 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>رنگوں کی تدبیر</target>
+        <target>رنگوں کی اسکیم</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>سسٹم</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -986,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>وقت معین</target>
+        <target>وقت کی شکل</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -995,7 +1241,7 @@
       </notes>
       <segment state="translated">
         <source>ISO 8601</source>
-        <target>آئی ایس</target>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
@@ -1004,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>امریکہ</target>
+        <target>امریکی</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1023,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>نیا دستاویزات کے لیے فولڈر</target>
+        <target>نئی دستاویزات کے لیے ڈیفالٹ فولڈر</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1032,7 +1278,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>کچھ نہیں</target>
+        <target>کوئی نہیں</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1041,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>دستاویزات میلہ-دتیہ (انگریزی:</target>
+        <target>دستاویز کا میٹا ڈیٹا:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1050,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>عنوان :</target>
+        <target>عنوان:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1059,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>آئی ڈی:</target>
+        <target>Id:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1068,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>کرناٹک آئی ڈی:</target>
+        <target>تکنیکی Id:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1077,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>فائلز</target>
+        <target>فائل کا نام:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1086,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>اصل نام</target>
+        <target>اصل فائل کا نام:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1095,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>ا تصال:</target>
+        <target>درآمد کی تاریخ:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1104,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>نسخہ:</target>
+        <target>ورژن:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1113,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>نسخہ:</target>
+        <target>ورژن کی تاریخ:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>آی-ایس-ایس-</target>
+        <target>AI خلاصہ:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generate AI-sumary</target>
+        <target>AI خلاصہ بنائیں</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>General AI-Sumary ..</target>
+        <target>AI خلاصہ بنایا جا رہا ہے…</target>
       </segment>
     </unit>
   </file>

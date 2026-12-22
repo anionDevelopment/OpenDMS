@@ -4,6 +4,7 @@ using GRYLibrary.Core.APIServer.Services.Interfaces;
 using GRYLibrary.Core.APIServer.Services.Logger;
 using GRYLibrary.Core.APIServer.Services.Res;
 using GRYLibrary.Core.APIServer.Settings;
+using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.Exceptions;
 using GRYLibrary.Core.Logging.GeneralPurposeLogger;
@@ -203,7 +204,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     throw new NotAuthorizedException();
                 }
-                Model.BusinessTypes.User newUser = Model.BusinessTypes.User.Create(username, password == null ? null : this._AuthenticationService.Hash(password), this._TimeService);
+                Model.BusinessTypes.User newUser = Model.BusinessTypes.User.Create(username, this._AuthenticationService.Hash(password), this._TimeService);
                 this.AddNewUser(newUser);
                 this._AuditLog.Logger.Log($"User with id {newUser.Id} registered.", Microsoft.Extensions.Logging.LogLevel.Information);
                 return newUser.Id;
@@ -477,6 +478,21 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
+        public UserStatisticsDTO GetStatisticsOfUser(string userId)
+        {
+            //a deleted document (soft- or hard-deleted) and an outdated version are not counted. this is the same filter the latest-documents-list and the search apply.
+            int amountOfAccessibleDocuments = this._Persistence
+                .GetAllDocumentIds()
+                .Where(documentId => this.UserIsAllowedToViewContent(userId, documentId))
+                .Select(documentId => this.GetDocumentPreview(userId, documentId))
+                .Count(document => document.IsLatestVersion && !document.IsHardDeleted && !document.IsSoftDeleted);
+            List<string> storageLocationIds = this._Persistence.GetAllStorageLocationIds().ToList();
+            int amountOfAccessibleStorageLocations = storageLocationIds.Count(storageLocationId => this.UserIsAllowedToViewStorageLocation(userId, storageLocationId));
+            int amountOfOwnedStorageLocations = storageLocationIds.Count(storageLocationId => this._Persistence.UserIsOwnerOfStorageLocation(userId, storageLocationId));
+            return new UserStatisticsDTO(amountOfAccessibleDocuments, amountOfAccessibleStorageLocations, amountOfOwnedStorageLocations);
+        }
+
+        /// <inheritdoc />
         public void UpdateDocumentTitle(string requesterUserId, string documentId, string newTitle)
         {
             lock (_LockObject)
@@ -616,21 +632,83 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public string GetThemeOfUser(string userId)
+        public GeneratedUserAccessToken GenerateUserAccessToken(string userId, string? name, DateTimeOffset? expiredMoment, AccessTokenPermissions permissions)
         {
-            // A value which is not stored (or which is not valid anymore because the set of the accepted values
-            // changed) is treated as the default, so that the user-interface never has to deal with an unknown value.
+            string? trimmedName = string.IsNullOrWhiteSpace(name) ? null : name.Trim();
+            if (trimmedName != null && CodeUnitSpecificConstants.UserAccessTokenMaximalNameLength < trimmedName.Length)
+            {
+                throw new BadRequestException($"The name of an access-token must not be longer than {CodeUnitSpecificConstants.UserAccessTokenMaximalNameLength} characters.");
+            }
+            if (expiredMoment.HasValue && expiredMoment.Value <= this._TimeService.GetCurrentTimeInUTCAsDateTimeOffset())
+            {
+                throw new BadRequestException("The expiration-moment of an access-token must be in the future.");
+            }
+            string value = GRYLibrary.Core.Misc.Utilities.GenerateSecureRandomValue(CodeUnitSpecificConstants.UserAccessTokenPrefix, CodeUnitSpecificConstants.UserAccessTokenAmountOfRandomCharacters);
+            UserAccessToken token = new UserAccessToken(GRYLibrary.Core.Misc.Utilities.GenerateSecureRandomValue(), userId, trimmedName, HashUserAccessTokenValue(value), expiredMoment, permissions);
+            this._Persistence.AddUserAccessToken(token);
+            this._AuditLog.Logger.Log($"User with id {userId} generated the access-token with id {token.Id} (allowed to modify: {permissions.IsAllowedToModify}, allowed to retrieve sensitive data: {permissions.IsAllowedToRetrieveSensitiveData}).", Microsoft.Extensions.Logging.LogLevel.Information);
+            return new GeneratedUserAccessToken(token, value);
+        }
+
+        /// <inheritdoc />
+        public IList<UserAccessToken> GetUserAccessTokensOfUser(string userId)
+        {
+            return this._Persistence.GetUserAccessTokensOfUser(userId);
+        }
+
+        /// <inheritdoc />
+        public void DeleteUserAccessToken(string userId, string userAccessTokenId)
+        {
+            if (!this._Persistence.DeleteUserAccessToken(userId, userAccessTokenId))
+            {
+                throw new KeyNotFoundException($"The user has no access-token with id '{userAccessTokenId}'.");
+            }
+            this._AuditLog.Logger.Log($"User with id {userId} deleted the access-token with id {userAccessTokenId}.", Microsoft.Extensions.Logging.LogLevel.Information);
+        }
+
+        /// <inheritdoc />
+        public UserAccessToken? GetUsableUserAccessToken(string value)
+        {
+            if (!value.StartsWith(CodeUnitSpecificConstants.UserAccessTokenPrefix + "_", StringComparison.Ordinal))
+            {
+                return null;
+            }
+            UserAccessToken? token = this._Persistence.GetUserAccessTokenByValueHash(HashUserAccessTokenValue(value));
+            if (token == null || token.IsExpiredAt(this._TimeService.GetCurrentTimeInUTCAsDateTimeOffset()))
+            {
+                return null;
+            }
+            return token;
+        }
+
+        /// <summary>Returns the hex-encoded sha256-hash of the value of an access-token, which is the only thing about the value which is stored.</summary>
+        /// <remarks>A salt is not required because the value is a long random value and not a password chosen by a person.</remarks>
+        private static string HashUserAccessTokenValue(string value)
+        {
+            return GRYLibrary.Core.Misc.Utilities.ByteArrayToHexString(new GRYLibrary.Core.Crypto.SHA256().Hash(GRYLibrary.Core.Misc.Utilities.StringToByteArray(value)));
+        }
+
+        /// <inheritdoc />
+        public string? GetThemeOfUser(string userId)
+        {
+            // A value which is not valid anymore (because the set of the accepted values changed) is treated like a
+            // value which was never chosen, so that the user-interface never has to deal with an unknown value.
             string? value = this._Persistence.GetThemeOfUser(userId);
             if (value == null || !CodeUnitSpecificConstants.Themes.Contains(value))
             {
-                return CodeUnitSpecificConstants.ThemeSystem;
+                return null;
             }
             return value;
         }
 
         /// <inheritdoc />
-        public void SetThemeOfUser(string userId, string theme)
+        public void SetThemeOfUser(string userId, string? theme)
         {
+            if (theme == null)
+            {
+                this._Persistence.RemoveThemeOfUser(userId);
+                return;
+            }
             if (!CodeUnitSpecificConstants.Themes.Contains(theme))
             {
                 throw new BadRequestException($"'{theme}' is not a valid color-scheme. Valid are: {string.Join(", ", CodeUnitSpecificConstants.Themes)}.");
@@ -639,20 +717,56 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public TimeFormat GetTimeFormatOfUser(string userId)
+        public TimeFormat? GetTimeFormatOfUser(string userId)
         {
-            return this._Persistence.GetTimeFormatOfUser(userId) ?? TimeFormat.Iso8601;
+            return this._Persistence.GetTimeFormatOfUser(userId);
         }
 
         /// <inheritdoc />
-        public void SetTimeFormatOfUser(string userId, string timeFormat)
+        public void SetTimeFormatOfUser(string userId, string? timeFormat)
+        {
+            if (timeFormat == null)
+            {
+                this._Persistence.RemoveTimeFormatOfUser(userId);
+                return;
+            }
+            this._Persistence.SetTimeFormatOfUser(userId, ParseTimeFormat(timeFormat));
+        }
+
+        private static TimeFormat ParseTimeFormat(string timeFormat)
         {
             //the check for a defined name is required additionally, because the name of a number (for example "7") would be parsed too.
             if (!Enum.TryParse(timeFormat, false, out TimeFormat parsedTimeFormat) || !Enum.IsDefined(parsedTimeFormat) || parsedTimeFormat.ToString() != timeFormat)
             {
                 throw new BadRequestException($"'{timeFormat}' is not a valid time-format. Valid are: {string.Join(", ", Enum.GetNames<TimeFormat>())}.");
             }
-            this._Persistence.SetTimeFormatOfUser(userId, parsedTimeFormat);
+            return parsedTimeFormat;
+        }
+
+        /// <inheritdoc />
+        public string? GetCultureOfUser(string userId)
+        {
+            return this._Persistence.GetCultureOfUser(userId);
+        }
+
+        /// <inheritdoc />
+        public void SetCultureOfUser(string userId, string? culture)
+        {
+            if (culture == null)
+            {
+                this._Persistence.RemoveCultureOfUser(userId);
+                return;
+            }
+            EnsureIsCultureIdentifier(culture);
+            this._Persistence.SetCultureOfUser(userId, culture);
+        }
+
+        private static void EnsureIsCultureIdentifier(string culture)
+        {
+            if (!CodeUnitSpecificConstants.CultureIdentifierRegex().IsMatch(culture))
+            {
+                throw new BadRequestException($"'{culture}' is not a valid culture-identifier. Valid are for example: en, de-AT.");
+            }
         }
 
         /// <inheritdoc />
@@ -676,12 +790,38 @@ namespace OpenDMSBackend.Core.Services
                 this._Persistence.RemoveDefaultContainerOfUser(userId);
                 return;
             }
+            this.EnsureIsUsableAsDefaultContainer(userId, containerId);
+            this._Persistence.SetDefaultContainerOfUser(userId, containerId);
+        }
+
+        private void EnsureIsUsableAsDefaultContainer(string userId, string containerId)
+        {
             //a container which the user is not allowed to change is answered exactly like a container which does not exist, so that the existence of a container can not be found out this way.
             if (!this.IsContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
             {
                 throw new NotAuthorizedException($"No permission to add documents to '{containerId}'.");
             }
-            this._Persistence.SetDefaultContainerOfUser(userId, containerId);
+        }
+
+        /// <inheritdoc />
+        public void SetPreferencesOfUser(string userId, string? timeFormat, string? defaultContainerId, string? culture)
+        {
+            //every value is checked before the first one is stored, so that a refused request does not change a part of the preferences.
+            if (timeFormat != null)
+            {
+                ParseTimeFormat(timeFormat);
+            }
+            if (defaultContainerId != null)
+            {
+                this.EnsureIsUsableAsDefaultContainer(userId, defaultContainerId);
+            }
+            if (culture != null)
+            {
+                EnsureIsCultureIdentifier(culture);
+            }
+            this.SetTimeFormatOfUser(userId, timeFormat);
+            this.SetDefaultContainerOfUser(userId, defaultContainerId);
+            this.SetCultureOfUser(userId, culture);
         }
 
         private bool IsContainer(string contentId)

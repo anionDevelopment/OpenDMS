@@ -194,6 +194,42 @@ components:
             document is added or changed.
           type: boolean
       type: object
+    GenerateUserAccessTokenDTO:
+      additionalProperties: false
+      description: Data transfer object for the request to generate an access-token.
+      properties:
+        expiredMoment:
+          description: The optional moment from which on the token is rejected. It
+            must be in the future.
+          format: date-time
+          nullable: true
+          type: string
+        isAllowedToModify:
+          description: Whether the access-token can be used for operations which modify
+            data. It can not be changed after the token was generated.
+          type: boolean
+        isAllowedToRetrieveSensitiveData:
+          description: Whether the access-token can be used for operations which return
+            sensitive data. It can not be changed after the token was generated.
+          type: boolean
+        name:
+          description: The optional name of the token.
+          nullable: true
+          type: string
+      type: object
+    GeneratedUserAccessTokenDTO:
+      additionalProperties: false
+      description: Data transfer object for a newly generated access-token. It is
+        the only response which contains the value of a token.
+      properties:
+        token:
+          $ref: '#/components/schemas/UserAccessTokenDTO'
+        value:
+          description: The value of the token, which a client sends in the header
+            "X-AccessToken". It is not stored, so it can not be retrieved again.
+          nullable: true
+          type: string
+      type: object
     MetadataFieldDefinitionCreationDTO:
       additionalProperties: false
       description: Data transfer object used to create a new custom metadata-field-definition
@@ -274,6 +310,15 @@ components:
           type: string
         id:
           description: The unique provider id (e.g. "keycloak-1").
+          nullable: true
+          type: string
+      type: object
+    OptionalStringValueDTO:
+      additionalProperties: false
+      description: Data transfer object for a string-value which is optional.
+      properties:
+        value:
+          description: The wrapped string-value, or null if there is none.
           nullable: true
           type: string
       type: object
@@ -408,6 +453,34 @@ components:
           nullable: true
           type: string
       type: object
+    UserAccessTokenDTO:
+      additionalProperties: false
+      description: Data transfer object for an access-token which a user generated.
+        It never contains the value of the token.
+      properties:
+        expiredMoment:
+          description: The moment from which on the token is rejected, or null if
+            it never expires.
+          format: date-time
+          nullable: true
+          type: string
+        id:
+          description: The id of the token.
+          nullable: true
+          type: string
+        isAllowedToModify:
+          description: Whether the access-token can be used for operations which modify
+            data.
+          type: boolean
+        isAllowedToRetrieveSensitiveData:
+          description: Whether the access-token can be used for operations which return
+            sensitive data.
+          type: boolean
+        name:
+          description: The name of the token, or null if it has no name.
+          nullable: true
+          type: string
+      type: object
     UserInformationDTO:
       additionalProperties: false
       properties:
@@ -460,9 +533,15 @@ components:
       type: object
     UserPreferencesDTO:
       additionalProperties: false
-      description: Data transfer object for the preferences which a user chose for
-        themselves.
+      description: 'Data transfer object for the preferences which a user chose for
+        themselves. Every preference is optional: null states that the user did not
+        choose a value.'
       properties:
+        culture:
+          description: The culture-identifier (for example "en" or "de-AT") of the
+            language of the user-interface, or null if the user did not choose one.
+          nullable: true
+          type: string
         defaultContainerId:
           description: The id of the container (a storage-location or a folder) which
             is the default-target for new documents, or null if the user has none.
@@ -470,14 +549,33 @@ components:
           type: string
         timeFormat:
           description: 'The format in which timestamps are shown: "Iso8601", "American"
-            or "European".'
+            or "European", or null if the user did not choose one.'
           nullable: true
           type: string
       type: object
+    UserStatisticsDTO:
+      additionalProperties: false
+      description: Data transfer object for the figures which the dashboard shows
+        to a user about what they can access.
+      properties:
+        amountOfAccessibleDocuments:
+          description: The amount of documents the user is allowed to view. Deleted
+            documents and outdated versions are not counted.
+          format: int32
+          type: integer
+        amountOfAccessibleStorageLocations:
+          description: The amount of storage-locations the user is allowed to view.
+          format: int32
+          type: integer
+        amountOfOwnedStorageLocations:
+          description: The amount of storage-locations the user is an owner of.
+          format: int32
+          type: integer
+      type: object
 info:
   description: OpenDMSBackend is the backend of OpenDMS.
-  title: OpenDMSBackend v4.0.7 API documentation
-  version: v4.0.7
+  title: OpenDMSBackend v4.0.8 API documentation
+  version: v4.0.8
 openapi: 3.0.4
 paths:
   /API/Other/Maintenance/AvailabilityCheck:
@@ -2134,6 +2232,113 @@ paths:
         from Gravatar. Requires administrator privileges.
       tags:
       - ProfilePicture
+  /API/v4/UserController/DeleteAccessToken/{accessTokenId}:
+    delete:
+      parameters:
+      - description: The id of the token.
+        in: path
+        name: accessTokenId
+        required: true
+        schema:
+          type: string
+      - description: Access Token
+        in: header
+        name: X-AccessToken
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          description: OK
+        '404':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProblemDetails'
+            text/json:
+              schema:
+                $ref: '#/components/schemas/ProblemDetails'
+            text/plain:
+              schema:
+                $ref: '#/components/schemas/ProblemDetails'
+          description: Not Found
+      summary: Deletes an access-token of the currently authenticated user. A client
+        which uses it is rejected from then on.
+      tags:
+      - User
+  /API/v4/UserController/GenerateAccessToken:
+    post:
+      parameters:
+      - description: Access Token
+        in: header
+        name: X-AccessToken
+        required: true
+        schema:
+          type: string
+      requestBody:
+        content:
+          application/*+json:
+            schema:
+              $ref: '#/components/schemas/GenerateUserAccessTokenDTO'
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GenerateUserAccessTokenDTO'
+          text/json:
+            schema:
+              $ref: '#/components/schemas/GenerateUserAccessTokenDTO'
+        description: The optional name and the optional expiration-moment of the token.
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/GeneratedUserAccessTokenDTO'
+            text/json:
+              schema:
+                $ref: '#/components/schemas/GeneratedUserAccessTokenDTO'
+            text/plain:
+              schema:
+                $ref: '#/components/schemas/GeneratedUserAccessTokenDTO'
+          description: OK
+      summary: 'Generates a new access-token for the currently authenticated user.
+        A client can send its value instead of the access-token of a login and can
+        then do
+
+        everything the user can do, except the actions of this controller.'
+      tags:
+      - User
+  /API/v4/UserController/GetAccessTokens:
+    get:
+      parameters:
+      - description: Access Token
+        in: header
+        name: X-AccessToken
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                items:
+                  $ref: '#/components/schemas/UserAccessTokenDTO'
+                type: array
+            text/json:
+              schema:
+                items:
+                  $ref: '#/components/schemas/UserAccessTokenDTO'
+                type: array
+            text/plain:
+              schema:
+                items:
+                  $ref: '#/components/schemas/UserAccessTokenDTO'
+                type: array
+          description: OK
+      summary: Returns the access-tokens which the currently authenticated user generated,
+        including the expired ones. The values of the tokens are not returned.
+      tags:
+      - User
   /API/v4/UserController/GetAllRoles:
     get:
       parameters:
@@ -2269,13 +2474,13 @@ paths:
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/StringValueDTO'
+                $ref: '#/components/schemas/OptionalStringValueDTO'
             text/json:
               schema:
-                $ref: '#/components/schemas/StringValueDTO'
+                $ref: '#/components/schemas/OptionalStringValueDTO'
             text/plain:
               schema:
-                $ref: '#/components/schemas/StringValueDTO'
+                $ref: '#/components/schemas/OptionalStringValueDTO'
           description: OK
       summary: Returns the color-scheme which the currently authenticated user chose.
       tags:
@@ -2329,6 +2534,32 @@ paths:
           description: OK
       summary: Returns the preferences which the currently authenticated user chose
         for themselves.
+      tags:
+      - User
+  /API/v4/UserController/GetUserStatistics:
+    get:
+      parameters:
+      - description: Access Token
+        in: header
+        name: X-AccessToken
+        required: true
+        schema:
+          type: string
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserStatisticsDTO'
+            text/json:
+              schema:
+                $ref: '#/components/schemas/UserStatisticsDTO'
+            text/plain:
+              schema:
+                $ref: '#/components/schemas/UserStatisticsDTO'
+          description: OK
+      summary: Returns the figures which the dashboard shows to the currently authenticated
+        user about what they can access.
       tags:
       - User
   /API/v4/UserController/Login:
@@ -2474,14 +2705,16 @@ paths:
         content:
           application/*+json:
             schema:
-              $ref: '#/components/schemas/StringValueDTO'
+              $ref: '#/components/schemas/OptionalStringValueDTO'
           application/json:
             schema:
-              $ref: '#/components/schemas/StringValueDTO'
+              $ref: '#/components/schemas/OptionalStringValueDTO'
           text/json:
             schema:
-              $ref: '#/components/schemas/StringValueDTO'
-        description: 'The color-scheme to store: "system", "light" or "dark".'
+              $ref: '#/components/schemas/OptionalStringValueDTO'
+        description: 'The color-scheme to store: "system", "light" or "dark". Without
+          a value the color-scheme of the user is removed, so that the user has not
+          chosen one anymore.'
       responses:
         '200':
           description: OK
@@ -2511,8 +2744,9 @@ paths:
               $ref: '#/components/schemas/UserPreferencesDTO'
         description: The preferences to store. The time-format is "Iso8601", "American"
           or "European". The default-container is the id of a storage-location or
-          folder which the user is allowed to change; without one the default-container
-          is removed.
+          folder which the user is allowed to change. The culture is a culture-identifier
+          like "en" or "de-AT". A preference which is null is removed, so that the
+          user has not chosen a value for it anymore.
       responses:
         '200':
           description: OK

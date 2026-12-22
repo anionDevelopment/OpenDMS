@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="zh">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>管理员菜单 :</target>
+        <target>管理菜单：</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,23 +16,25 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>行政仪表板</target>
+        <target>管理仪表板</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:5,7</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Self-registration is enabled</source>
+        <target>已启用自助注册</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
       <notes>
         <note category="location">src/app/modules/admin-area/admin-dashboard/admin-dashboard.component.html:8,11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
+        <target>如果可用，使用来自 Gravatar 的用户头像</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -60,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>用户工作!</target>
+        <target>用户可用！</target>
       </segment>
     </unit>
     <unit id="users">
@@ -76,8 +78,9 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:4,5</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
+        <target>列出了所有用户。勾选的复选框表示该用户属于该用户组。</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -93,8 +96,9 @@
       <notes>
         <note category="location">src/app/modules/admin-area/users-list/users-list.component.html:9,11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Groups</source>
+        <target>用户组</target>
       </segment>
     </unit>
     <unit id="hint_not_authenticated">
@@ -103,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>你必须被认证为这个动作.</target>
+        <target>此操作需要先通过身份验证。</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -112,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>您没有被授权这样做 .</target>
+        <target>您无权执行此操作。</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -139,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>示例:约翰多</target>
+        <target>示例：johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -164,48 +168,246 @@
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:25,26</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Login with</source>
+        <target>登录方式</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
       <notes>
         <note category="location">src/app/modules/home-page/login-form/login-form.component.html:35,37</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Login with selected provider</source>
+        <target>使用所选提供商登录</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.html:3,5</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Completing login, please wait...</source>
+        <target>正在完成登录，请稍候...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:34</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
+        <target>缺少 OIDC 回调参数。</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:39</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
+        <target>OIDC 状态无效。请重新登录。</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
       <notes>
         <note category="location">src/app/modules/home-page/oidc-callback/oidc-callback.component.ts:56</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Login failed. Please try again.</source>
+        <target>登录失败。请重试。</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>访问令牌</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>访问令牌允许脚本或应用等客户端在无需您的用户名和密码的情况下代表您操作。它可以读取非敏感数据。是否还可以修改和获取文档内容等敏感数据，在生成时选择，之后无法更改。它不能用于登录、更改您的账户或管理访问令牌。</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>名称</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>有效期至</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>允许修改</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>允许获取敏感数据</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>生成访问令牌</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>请立即复制新的访问令牌。它不会再次显示。同时请记下其 ID，下面的列表仅通过 ID 标识该令牌。</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>访问令牌</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>您尚未生成访问令牌。</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>名称</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>过期时间</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>从不</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>允许修改</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>是</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>否</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>允许获取敏感数据</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>选项</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>删除访问令牌</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -223,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>您要删除此项目吗 ?</target>
+        <target>要删除此项目吗？</target>
       </segment>
     </unit>
     <unit id="no">
@@ -232,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>没有</target>
+        <target>否</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -241,7 +443,7 @@
       </notes>
       <segment state="translated">
         <source>Yes</source>
-        <target>对</target>
+        <target>是</target>
       </segment>
     </unit>
     <unit id="content_view_document_count">
@@ -250,55 +452,61 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>个文档</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:2,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Metadata</source>
+        <target>元数据</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
+        <target>此文档的存储位置未定义自定义元数据字段。</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:14,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Not set</source>
+        <target>未设置</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:15,16</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Yes</source>
+        <target>是</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_false">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:16,18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>No</source>
+        <target>否</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-metadata/document-metadata.component.html:27,30</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
+        <target>无法更改此文档的元数据。</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -316,55 +524,61 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>大预览</target>
+        <target>大图预览</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:2,3</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Retention</source>
+        <target>保留期限</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:3,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
+        <target>只要禁止删除该文档的日期仍在未来，就无法删除该文档。到达必须删除的日期后，该文档将被自动删除。</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:6,7</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must not be deleted before</source>
+        <target>在此日期前不得删除</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:10,11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Must be deleted after</source>
+        <target>必须在此日期后删除</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:13,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save retention</source>
+        <target>保存保留期限</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-retention/document-retention.component.html:16,18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The retention of this document could not be changed.</source>
+        <target>无法更改此文档的保留期限。</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -373,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>编号</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -425,72 +639,81 @@
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:2,3</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Tags</source>
+        <target>标签</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
+        <target>此文档尚未分配标签。</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:11</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Remove tag from document</source>
+        <target>从文档中移除标签</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:20,21</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Existing tag</source>
+        <target>现有标签</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:27,29</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Assign tag</source>
+        <target>分配标签</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:31,32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>New tag</source>
+        <target>新标签</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:35,36</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color</source>
+        <target>颜色</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:44,46</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Create and assign</source>
+        <target>创建并分配</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/document-tags/document-tags.component.html:47,50</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The tags of this document could not be changed.</source>
+        <target>无法更改此文档的标签。</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -499,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>最近文件</target>
+        <target>最新文档</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -553,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>中止</target>
+        <target>取消</target>
       </segment>
     </unit>
     <unit id="save">
@@ -654,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>此存储位置尚未定义自定义元数据域 .</target>
+        <target>此存储位置尚未定义自定义元数据字段。</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -670,24 +893,27 @@
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:14,15</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save name</source>
+        <target>保存名称</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:15,17</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>取消</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:20</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Rename metadata-field</source>
+        <target>重命名元数据字段</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -723,23 +949,25 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>有/无</target>
+        <target>是/否</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:41,42</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Number</source>
+        <target>数字</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
       <notes>
         <note category="location">src/app/modules/user-area/metadata-fields/metadata-fields.component.html:42,44</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Date and time</source>
+        <target>日期和时间</target>
       </segment>
     </unit>
     <unit id="metadata_field_add">
@@ -757,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>只有存储位置的主持人才能更改其元数据域.</target>
+        <target>只有存储位置的版主才能更改其元数据字段。</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -774,32 +1002,36 @@
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
         <note category="location">src/app/modules/user-area/search/search.component.html:5</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Search</source>
+        <target>搜索</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:2,4</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Tags</source>
+        <target>标签</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:4,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>There are no tags yet.</source>
+        <target>尚无标签。</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:11,12</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Name</source>
+        <target>名称</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -807,80 +1039,90 @@
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:15,16</note>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:50,51</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color</source>
+        <target>颜色</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:24,25</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Save tag</source>
+        <target>保存标签</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:25,27</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Cancel</source>
+        <target>取消</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:29,31</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>global</source>
+        <target>全局</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:31,32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>own</source>
+        <target>自有</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:33</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Change tag</source>
+        <target>更改标签</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:36</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Delete tag</source>
+        <target>删除标签</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:46,47</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>New tag</source>
+        <target>新标签</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:59,61</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Create tag</source>
+        <target>创建标签</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
       <notes>
         <note category="location">src/app/modules/user-area/tag-management/tag-management.component.html:62,64</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>The tag could not be changed.</source>
+        <target>无法更改标签。</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -889,7 +1131,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>用户菜单 :</target>
+        <target>用户菜单：</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>您有权访问的文档</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>您有权访问的存储位置</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>您拥有的存储位置</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -899,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>哈罗</target>
+        <target>你好</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -911,20 +1180,49 @@
         <target>注销</target>
       </segment>
     </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>未设置</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>未设置。默认值：</target>
+      </segment>
+    </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Color scheme</source>
+        <target>配色方案</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>系统</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:9,10</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Language</source>
+        <target>语言</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -932,32 +1230,36 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:14,16</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:16</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Time format</source>
+        <target>时间格式</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:18</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>ISO 8601</source>
+        <target>ISO 8601</target>
       </segment>
     </unit>
     <unit id="time_format_american">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:21</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>American</source>
+        <target>美式</target>
       </segment>
     </unit>
     <unit id="time_format_european">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:24</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>European</source>
+        <target>欧式</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -965,16 +1267,18 @@
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:30,32</note>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:32</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>Default folder for new documents</source>
+        <target>新文档的默认文件夹</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:33,34</note>
       </notes>
-      <segment>
+      <segment state="translated">
         <source>None</source>
+        <target>无</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -983,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>文档元数据 :</target>
+        <target>文档元数据：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -992,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>标题 :</target>
+        <target>标题：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1001,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>编号:</target>
+        <target>ID：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1010,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>技术标识:</target>
+        <target>技术 ID：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1019,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>文件名 :</target>
+        <target>文件名：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1028,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>原始文件名 :</target>
+        <target>原始文件名：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1037,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>导入日期 :</target>
+        <target>导入日期：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1046,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>版本 :</target>
+        <target>版本：</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1055,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>版本日期:</target>
+        <target>版本日期：</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1064,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>大赦国际摘要:</target>
+        <target>AI 摘要：</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1082,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>生成 AI 总结..</target>
+        <target>正在生成 AI 摘要…</target>
       </segment>
     </unit>
   </file>

@@ -1,6 +1,6 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { UserDataService } from '../../../services/user-data.service';
-import { NamesOfUser } from '../user-display-name/user-display-name';
+import { UserService, UserStatisticsDTO } from '../../../generated/open-dms-backend';
+import { StorageService } from '../../../services/storage.service';
 
 @Component({
   selector: 'app-user-dashboard',
@@ -10,10 +10,12 @@ import { NamesOfUser } from '../user-display-name/user-display-name';
   styleUrl: './user-dashboard.component.scss'
 })
 export class UserDashboardComponent {
-  namesOfUser: NamesOfUser | null = null;
-  constructor(userDataService: UserDataService) {
-    userDataService.getNamesOfUser().subscribe(namesOfUser => {
-      this.namesOfUser = namesOfUser;
+  /** The figures about what the user can access; null until the backend delivered them. */
+  statistics: UserStatisticsDTO | null = null;
+
+  constructor(storageService: StorageService, userService: UserService) {
+    userService.aPIV4UserControllerGetUserStatisticsGet(storageService.getAccessToken()).subscribe(statistics => {
+      this.statistics = statistics;
     });
   }
 }

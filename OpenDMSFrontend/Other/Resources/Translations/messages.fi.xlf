@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="fi">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>Ylläpitovalikko:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin kojelauta</target>
+        <target>Ylläpidon kojelauta</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Itserekisteröinti on käytössä</target>
+        <target>Itserekisteröityminen on käytössä</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Käytä Gravatarin käyttäjien profiilikuvia, jos saatavilla</target>
+        <target>Käytä käyttäjien profiilikuvia Gravatarista, kun ne ovat saatavilla</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Luo automaattisesti tekoälyn yhteenveto aina kun asiakirjaa lisätään tai muutetaan</target>
+        <target>Luo tekoälytiivistelmä automaattisesti aina, kun asiakirja lisätään tai sitä muutetaan</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>käyttäjät</target>
+        <target>Käyttäjät</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Jokainen käyttäjä on listattu. Valittu ruutu tarkoittaa, että käyttäjä on kyseisen ryhmän jäsen.</target>
+        <target>Kaikki käyttäjät on lueteltu. Valittu ruutu tarkoittaa, että käyttäjä on kyseisen ryhmän jäsen.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Teidät on todistettava oikeaksi.</target>
+        <target>Sinun on kirjauduttava sisään tätä toimintoa varten.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Teillä ei ole valtuuksia tähän.</target>
+        <target>Sinulla ei ole oikeutta tähän toimintoon.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Kohdetta ei löytynyt</target>
+        <target>Sivua ei löytynyt</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Esimerkki: Johndoe</target>
+        <target>Esimerkki: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Kirjaudu sisään</target>
+        <target>Kirjaudu palvelulla</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Kirjaudu sisään valitun palveluntarjoajan kanssa</target>
+        <target>Kirjaudu valitulla palveluntarjoajalla</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Täydellinen sisäänkirjautuminen, ole hyvä ja odota...</target>
+        <target>Viimeistellään kirjautumista, odota...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>OIDC-hälytysparametri puuttuu.</target>
+        <target>OIDC-callback-parametrit puuttuvat.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -216,6 +216,198 @@
       <segment state="translated">
         <source>Login failed. Please try again.</source>
         <target>Kirjautuminen epäonnistui. Yritä uudelleen.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Käyttöoikeustunnukset</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>Käyttöoikeustunnuksen avulla asiakasohjelma, kuten skripti tai sovellus, voi toimia puolestasi ilman käyttäjätunnustasi ja salasanaasi. Se voi lukea tietoja, jotka eivät ole arkaluonteisia. Se, voiko se myös muokata ja hakea arkaluonteisia tietoja, kuten asiakirjojen sisältöä, valitaan tunnusta luotaessa, eikä sitä voi muuttaa jälkikäteen. Tunnuksella ei voi kirjautua sisään, muuttaa tiliäsi tai hallita käyttöoikeustunnuksia.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Nimi</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Voimassa asti</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Saa muokata</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Saa hakea arkaluonteisia tietoja</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Luo käyttöoikeustunnus</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Kopioi uusi käyttöoikeustunnus nyt. Sitä ei näytetä uudelleen. Merkitse muistiin myös sen ID, sillä alla oleva luettelo tunnistaa tunnuksen vain ID:n perusteella.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Käyttöoikeustunnus</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Et ole vielä luonut käyttöoikeustunnusta.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Nimi</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Vanhenee</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Ei koskaan</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Saa muokata</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Kyllä</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Ei</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Saa hakea arkaluonteisia tietoja</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Valinnat</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Poista käyttöoikeustunnus</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>asiakirjaa</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Tämän asiakirjan tallentamista varten ei ole määritelty mukautettuja metatietokenttiä.</target>
+        <target>Tämän asiakirjan tallennuspaikalle ei ole määritetty mukautettuja metatietokenttiä.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Säilyttäminen</target>
+        <target>Säilytys</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Asiakirjaa ei voida poistaa niin kauan kuin ajankohta, jota ennen asiakirjaa ei saa poistaa, on tulevaisuudessa. Kun päivämäärä, jonka jälkeen se on poistettava, on saavutettu, se poistetaan automaattisesti.</target>
+        <target>Asiakirjaa ei voi poistaa niin kauan kuin päivämäärä, ennen jota asiakirjaa ei saa poistaa, on tulevaisuudessa. Kun päivämäärä, jonka jälkeen asiakirja on poistettava, saavutetaan, se poistetaan automaattisesti.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -368,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>On poistettava</target>
+        <target>On poistettava viimeistään</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Tallenna säilyttäminen</target>
+        <target>Tallenna säilytys</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Asiakirjan säilyttämistä ei voitu muuttaa.</target>
+        <target>Tämän asiakirjan säilytystä ei voitu muuttaa.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Tunniste</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -413,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Nimi</target>
+        <target>Otsikko</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Tähän asiakirjaan ei ole vielä annettu tunnisteita.</target>
+        <target>Tähän asiakirjaan ei ole vielä liitetty tunnisteita.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Poista tagi asiakirjasta</target>
+        <target>Poista tunniste asiakirjasta</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Määritystunniste</target>
+        <target>Liitä tunniste</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -512,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Luo ja määritä</target>
+        <target>Luo ja liitä</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -539,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Lataa asiakirja</target>
+        <target>Lähetä asiakirja</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -557,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Etsi</target>
+        <target>Haku</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Muokkaa konttia</target>
+        <target>Muokkaa säiliötä</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -575,7 +767,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Nimi</target>
+        <target>Otsikko</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -612,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Muuta</target>
+        <target>Muokkaa</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -640,7 +832,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>Nimi</target>
+        <target>Otsikko</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Omat metatietokentät</target>
+        <target>Mukautetut metatietokentät</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Tälle tallennukselle ei ole vielä määritelty mukautettuja metatietokenttiä.</target>
+        <target>Tälle tallennuspaikalle ei ole vielä määritetty mukautettuja metatietokenttiä.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -766,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Numero</target>
+        <target>Luku</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Vain tallennuksen moderaattori voi muuttaa sen metatietokenttää.</target>
+        <target>Vain tallennuspaikan moderaattori voi muuttaa sen metatietokenttiä.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -812,7 +1004,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Etsi</target>
+        <target>Hae</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -830,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Ei vielä tunnisteita.</target>
+        <target>Tunnisteita ei vielä ole.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -858,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Tallenna tagi</target>
+        <target>Tallenna tunniste</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -876,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>globaali</target>
+        <target>yleinen</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -894,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Vaihda tunnistetta</target>
+        <target>Muokkaa tunnistetta</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -903,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Poista tagi</target>
+        <target>Poista tunniste</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -921,7 +1113,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Luo tagi</target>
+        <target>Luo tunniste</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -930,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>Merkkiä ei voitu muuttaa.</target>
+        <target>Tunnistetta ei voitu muuttaa.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -940,6 +1132,33 @@
       <segment state="translated">
         <source>User-menu:</source>
         <target>Käyttäjävalikko:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Asiakirjat, joihin sinulla on pääsy</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Tallennuspaikat, joihin sinulla on pääsy</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Omistamasi tallennuspaikat</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -961,13 +1180,40 @@
         <target>Kirjaudu ulos</target>
       </segment>
     </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>poista asetus</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Ei asetettu. Oletus:</target>
+      </segment>
+    </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Värimalli</target>
+        <target>Väriteema</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>Järjestelmä</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1013,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Euroopan</target>
+        <target>Eurooppalainen</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1023,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Oletuskansio uusille asiakirjoille</target>
+        <target>Uusien asiakirjojen oletuskansio</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1032,7 +1278,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Ei ole</target>
+        <target>Ei mitään</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1050,7 +1296,7 @@
       </notes>
       <segment state="translated">
         <source>Title:</source>
-        <target>Nimi:</target>
+        <target>Otsikko:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_id_label">
@@ -1059,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>TUNNISTE:</target>
+        <target>ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1068,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Tekninen tunniste:</target>
+        <target>Tekninen ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1095,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Tuonnin päivämäärä:</target>
+        <target>Tuontipäivä:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1104,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>Malli:</target>
+        <target>Versio:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-yhteenveto:</target>
+        <target>Tekoälytiivistelmä:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Luo tekoälyn yhteenveto</target>
+        <target>Luo tekoälytiivistelmä</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Luodaan tekoälyä..</target>
+        <target>Luodaan tekoälytiivistelmää…</target>
       </segment>
     </unit>
   </file>

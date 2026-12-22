@@ -1,0 +1,12 @@
+<div class="setting">
+  <span class="setting-label">{{label}}</span>
+  <ng-content></ng-content>
+  @if (isSet) {
+  <button mat-button type="button" class="setting-unset" (click)="unset.emit()" i18n="@@user.settings.unset">unset</button>
+  } @else {
+  <span class="setting-default">
+    <ng-container i18n="@@user.settings.notset">Not set. Default:</ng-container>
+    &ngsp;{{defaultValue}}
+  </span>
+  }
+</div>

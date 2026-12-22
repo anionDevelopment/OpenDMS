@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="sv">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-meny:</target>
+        <target>Adminmeny:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin Dashboard</target>
+        <target>Adminpanel</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Använd användarnas profilbilder från Gravatar när de är tillgängliga</target>
+        <target>Använd användarnas profilbilder från Gravatar när de finns tillgängliga</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>inställningar</target>
+        <target>Inställningar</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Skapa automatiskt en AI-summär när ett dokument läggs till eller ändras</target>
+        <target>Skapa automatiskt en AI-sammanfattning varje gång ett dokument läggs till eller ändras</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>användare fungerar!</target>
+        <target>Användare fungerar!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>användare</target>
+        <target>Användare</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Varje användare är listad. En checkad ruta innebär att användaren är medlem i gruppen.</target>
+        <target>Alla användare visas. En ikryssad ruta betyder att användaren är medlem i den gruppen.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -89,7 +89,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Namnnamn</target>
+        <target>Namn</target>
       </segment>
     </unit>
     <unit id="users_col_groups">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Du måste autentiseras för denna åtgärd.</target>
+        <target>Du måste vara inloggad för den här åtgärden.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Du är inte auktoriserad för denna åtgärd.</target>
+        <target>Du har inte behörighet för den här åtgärden.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Webbplats som inte hittats</target>
+        <target>Sidan hittades inte</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Exempel: Johndoe</target>
+        <target>Exempel: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Login</target>
+        <target>Logga in</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Slutför inloggningen, vänligen vänta...</target>
+        <target>Inloggningen slutförs, vänta...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Missing OIDC callback parametrar.</target>
+        <target>OIDC-callbackparametrar saknas.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Login misslyckades. Försök igen.</target>
+        <target>Inloggningen misslyckades. Försök igen.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Åtkomsttokens</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>En åtkomsttoken låter en klient, till exempel ett skript eller en app, agera å dina vägnar utan ditt användarnamn och ditt lösenord. Den kan läsa data som inte är känslig. Om den också kan ändra och hämta känsliga data, som innehållet i dokument, väljs när den skapas och kan inte ändras efteråt. Den kan inte logga in, ändra ditt konto eller hantera åtkomsttokens.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Namn</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Giltig till</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Får ändra</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Får hämta känsliga data</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Skapa åtkomsttoken</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Kopiera den nya åtkomsttoken nu. Den visas inte igen. Anteckna även dess ID, listan nedan identifierar token endast med dess ID.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Åtkomsttoken</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Du har inte skapat någon åtkomsttoken ännu.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Namn</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Upphör</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Aldrig</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Får ändra</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Ja</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Nej</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Får hämta känsliga data</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Alternativ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Ta bort åtkomsttoken</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -224,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>Ta bort</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -242,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Ingen</target>
+        <target>Nej</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>dokument</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Inga anpassade metadatafält definieras för lagringslokalisering av detta dokument.</target>
+        <target>Inga egna metadatafält har definierats för det här dokumentets lagringsplats.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -287,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Inte inställd</target>
+        <target>Inte angiven</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -305,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Ingen</target>
+        <target>Nej</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -314,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>Metadata för detta dokument kan inte ändras.</target>
+        <target>Dokumentets metadata kunde inte ändras.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -323,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>förhandsgranskning</target>
+        <target>förhandsvisning</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Lagring</target>
+        <target>Lagringstid</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Så länge det datum innan dokumentet inte får tas bort i framtiden kan dokumentet inte raderas. När det datum efter vilket det måste tas bort, raderas det automatiskt.</target>
+        <target>Så länge datumet före vilket dokumentet inte får tas bort ligger i framtiden kan dokumentet inte tas bort. När datumet efter vilket det måste tas bort nås tas det bort automatiskt.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Måste inte raderas innan</target>
+        <target>Får inte tas bort före</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Spara retention</target>
+        <target>Spara lagringstid</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Lagringen av detta dokument kan inte ändras.</target>
+        <target>Dokumentets lagringstid kunde inte ändras.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -404,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Förhandsgranskning</target>
+        <target>Förhandsvisning</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -422,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Skapad på</target>
+        <target>Skapad</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -431,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Senast redigerad</target>
+        <target>Senast ändrad</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Inga taggar tilldelas detta dokument ännu.</target>
+        <target>Inga taggar har tilldelats det här dokumentet ännu.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>Ta bort tag från dokument</target>
+        <target>Ta bort tagg från dokument</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Befintlig tag</target>
+        <target>Befintlig tagg</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Tilldela taggar</target>
+        <target>Tilldela tagg</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -494,7 +686,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Ny tagga</target>
+        <target>Ny tagg</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -503,7 +695,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Färgfärg</target>
+        <target>Färg</target>
       </segment>
     </unit>
     <unit id="document_tag_create_and_assign">
@@ -521,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>Taggarna i detta dokument kunde inte ändras.</target>
+        <target>Dokumentets taggar kunde inte ändras.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -557,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Sök efter Sök</target>
+        <target>Sök</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Edit container</target>
+        <target>Redigera behållare</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -584,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Abort</target>
+        <target>Avbryt</target>
       </segment>
     </unit>
     <unit id="save">
@@ -612,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Edit</target>
+        <target>Redigera</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -622,7 +814,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Delete</target>
+        <target>Ta bort</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -658,7 +850,7 @@
       </notes>
       <segment state="translated">
         <source>Download</source>
-        <target>Ladda ner</target>
+        <target>Ladda ned</target>
       </segment>
     </unit>
     <unit id="add_storage_location">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Anpassade metadatafält</target>
+        <target>Egna metadatafält</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Inga anpassade metadatafält definieras för denna lagringsplats ännu.</target>
+        <target>Inga egna metadatafält har definierats för den här lagringsplatsen ännu.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -712,7 +904,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Avbokning</target>
+        <target>Avbryt</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -721,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Rename metadatafält</target>
+        <target>Byt namn på metadatafält</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -730,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Ta bort metadatafältet</target>
+        <target>Ta bort metadatafält</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -748,7 +940,7 @@
       </notes>
       <segment state="translated">
         <source>Text</source>
-        <target>Texttext</target>
+        <target>Text</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_boolean">
@@ -766,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Nummernummer</target>
+        <target>Tal</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Endast en moderator för lagringsplatsen kan ändra sina metadatafält.</target>
+        <target>Endast en moderator för lagringsplatsen får ändra dess metadatafält.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -802,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Sök term</target>
+        <target>Sökterm</target>
       </segment>
     </unit>
     <unit id="search">
@@ -812,7 +1004,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Sök efter Sök</target>
+        <target>Sök</target>
       </segment>
     </unit>
     <unit id="tag_management_title">
@@ -839,7 +1031,7 @@
       </notes>
       <segment state="translated">
         <source>Name</source>
-        <target>Namnnamn</target>
+        <target>Namn</target>
       </segment>
     </unit>
     <unit id="tag_management_color_label">
@@ -849,7 +1041,7 @@
       </notes>
       <segment state="translated">
         <source>Color</source>
-        <target>Färgfärg</target>
+        <target>Färg</target>
       </segment>
     </unit>
     <unit id="tag_management_save">
@@ -858,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>Spara taggar</target>
+        <target>Spara tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -867,7 +1059,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Avbokning</target>
+        <target>Avbryt</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -876,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>globalt globalt globalt globalt</target>
+        <target>global</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -885,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>egna</target>
+        <target>egen</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -894,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>Ändra taggen</target>
+        <target>Ändra tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -903,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Delete tag</target>
+        <target>Ta bort tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -912,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>Ny tagga</target>
+        <target>Ny tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -921,7 +1113,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>Skapa tag</target>
+        <target>Skapa tagg</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -942,6 +1134,33 @@
         <target>Användarmeny:</target>
       </segment>
     </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Dokument du har åtkomst till</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Lagringsplatser du har åtkomst till</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Lagringsplatser du äger</target>
+      </segment>
+    </unit>
     <unit id="hello_user">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:3,4</note>
@@ -949,7 +1168,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Hello</target>
+        <target>Hej</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -958,7 +1177,25 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Logout</target>
+        <target>Logga ut</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>ej angiven</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Inte angiven. Standard:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -967,7 +1204,16 @@
       </notes>
       <segment state="translated">
         <source>Color scheme</source>
-        <target>Färgsystem</target>
+        <target>Färgschema</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>System</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -976,7 +1222,7 @@
       </notes>
       <segment state="translated">
         <source>Language</source>
-        <target>Språkspråk</target>
+        <target>Språk</target>
       </segment>
     </unit>
     <unit id="user.settings.timeformat">
@@ -986,7 +1232,7 @@
       </notes>
       <segment state="translated">
         <source>Time format</source>
-        <target>Time format</target>
+        <target>Tidsformat</target>
       </segment>
     </unit>
     <unit id="time_format_iso8601">
@@ -1004,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Amerikansk amerikansk</target>
+        <target>Amerikansk</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1013,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Europeiska</target>
+        <target>Europeisk</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1041,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Dokumentmetadata:</target>
+        <target>Dokumentets metadata:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1068,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>Tekniskt ID:</target>
+        <target>Teknisk ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1077,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Filenam:</target>
+        <target>Filnamn:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1086,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Originalfilnamn:</target>
+        <target>Ursprungligt filnamn:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1095,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Import-datum:</target>
+        <target>Importdatum:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1113,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Version-datum:</target>
+        <target>Versionsdatum:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-summary:</target>
+        <target>AI-sammanfattning:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generera AI-summary</target>
+        <target>Skapa AI-sammanfattning</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Generera AI-summary..</target>
+        <target>Skapar AI-sammanfattning…</target>
       </segment>
     </unit>
   </file>

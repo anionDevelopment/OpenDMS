@@ -36,6 +36,7 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(ProfilePictureDTO))]
         [Route(nameof(GetProfilePicture))]
+        [ReadOnlyOperation]
         public IActionResult GetProfilePicture([FromQuery] string userId)
         {
             ProfilePicture? profilePicture = this._ProfilePictureService.GetProfilePictureOfUser(userId);
@@ -49,6 +50,7 @@ namespace OpenDMSBackend.Core.Controller
         [HttpGet]
         [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(bool))]
         [Route(nameof(GetProfilePicturesFromGravatarAreEnabled))]
+        [ReadOnlyOperation]
         public IActionResult GetProfilePicturesFromGravatarAreEnabled()
         {
             return this.Ok(this._ProfilePictureService.GetProfilePicturesFromGravatarAreEnabled());

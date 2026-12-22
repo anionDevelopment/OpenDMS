@@ -2,11 +2,11 @@ namespace OpenDMSBackend.Core.Configuration
 {
     public class ImportDefinition
     {
-        public string Name { get; set; }
+        public required string Name { get; set; }
         public bool IsActive { get; set; }
         public string? Description { get; set; }
-        public string SourceLocationURL { get; set; }
-        public string TargetFolderId { get; set; }
+        public required string SourceLocationURL { get; set; }
+        public required string TargetFolderId { get; set; }
         /// <summary>
         /// The body of an optional TypeScript-script which adapts every document which is imported by this import-definition, or <see langword="null"/> when the imported documents are taken as they are.
         /// The script-body is inserted into the method <c>Runner.adapt(document: Document)</c> of the script-template <c>Resources/Typescript/AdaptDocument.ts</c>, so it can change the writable properties of <c>document</c>

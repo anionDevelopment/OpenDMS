@@ -1,6 +1,7 @@
 using GRYLibrary.Core.APIServer.Services.Init;
 using GRYLibrary.Core.APIServer.Services.Interfaces;
 using GRYLibrary.Core.APIServer.Services.OtherServices;
+using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.APIServer.Utilities.InitializationStates;
 using GRYLibrary.Core.Exceptions;
 using GRYLibrary.Core.Misc;
@@ -362,6 +363,80 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             }
         }
 
+        public abstract void UserAccessTokensAreGeneratedCheckedAndDeletedTest();
+        public void UserAccessTokensAreGeneratedCheckedAndDeleted()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                string otherUserId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                DateTimeOffset expiredMoment = new DateTimeOffset(2999, 1, 2, 3, 4, 5, TimeSpan.Zero);
+                Assert.AreEqual(0, businessLogicService.GetUserAccessTokensOfUser(userId).Count);
+
+                //act
+                GeneratedUserAccessToken namedToken = businessLogicService.GenerateUserAccessToken(userId, "  Scanner in the office  ", expiredMoment, new AccessTokenPermissions(true, false));
+                GeneratedUserAccessToken unnamedToken = businessLogicService.GenerateUserAccessToken(userId, " ", null, new AccessTokenPermissions(false, true));
+                GeneratedUserAccessToken tokenOfOtherUser = businessLogicService.GenerateUserAccessToken(otherUserId, null, null, new AccessTokenPermissions(false, false));
+
+                //assert: the value has the prefix and only its hash is stored.
+                Assert.IsTrue(namedToken.Value.StartsWith(CodeUnitSpecificConstants.UserAccessTokenPrefix + "_", StringComparison.Ordinal));
+                Assert.AreEqual(CodeUnitSpecificConstants.UserAccessTokenPrefix.Length + 1 + CodeUnitSpecificConstants.UserAccessTokenAmountOfRandomCharacters, namedToken.Value.Length);
+                Assert.AreNotEqual(namedToken.Value, unnamedToken.Value);
+                Assert.AreNotEqual(namedToken.Value, namedToken.Token.ValueHash);
+                Assert.AreEqual(64, namedToken.Token.ValueHash.Length);
+
+                //assert: a user only gets the own tokens, with a trimmed name and an empty name as no name.
+                IList<UserAccessToken> tokens = businessLogicService.GetUserAccessTokensOfUser(userId);
+                Assert.AreEqual(2, tokens.Count);
+                UserAccessToken storedNamedToken = tokens.Single(token => token.Id == namedToken.Token.Id);
+                Assert.AreEqual("Scanner in the office", storedNamedToken.Name);
+                Assert.AreEqual(expiredMoment, storedNamedToken.ExpiredMoment);
+                Assert.AreEqual(namedToken.Token.ValueHash, storedNamedToken.ValueHash);
+                UserAccessToken storedUnnamedToken = tokens.Single(token => token.Id == unnamedToken.Token.Id);
+                Assert.IsNull(storedUnnamedToken.Name);
+                Assert.IsNull(storedUnnamedToken.ExpiredMoment);
+
+                //assert: the permissions are stored per token.
+                Assert.IsTrue(storedNamedToken.Permissions.IsAllowedToModify);
+                Assert.IsFalse(storedNamedToken.Permissions.IsAllowedToRetrieveSensitiveData);
+                Assert.IsFalse(storedUnnamedToken.Permissions.IsAllowedToModify);
+                Assert.IsTrue(storedUnnamedToken.Permissions.IsAllowedToRetrieveSensitiveData);
+                Assert.IsFalse(businessLogicService.GetUsableUserAccessToken(tokenOfOtherUser.Value)!.Permissions.IsAllowedToModify);
+
+                //assert: a token is found by its value, but not by its hash, by its id or by a changed value.
+                Assert.AreEqual(userId, businessLogicService.GetUsableUserAccessToken(namedToken.Value)!.UserId);
+                Assert.AreEqual(otherUserId, businessLogicService.GetUsableUserAccessToken(tokenOfOtherUser.Value)!.UserId);
+                Assert.IsNull(businessLogicService.GetUsableUserAccessToken(namedToken.Token.ValueHash));
+                Assert.IsNull(businessLogicService.GetUsableUserAccessToken(namedToken.Token.Id));
+                Assert.IsNull(businessLogicService.GetUsableUserAccessToken(namedToken.Value + "0"));
+
+                //assert: an expiration-moment in the past and a too long name are refused.
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.GenerateUserAccessToken(userId, null, DateTimeOffset.UtcNow.AddMinutes(-1), new AccessTokenPermissions(false, false)));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.GenerateUserAccessToken(userId, new string('a', CodeUnitSpecificConstants.UserAccessTokenMaximalNameLength + 1), null, new AccessTokenPermissions(false, false)));
+
+                //assert: an expired token is rejected but kept.
+                string expiredValue = CodeUnitSpecificConstants.UserAccessTokenPrefix + "_expiredtokenvalue";
+                UserAccessToken expiredToken = new UserAccessToken($"expired-{Guid.NewGuid()}", userId, "expired", GRYLibrary.Core.Misc.Utilities.ByteArrayToHexString(new GRYLibrary.Core.Crypto.SHA256().Hash(GRYLibrary.Core.Misc.Utilities.StringToByteArray(expiredValue))), DateTimeOffset.UtcNow.AddMinutes(-1), new AccessTokenPermissions(true, true));
+                persistenceD.Persistence.AddUserAccessToken(expiredToken);
+                Assert.IsNull(businessLogicService.GetUsableUserAccessToken(expiredValue));
+                Assert.AreEqual(3, businessLogicService.GetUserAccessTokensOfUser(userId).Count);
+
+                //act & assert: a user can not delete the token of another user.
+                Assert.ThrowsExactly<KeyNotFoundException>(() => businessLogicService.DeleteUserAccessToken(userId, tokenOfOtherUser.Token.Id));
+                Assert.IsNotNull(businessLogicService.GetUsableUserAccessToken(tokenOfOtherUser.Value));
+
+                //act & assert: a deleted token is rejected.
+                businessLogicService.DeleteUserAccessToken(userId, namedToken.Token.Id);
+                Assert.IsNull(businessLogicService.GetUsableUserAccessToken(namedToken.Value));
+                Assert.AreEqual(2, businessLogicService.GetUserAccessTokensOfUser(userId).Count);
+                Assert.ThrowsExactly<KeyNotFoundException>(() => businessLogicService.DeleteUserAccessToken(userId, namedToken.Token.Id));
+            }
+        }
+
         public abstract void ThemeOfUserIsStoredAndOnlyAcceptsColorSchemesTest();
         public void ThemeOfUserIsStoredAndOnlyAcceptsColorSchemes()
         {
@@ -372,8 +447,8 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
                 IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
                 string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
-                //a user who did not choose a color-scheme gets the default.
-                Assert.AreEqual("system", businessLogicService.GetThemeOfUser(userId));
+                //a user who did not choose a color-scheme has none.
+                Assert.IsNull(businessLogicService.GetThemeOfUser(userId));
 
                 //act
                 businessLogicService.SetThemeOfUser(userId, "light");
@@ -383,6 +458,12 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 Assert.AreEqual("dark", businessLogicService.GetThemeOfUser(userId));
                 Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetThemeOfUser(userId, "blue"));
                 Assert.AreEqual("dark", businessLogicService.GetThemeOfUser(userId));
+
+                //act & assert: no value removes the choice, also if there is none anymore.
+                businessLogicService.SetThemeOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetThemeOfUser(userId));
+                businessLogicService.SetThemeOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetThemeOfUser(userId));
             }
         }
 
@@ -396,8 +477,8 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
                 IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
                 string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
-                //a user who did not choose a time-format gets the default.
-                Assert.AreEqual(TimeFormat.Iso8601, businessLogicService.GetTimeFormatOfUser(userId));
+                //a user who did not choose a time-format has none.
+                Assert.IsNull(businessLogicService.GetTimeFormatOfUser(userId));
 
                 //act
                 businessLogicService.SetTimeFormatOfUser(userId, nameof(TimeFormat.American));
@@ -409,6 +490,45 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
                 Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "1"));
                 Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetTimeFormatOfUser(userId, "european"));
                 Assert.AreEqual(TimeFormat.European, businessLogicService.GetTimeFormatOfUser(userId));
+
+                //act & assert: no value removes the choice, also if there is none anymore.
+                businessLogicService.SetTimeFormatOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetTimeFormatOfUser(userId));
+                businessLogicService.SetTimeFormatOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetTimeFormatOfUser(userId));
+            }
+        }
+
+        public abstract void CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiersTest();
+        public void CultureOfUserIsStoredAndOnlyAcceptsCultureIdentifiers()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistenceD.Persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                //a user who did not choose a culture has none.
+                Assert.IsNull(businessLogicService.GetCultureOfUser(userId));
+
+                //act
+                businessLogicService.SetCultureOfUser(userId, "en");
+                businessLogicService.SetCultureOfUser(userId, "de-AT");
+
+                //assert: the last choice replaced the former one, and a value which is not a culture-identifier is refused without changing the stored one.
+                Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, string.Empty));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, "german"));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, "de_AT"));
+                Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetCultureOfUser(userId, "de-AT; drop"));
+                Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
+
+                //act & assert: no value removes the choice, also if there is none anymore.
+                businessLogicService.SetCultureOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetCultureOfUser(userId));
+                businessLogicService.SetCultureOfUser(userId, null);
+                Assert.IsNull(businessLogicService.GetCultureOfUser(userId));
             }
         }
 

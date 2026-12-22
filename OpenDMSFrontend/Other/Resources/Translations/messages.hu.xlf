@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="hu">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Adagolás menü:</target>
+        <target>Adminisztrációs menü:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin műszerfal</target>
+        <target>Adminisztrációs irányítópult</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Self- regisztráció engedélyezve</target>
+        <target>Az önregisztráció engedélyezett</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Használja a Gravatar felhasználóinak profilképeit, ha rendelkezésre áll</target>
+        <target>A felhasználók profilképének használata a Gravatarról, ha elérhető</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Automatikus AI- összefoglaló létrehozása a dokumentum hozzáadása vagy módosítása esetén</target>
+        <target>MI-összefoglaló automatikus létrehozása dokumentum hozzáadásakor vagy módosításakor</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Minden felhasználó szerepel a listán. Az ellenőrzött doboz azt jelenti, hogy a felhasználó a csoport tagja.</target>
+        <target>Minden felhasználó szerepel a listában. A bejelölt jelölőnégyzet azt jelenti, hogy a felhasználó tagja az adott csoportnak.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Hitelesíteni kell magát.</target>
+        <target>Ehhez a művelethez be kell jelentkezned.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Nincs felhatalmazva erre az akcióra.</target>
+        <target>Ehhez a művelethez nincs jogosultságod.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Nem található</target>
+        <target>Az oldal nem található</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Példa: johndoe</target>
+        <target>Például: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Bejelentkezés</target>
+        <target>Bejelentkezés ezzel:</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Bejelentkezés kiválasztott szolgáltatóval</target>
+        <target>Bejelentkezés a kiválasztott szolgáltatóval</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>A bejelentkezés befejezése, kérem várjon...</target>
+        <target>Bejelentkezés befejezése, kérjük, várj...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Hiányzó OIDC visszahívási paraméterek.</target>
+        <target>Hiányzó OIDC-visszahívási paraméterek.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Érvénytelen OIDC állapot. Kérem, próbáljon újra bejelentkezni.</target>
+        <target>Érvénytelen OIDC-állapot. Kérjük, próbálj meg újra bejelentkezni.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>A bejelentkezés nem sikerült. Kérem, próbálja újra.</target>
+        <target>A bejelentkezés sikertelen. Kérjük, próbáld újra.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Hozzáférési tokenek</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>A hozzáférési token lehetővé teszi, hogy egy kliens, például egy szkript vagy egy alkalmazás a nevedben járjon el a felhasználóneved és a jelszavad nélkül. Olvashat nem érzékeny adatokat. Hogy módosíthat-e, illetve lekérhet-e érzékeny adatokat, például dokumentumok tartalmát, a létrehozáskor dől el, és utólag nem módosítható. Nem tud bejelentkezni, nem módosíthatja a fiókodat, és nem kezelhet hozzáférési tokeneket.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Név</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Érvényes eddig</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Módosíthat</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Lekérhet érzékeny adatokat</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Hozzáférési token létrehozása</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Másold ki most az új hozzáférési tokent. Később nem jelenik meg újra. Jegyezd fel az azonosítóját is, az alábbi lista a tokent csak az azonosítója alapján jelöli.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>Azonosító</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Hozzáférési token</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Még nem hoztál létre hozzáférési tokent.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Név</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>Azonosító</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Lejár</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Soha</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Módosíthat</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Igen</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Nem</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Lekérhet érzékeny adatokat</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Műveletek</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Hozzáférési token törlése</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -233,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Szeretné törölni ezt a tételt?</target>
+        <target>Biztosan törölni szeretnéd ezt az elemet?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>dokumentum (ok)</target>
+        <target>dokumentum</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Nem egyedi metadata- mezők vannak meghatározva a történet-helyét ez a dokumentum.</target>
+        <target>A dokumentum tárolási helyéhez nincsenek egyéni metaadatmezők megadva.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -287,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Nincs beállítva</target>
+        <target>Nincs megadva</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -314,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>A dokumentum metaadatait nem lehetett megváltoztatni.</target>
+        <target>A dokumentum metaadatai nem módosíthatók.</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Tartózkodás</target>
+        <target>Megőrzés</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Amíg a dokumentum törlésének időpontja a jövőben nem következik be, a dokumentum nem törölhető. A törlés dátuma után automatikusan törlésre kerül.</target>
+        <target>Amíg a dátum, ameddig a dokumentum nem törölhető, a jövőben van, a dokumentum nem törölhető. Amikor eléri azt a dátumot, amely után törölni kell, automatikusan törlődik.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Korábban nem törölhető</target>
+        <target>Nem törölhető eddig</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -368,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>Ezt követően törölni kell</target>
+        <target>Törölni kell ezután</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>A visszatartás mentése</target>
+        <target>Megőrzés mentése</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>E dokumentum megtartása nem változtatható meg.</target>
+        <target>A dokumentum megőrzése nem módosítható.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>ID</target>
+        <target>Azonosító</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -422,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Létrehozva:</target>
+        <target>Létrehozva</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -431,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Utolsó szerkesztés</target>
+        <target>Utoljára szerkesztve</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -440,7 +632,7 @@
       </notes>
       <segment state="translated">
         <source>Options</source>
-        <target>Opciók</target>
+        <target>Műveletek</target>
       </segment>
     </unit>
     <unit id="document_tags_title">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Ehhez a dokumentumhoz még nem rendeltek címkét.</target>
+        <target>Ehhez a dokumentumhoz még nincs címke rendelve.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>A címke eltávolítása a dokumentumból</target>
+        <target>Címke eltávolítása a dokumentumról</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Címke</target>
+        <target>Címke hozzárendelése</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -521,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>A dokumentum címkéit nem lehetett megváltoztatni.</target>
+        <target>A dokumentum címkéi nem módosíthatók.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -530,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Utolsó dokumentumok</target>
+        <target>Legutóbbi dokumentumok</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -539,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>A dokumentum feltöltése</target>
+        <target>Dokumentum feltöltése</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -548,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>Minden dokumentum</target>
+        <target>Összes dokumentum</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Konténer szerkesztése</target>
+        <target>Tároló szerkesztése</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -585,7 +777,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Megszakítás</target>
+        <target>Mégse</target>
       </segment>
     </unit>
     <unit id="save">
@@ -604,7 +796,7 @@
       </notes>
       <segment state="translated">
         <source>Add folder</source>
-        <target>A mappa hozzáadása</target>
+        <target>Mappa hozzáadása</target>
       </segment>
     </unit>
     <unit id="edit">
@@ -678,7 +870,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Egyedi metadata- mezők</target>
+        <target>Egyéni metaadatmezők</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -687,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Még nem határoztak meg egyedi metadata- mezőket ehhez a történethez.</target>
+        <target>Ehhez a tárolási helyhez még nincsenek egyéni metaadatmezők megadva.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -696,7 +888,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Field- név</target>
+        <target>Mezőnév</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -714,7 +906,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Törlés</target>
+        <target>Mégse</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -723,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Metadata- mező átnevezése</target>
+        <target>Metaadatmező átnevezése</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -732,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Metadata- mező eltávolítása</target>
+        <target>Metaadatmező eltávolítása</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -759,7 +951,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Igen / Nem</target>
+        <target>Igen/Nem</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -786,7 +978,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>A mező hozzáadása</target>
+        <target>Mező hozzáadása</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -795,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Csak a történet-helyszín moderátora változtathatja meg a metaadata-mezőket.</target>
+        <target>A metaadatmezőket csak a tárolási hely moderátora módosíthatja.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -804,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Keresés</target>
+        <target>Keresőkifejezés</target>
       </segment>
     </unit>
     <unit id="search">
@@ -832,7 +1024,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Még nincs rajta címke.</target>
+        <target>Még nincsenek címkék.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -860,7 +1052,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>A címke mentése</target>
+        <target>Címke mentése</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -869,7 +1061,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Törlés</target>
+        <target>Mégse</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -896,7 +1088,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>A címke módosítása</target>
+        <target>Címke módosítása</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -932,7 +1124,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>A címkét nem lehetett megváltoztatni.</target>
+        <target>A címke nem módosítható.</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -941,7 +1133,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Felhasználó- menü:</target>
+        <target>Felhasználói menü:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Dokumentumok, amelyekhez hozzáférsz</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Tárolási helyek, amelyekhez hozzáférsz</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Saját tárolási helyek</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -951,7 +1170,7 @@
       </notes>
       <segment state="translated">
         <source>Hello</source>
-        <target>Halló</target>
+        <target>Szia</target>
       </segment>
     </unit>
     <unit id="logout">
@@ -963,6 +1182,24 @@
         <target>Kijelentkezés</target>
       </segment>
     </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>nincs megadva</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Nincs megadva. Alapértelmezés:</target>
+      </segment>
+    </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
@@ -970,6 +1207,15 @@
       <segment state="translated">
         <source>Color scheme</source>
         <target>Színséma</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>Rendszer</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1043,7 +1289,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Dokumentummetaadatok:</target>
+        <target>Dokumentum metaadatai:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1061,7 +1307,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>AZONOSÍTÓ:</target>
+        <target>Azonosító:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1097,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Fontos dátum:</target>
+        <target>Importálás dátuma:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1115,7 +1361,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Verziós dátum:</target>
+        <target>Verzió dátuma:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1124,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI- összefoglaló:</target>
+        <target>MI-összefoglaló:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1133,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>AI- összefoglaló létrehozása</target>
+        <target>MI-összefoglaló létrehozása</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1142,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>AI- összefoglaló készítése..</target>
+        <target>MI-összefoglaló készítése…</target>
       </segment>
     </unit>
   </file>

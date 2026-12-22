@@ -4,9 +4,9 @@ The fonts which this web-application delivers are not covered by the `License.tx
 are third-party-content with their own license. Their license-texts are located in this folder and are delivered
 together with the fonts, which their licenses require.
 
-| Font | File | License |
-| ---- | ---- | ------- |
-| Roboto | [Roboto.txt](./Roboto.txt) | SIL Open Font License 1.1 |
+| Font           | File                                     | License                   |
+| -------------- | ---------------------------------------- | ------------------------- |
+| Roboto         | [Roboto.txt](./Roboto.txt)               | SIL Open Font License 1.1 |
 | Material Icons | [MaterialIcons.txt](./MaterialIcons.txt) | SIL Open Font License 1.1 |
 
 The fonts are included as the npm-packages `@fontsource/roboto` and `@fontsource/material-icons`, so they are

@@ -61,9 +61,9 @@ namespace OpenDMSBackend.Tests.Testcases.Controller
             IActionResult actualResult = controller.AddDocument(content, containerId, filename, title, additionalOCRLanguages);
 
             // assert
-            OkObjectResult okObjectResult = actualResult as OkObjectResult;
+            OkObjectResult? okObjectResult = actualResult as OkObjectResult;
             Assert.IsNotNull(okObjectResult);
-            Assert.AreEqual(documentIde, (string)okObjectResult.Value);
+            Assert.AreEqual(documentIde, (string?)okObjectResult.Value);
             businessServiceMock.Verify(mock => mock.AddDocument(userId, title, containerId, filename, content, role, new HashSet<string>(additionalOCRLanguages)), Times.Once());
             businessServiceMock.VerifyNoOtherCalls();
             authenticationServiceMock.Verify(mock => mock.GetBaseRoleOfAllUser(), Times.Once());
@@ -110,8 +110,9 @@ namespace OpenDMSBackend.Tests.Testcases.Controller
             IActionResult actualResult = controller.GetMetadataFields(storageLocationId);
 
             // assert
-            OkObjectResult okObjectResult = actualResult as OkObjectResult;
+            OkObjectResult? okObjectResult = actualResult as OkObjectResult;
             Assert.IsNotNull(okObjectResult);
+            Assert.IsNotNull(okObjectResult.Value);
             List<MetadataFieldDefinitionDTO> returnedFields = ((IEnumerable<MetadataFieldDefinitionDTO>)okObjectResult.Value).ToList();
             Assert.AreEqual(1, returnedFields.Count);
             Assert.AreEqual("field1", returnedFields[0].Id);
@@ -252,9 +253,9 @@ namespace OpenDMSBackend.Tests.Testcases.Controller
             IActionResult actualResult = controller.CreateTag(creation);
 
             // assert
-            OkObjectResult okObjectResult = actualResult as OkObjectResult;
+            OkObjectResult? okObjectResult = actualResult as OkObjectResult;
             Assert.IsNotNull(okObjectResult);
-            Assert.AreEqual(createdTagId, (string)okObjectResult.Value);
+            Assert.AreEqual(createdTagId, (string?)okObjectResult.Value);
             businessServiceMock.Verify(mock => mock.CreateTag(userId, "Invoice", expectedColor, false), Times.Once());
             businessServiceMock.VerifyNoOtherCalls();
         }

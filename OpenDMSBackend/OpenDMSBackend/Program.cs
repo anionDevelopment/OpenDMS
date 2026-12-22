@@ -23,6 +23,7 @@ using GRYLibrary.Core.APIServer.Settings.Configuration;
 using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.Logging.GRYLogger;
 using GRYLibrary.Core.Misc;
+using GRYLibrary.Core.Misc.MetaConfiguration.Migrations;
 using GRYLibrary.Core.Misc.FilePath;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Diagnostics.HealthChecks;
@@ -31,6 +32,8 @@ using Microsoft.Extensions.Logging;
 using OpenDMSBackend.Core.BackgroundServices;
 using OpenDMSBackend.Core.Configuration;
 using OpenDMSBackend.Core.Constants;
+using OpenDMSBackend.Core.MCP;
+using OpenDMSBackend.Core.Middleware;
 using OpenDMSBackend.Core.Misc;
 using OpenDMSBackend.Core.Misc.Logger;
 using OpenDMSBackend.Core.Services;
@@ -61,8 +64,8 @@ namespace OpenDMSBackend.Core
         private readonly IList<IIteratingBackgroundService> _BackgroundServices = new List<IIteratingBackgroundService>();
         internal IGRYLog _Log;
         internal IHostApplicationLifetime? _HostApplicationLifetime;
-        internal APIServerConfiguration<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter> _Constants;
-        internal Action<FunctionalInformation<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter>> SetupMocks { get; set; }
+        internal APIServerConfiguration<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter>? _Constants;
+        internal Action<FunctionalInformation<CodeUnitSpecificConstants, CodeUnitSpecificConfiguration, CommandlineParameter>>? SetupMocks { get; set; }
         public Program()
         {
             this._Log = new InitialLog().Logger;
@@ -98,9 +101,10 @@ namespace OpenDMSBackend.Core
                     };
                     initializationInformation.ApplicationConstants.ListenOnEveryIP = this.ListenOnEveryIP;
                     initializationInformation.ApplicationConstants.KnownTypes.Add(typeof(CodeUnitSpecificConfiguration));
-                    initializationInformation.ApplicationConstants.AuthenticationMiddleware = typeof(AuthSMiddleware);
-                    initializationInformation.ApplicationConstants.AuthorizationMiddleware = typeof(AutSRMiddleware);
+                    initializationInformation.ApplicationConstants.AuthenticationMiddleware = typeof(OpenDMSAuthenticationMiddleware);
+                    initializationInformation.ApplicationConstants.AuthorizationMiddleware = typeof(OpenDMSAuthorizationMiddleware);
                     initializationInformation.ApplicationConstants.LoggingMiddleware = typeof(DRequestLoggingMiddleware);
+                    initializationInformation.ApplicationConstants.CustomMiddlewares1.Add(typeof(InternalRequestPipelineMiddleware));
                     initializationInformation.ApplicationConstants.ExceptionManagerMiddleware = typeof(DefaultExceptionHandlerMiddleware);
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.RegistrationIsEnabled = true;
                     initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.LoginIsEnabled = true;
@@ -172,6 +176,12 @@ namespace OpenDMSBackend.Core
                         GUtilities.EnsureDirectoryDoesNotExist(initializationInformation.ApplicationConstants.BaseFolder);
                         GUtilities.EnsureDirectoryExists(initializationInformation.ApplicationConstants.BaseFolder);
                     }
+                    initializationInformation.ApplicationConstants.CustomConfigurationFileMigrations = ConfigurationFileMigration.LoadFromEmbeddedResources(typeof(Program).Assembly, CodeUnitSpecificConstants.ConfigurationFileMigrationsResourceNamePrefix);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.ConfigurationForDLoggingMiddleware.RequestsLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.ManagementSchedulerServiceLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.MetricsServiceLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedLogFilesInDays);
+                    initializationInformation.InitialApplicationConfiguration.ApplicationSpecificConfiguration.AuditLogConfiguration.SetRotationOfLogFiles(CodeUnitSpecificConstants.RotationIntervalOfLogFiles, CodeUnitSpecificConstants.RetentionOfRotatedAuditLogFilesInDays);
                 };
                 apiServerConfiguration.SetFunctionalInformationAction = (functionalInformation) =>
                 {
@@ -180,6 +190,13 @@ namespace OpenDMSBackend.Core
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.ConfigurationForLoggingMiddleware);
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.ConfigurationForDLoggingMiddleware);
                         functionalInformation.WebApplicationBuilder.Services.AddSingleton(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.DatabasePersistenceConfiguration);
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IInternalRequestPipeline, InternalRequestPipeline>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IActionDocumentation, ActionDocumentation>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPToolFactory, MCPToolFactory>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPToolCatalog, MCPToolCatalog>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPToolResultFactory, MCPToolResultFactory>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IControllerActionCaller, ControllerActionCaller>();
+                        functionalInformation.WebApplicationBuilder.Services.AddSingleton<IMCPServer, MCPServer>();
                         IGRYLog logger = functionalInformation.Logger;
 
                         AuditLog auditLog = new AuditLog(functionalInformation.PersistedAPIServerConfiguration.ApplicationSpecificConfiguration.AuditLogConfiguration, functionalInformation.InitializationInformation.ApplicationConstants.GetLogFolder());
@@ -302,7 +319,7 @@ namespace OpenDMSBackend.Core
                 apiServerConfiguration.ConfigureWebApplication = (functionalInformationForWebApplication) =>
                 {
                     this._Constants = apiServerConfiguration;
-                    this._Log = functionalInformationForWebApplication.WebApplication.Services.GetService<IGRYLog>();
+                    this._Log = functionalInformationForWebApplication.WebApplication.Services.GetRequiredService<IServerLog>().Logger;
                     try
                     {
                         if (runBusinessLogic)
@@ -327,10 +344,8 @@ namespace OpenDMSBackend.Core
                             {
                                 metricsService.Stop().Wait();
                                 managementScheduler.Stop().Wait();
-                                int i = 0;
                             };
                         }
-                        int j = 0;
                     }
                     catch (Exception e)
                     {

@@ -1,5 +1,5 @@
 /**
- * OpenDMSBackend v4.0.7 API documentation
+ * OpenDMSBackend v4.0.8 API documentation
  *
  * 
  *
@@ -10,16 +10,20 @@
 
 
 /**
- * Data transfer object for the preferences which a user chose for themselves.
+ * Data transfer object for the preferences which a user chose for themselves. Every preference is optional: null states that the user did not choose a value.
  */
 export interface UserPreferencesDTO { 
     /**
-     * The format in which timestamps are shown: \"Iso8601\", \"American\" or \"European\".
+     * The format in which timestamps are shown: \"Iso8601\", \"American\" or \"European\", or null if the user did not choose one.
      */
     timeFormat?: string | null;
     /**
      * The id of the container (a storage-location or a folder) which is the default-target for new documents, or null if the user has none.
      */
     defaultContainerId?: string | null;
+    /**
+     * The culture-identifier (for example \"en\" or \"de-AT\") of the language of the user-interface, or null if the user did not choose one.
+     */
+    culture?: string | null;
 }
 

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="lt">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin- menu:</target>
+        <target>Administravimo meniu:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin prietaisų skydelis</target>
+        <target>Administravimo skydelis</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Naudokite profile- nuotraukas iš Gravatar vartotojams, kai yra</target>
+        <target>Naudoti naudotojų profilio nuotraukas iš Gravatar, kai jos yra</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Automatiškai generuoti AI- santrauką, kai dokumentas yra pridedamas arba keičiamas</target>
+        <target>Automatiškai generuoti DI santrauką, kai dokumentas pridedamas arba pakeičiamas</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>vartotojų darbai!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>NAME OF TRANSLATORS Užpildytas langelis reiškia, kad naudotojas yra grupės narys.</target>
+        <target>Pateikiami visi naudotojai. Pažymėtas langelis reiškia, kad naudotojas yra tos grupės narys.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Jūs turite būti patvirtintas šiam veiksmui.</target>
+        <target>Šiam veiksmui turite būti prisijungę.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Jūs neturite leidimo šiam veiksmui.</target>
+        <target>Neturite teisės atlikti šio veiksmo.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>NAME OF TRANSLATORS</target>
+        <target>Svetainė nerasta</target>
       </segment>
     </unit>
     <unit id="username">
@@ -134,7 +134,7 @@
       </notes>
       <segment state="translated">
         <source>Username</source>
-        <target>Vartotojo vardas</target>
+        <target>Naudotojo vardas</target>
       </segment>
     </unit>
     <unit id="login_username_placeholder">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Pavyzdys: Johndoe</target>
+        <target>Pavyzdys: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Prisijungimas</target>
+        <target>Prisijungti</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Prisijungti su</target>
+        <target>Prisijungti per</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Prisijungti su pasirinktu tiekėju</target>
+        <target>Prisijungti per pasirinktą tiekėją</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>@ info: whatsthis.</target>
+        <target>Prisijungimas baigiamas, palaukite...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Trūksta OIDC skambinimo parametrų.</target>
+        <target>Trūksta OIDC atgalinio iškvietimo parametrų.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>NAME OF TRANSLATORS Pamėginkite vėl užsiregistruoti.</target>
+        <target>Netinkama OIDC būsena. Bandykite prisijungti dar kartą.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Prisijungimas nepavyko. Prašau, pabandykite dar kartą.</target>
+        <target>Prisijungti nepavyko. Bandykite dar kartą.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Prieigos raktai</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>Prieigos raktas leidžia klientui, pavyzdžiui, scenarijui ar programėlei, veikti jūsų vardu be jūsų naudotojo vardo ir slaptažodžio. Jis gali skaityti duomenis, kurie nėra jautrūs. Ar jis taip pat gali keisti ir gauti jautrius duomenis, pavyzdžiui, dokumentų turinį, pasirenkama jį generuojant ir vėliau to pakeisti negalima. Su juo negalima prisijungti, keisti paskyros ar valdyti prieigos raktų.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Pavadinimas</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Galioja iki</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Leidžiama keisti</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Leidžiama gauti jautrius duomenis</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Generuoti prieigos raktą</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Nukopijuokite naująjį prieigos raktą dabar. Jis daugiau nebus rodomas. Įsiminkite ir jo ID, nes toliau pateiktame sąraše raktas atpažįstamas tik pagal ID.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Prieigos raktas</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Dar nesugeneravote prieigos rakto.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Pavadinimas</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Galiojimo pabaiga</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Niekada</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Leidžiama keisti</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Taip</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Ne</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Leidžiama gauti jautrius duomenis</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Parinktys</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Ištrinti prieigos raktą</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -224,7 +416,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Trinti</target>
+        <target>Ištrinti</target>
       </segment>
     </unit>
     <unit id="delete_dialog_content">
@@ -233,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>Norite ištrinti šį elementą?</target>
+        <target>Ar norite ištrinti šį elementą?</target>
       </segment>
     </unit>
     <unit id="no">
@@ -242,7 +434,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Nr</target>
+        <target>Ne</target>
       </segment>
     </unit>
     <unit id="yes">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target>dokumentas (-ai)</target>
+        <target>dokumentai</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>@ info: tooltip.</target>
+        <target>Šio dokumento saugojimo vietai nėra apibrėžta pasirinktinių metaduomenų laukų.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -305,7 +497,7 @@
       </notes>
       <segment state="translated">
         <source>No</source>
-        <target>Nr</target>
+        <target>Ne</target>
       </segment>
     </unit>
     <unit id="document_metadata_change_not_allowed">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>Sandėliavimas</target>
+        <target>Saugojimo terminas</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Tol, kol data, iki kurios dokumentas negali būti ištrintas, bus vėlesnė, dokumentas negali būti panaikintas. Vos tik pasiekiama data, po kurios ji turi būti išbraukta, automatiškai išbraukiama.</target>
+        <target>Kol data, iki kurios dokumento ištrinti negalima, yra ateityje, dokumento ištrinti negalima. Kai pasiekiama data, po kurios jis turi būti ištrintas, jis ištrinamas automatiškai.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>Negalima ištrinti anksčiau</target>
+        <target>Negalima ištrinti iki</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Išsaugoti</target>
+        <target>Įrašyti saugojimo terminą</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>Negalima pakeisti šio dokumento išsaugojimo.</target>
+        <target>Nepavyko pakeisti šio dokumento saugojimo termino.</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -422,7 +614,7 @@
       </notes>
       <segment state="translated">
         <source>Created at</source>
-        <target>Sukurtas</target>
+        <target>Sukurta</target>
       </segment>
     </unit>
     <unit id="col_last_edit_date">
@@ -431,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Vėliausiai redaguota</target>
+        <target>Paskutinį kartą redaguota</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>III PRIEDAS.</target>
+        <target>Šiam dokumentui dar nepriskirta žymų.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Turima žyma</target>
+        <target>Esama žyma</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -521,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>@ info: whatsthis.</target>
+        <target>Nepavyko pakeisti šio dokumento žymų.</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -530,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Paskutiniai dokumentai</target>
+        <target>Naujausi dokumentai</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -539,7 +731,7 @@
       </notes>
       <segment state="translated">
         <source>Upload document</source>
-        <target>Nusiųsti dokumentą</target>
+        <target>Įkelti dokumentą</target>
       </segment>
     </unit>
     <unit id="tab_all_documents">
@@ -548,7 +740,7 @@
       </notes>
       <segment state="translated">
         <source>All documents</source>
-        <target>III PRIEDAS</target>
+        <target>Visi dokumentai</target>
       </segment>
     </unit>
     <unit id="tab_search">
@@ -557,7 +749,7 @@
       </notes>
       <segment state="translated">
         <source>Search</source>
-        <target>Ieškoti</target>
+        <target>Paieška</target>
       </segment>
     </unit>
     <unit id="edit_container_dialog_title">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Keisti konteinerį</target>
+        <target>Redaguoti aplanką</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -614,7 +806,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Keisti</target>
+        <target>Redaguoti</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -624,7 +816,7 @@
       </notes>
       <segment state="translated">
         <source>Delete</source>
-        <target>Trinti</target>
+        <target>Ištrinti</target>
       </segment>
     </unit>
     <unit id="edit_document_dialog_title">
@@ -633,7 +825,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Keisti dokumentą</target>
+        <target>Redaguoti dokumentą</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -651,7 +843,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>Rodyti dokumentą</target>
+        <target>Peržiūrėti dokumentą</target>
       </segment>
     </unit>
     <unit id="download">
@@ -678,7 +870,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Parinkti metada- laukai</target>
+        <target>Pasirinktiniai metaduomenų laukai</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -687,7 +879,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Nr užsakymą metada- laukai yra apibrėžti šiai saugyklai dar.</target>
+        <target>Šiai saugojimo vietai dar nėra apibrėžta pasirinktinių metaduomenų laukų.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -696,7 +888,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Field- name</target>
+        <target>Lauko pavadinimas</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -714,7 +906,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Atsisakyti</target>
+        <target>Atšaukti</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename">
@@ -723,7 +915,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Pervadinti metada- field</target>
+        <target>Pervardyti metaduomenų lauką</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -732,7 +924,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Pašalinti metada- field</target>
+        <target>Pašalinti metaduomenų lauką</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -759,7 +951,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>TAIP / NE</target>
+        <target>Taip/Ne</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -768,7 +960,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Nr</target>
+        <target>Skaičius</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -786,7 +978,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Pridėti laukelį</target>
+        <target>Pridėti lauką</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -795,7 +987,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Žurnalo vietos moderatorius gali pakeisti savo metaduomenų laukus.</target>
+        <target>Saugojimo vietos metaduomenų laukus gali keisti tik jos moderatorius.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -804,7 +996,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Paieškos terminas</target>
+        <target>Paieškos frazė</target>
       </segment>
     </unit>
     <unit id="search">
@@ -832,7 +1024,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Dar nėra žymių.</target>
+        <target>Žymų dar nėra.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -869,7 +1061,7 @@
       </notes>
       <segment state="translated">
         <source>Cancel</source>
-        <target>Atsisakyti</target>
+        <target>Atšaukti</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_global">
@@ -878,7 +1070,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>pasaulinis</target>
+        <target>bendra</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -887,7 +1079,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>savas</target>
+        <target>asmeninė</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -905,7 +1097,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>Trinti žymą</target>
+        <target>Ištrinti žymą</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -941,7 +1133,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>Vartotojas- meniu:</target>
+        <target>Naudotojo meniu:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Dokumentai, kuriuos galite pasiekti</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Saugojimo vietos, kurias galite pasiekti</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Jūsų saugojimo vietos</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -960,7 +1179,25 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Comment</target>
+        <target>Atsijungti</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>nenustatyta</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Nenustatyta. Numatytoji:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -970,6 +1207,15 @@
       <segment state="translated">
         <source>Color scheme</source>
         <target>Spalvų schema</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>Sistema</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1006,7 +1252,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>Amerikos</target>
+        <target>Amerikietiškas</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1015,7 +1261,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>Europos</target>
+        <target>Europietiškas</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1025,7 +1271,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>NAME OF TRANSLATORS</target>
+        <target>Numatytasis naujų dokumentų aplankas</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1034,7 +1280,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Nieko</target>
+        <target>Nėra</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1043,7 +1289,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Dokumentų metaduomenys:</target>
+        <target>Dokumento metaduomenys:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1097,7 +1343,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>Importa- data:</target>
+        <target>Importavimo data:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1115,7 +1361,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Vežimo data:</target>
+        <target>Versijos data:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1124,7 +1370,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI- santrauka:</target>
+        <target>DI santrauka:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1133,7 +1379,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Generuoti AI- santrauką</target>
+        <target>Generuoti DI santrauką</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1142,7 +1388,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Generuojama AI- santrauka..</target>
+        <target>Generuojama DI santrauka…</target>
       </segment>
     </unit>
   </file>

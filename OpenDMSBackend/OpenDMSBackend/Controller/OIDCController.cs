@@ -1,6 +1,7 @@
 using GRYLibrary.Core.APIServer.CommonAuthenticationTypes;
 using GRYLibrary.Core.APIServer.Services.Logger;
 using GRYLibrary.Core.APIServer.Settings.Configuration;
+using GRYLibrary.Core.APIServer.Utilities;
 using GRYLibrary.Core.Logging.GeneralPurposeLogger;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -56,6 +57,8 @@ namespace OpenDMSBackend.Core.Controller
         [ProducesResponseType(StatusCodes.Status200OK, Type = typeof(AccessToken))]
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
         [Route(nameof(ExchangeOIDCCode))]
+        [PreventRequestBodyLog]
+        [PreventResponseBodyLog]
         public async Task<IActionResult> ExchangeOIDCCode([FromBody] OIDCCallbackRequestDTO request)
         {
             AccessToken accessToken = await this._OIDCLoginService.ExchangeCodeAsync(request.ProviderId, request.Code, request.State);

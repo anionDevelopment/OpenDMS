@@ -171,7 +171,7 @@ namespace OpenDMSBackend.Tests.TestUtilities
             HttpClient result = new HttpClient();
             if (user != null)
             {
-                result.DefaultRequestHeaders.Add("X-Accesstoken", this._BusinessLogicService.Login(user.Name, this._UserPasswords[user], null).Value);
+                result.DefaultRequestHeaders.Add("X-Accesstoken", GRYLibrary.Core.Misc.Utilities.AssertNotNull(this._BusinessLogicService, nameof(this._BusinessLogicService)).Login(user.Name, this._UserPasswords[user], null).Value);
             }
             return result;
         }
@@ -198,7 +198,7 @@ namespace OpenDMSBackend.Tests.TestUtilities
         {
             if (this.Started)
             {
-                this._Program.Stop();
+                GRYLibrary.Core.Misc.Utilities.AssertNotNull(this._Program, nameof(this._Program)).Stop();
                 this.Started = false;
                 if (this._ServerThread != null)
                 {

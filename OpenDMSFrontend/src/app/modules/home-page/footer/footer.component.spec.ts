@@ -9,6 +9,7 @@ import { MatCardModule } from '@angular/material/card';
 import { MatInputModule } from '@angular/material/input';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
+import { Settings } from '../../../static/Settings';
 
 describe('FooterComponent', () => {
   let component: FooterComponent;
@@ -44,5 +45,11 @@ describe('FooterComponent', () => {
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('should show name, version and commit id', () => {
+    const expected = `${Settings.getAppName()} v${Settings.getAppVersion()} (${Settings.getAppCommitId()})`;
+    expect(component.footer_text).toBe(expected);
+    expect(component.footer_text).toMatch(/^.+ v\d+\.\d+\.\d+ \([0-9a-f]{6}\)$/);
   });
 });

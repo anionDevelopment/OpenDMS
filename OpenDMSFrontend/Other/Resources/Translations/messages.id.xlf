@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="id">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Atur-menu:</target>
+        <target>Menu admin:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>Admin dashboard</target>
+        <target>Dasbor admin</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>Pendaftaran self-diaktifkan</target>
+        <target>Pendaftaran mandiri diaktifkan</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>Gunakan profil-gambar dari pengguna dari Gravatar ketika tersedia</target>
+        <target>Gunakan foto profil pengguna dari Gravatar jika tersedia</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>Otomatis membuat suatu ringkasan AI- ketika suatu dokumen ditambahkan atau berubah</target>
+        <target>Buat ringkasan AI secara otomatis setiap kali dokumen ditambahkan atau diubah</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>pengguna bekerja!</target>
+        <target>pengguna berfungsi!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -71,7 +71,7 @@
       </notes>
       <segment state="translated">
         <source>Users</source>
-        <target>pengguna</target>
+        <target>Pengguna</target>
       </segment>
     </unit>
     <unit id="users_description">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>Setiap pengguna terdaftar. Sebuah kotak cek berarti bahwa pengguna adalah anggota kelompok itu.</target>
+        <target>Semua pengguna tercantum. Kotak yang dicentang berarti pengguna tersebut adalah anggota grup itu.</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>Anda mesti terotentikasi untuk aksi ini.</target>
+        <target>Anda harus terautentikasi untuk tindakan ini.</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>Anda tidak berwenang untuk tindakan ini.</target>
+        <target>Anda tidak berwenang melakukan tindakan ini.</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>Lokasi tak ditemukan</target>
+        <target>Halaman tidak ditemukan</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>Contoh: johndoe</target>
+        <target>Contoh: budisantoso</target>
       </segment>
     </unit>
     <unit id="password">
@@ -152,7 +152,7 @@
       </notes>
       <segment state="translated">
         <source>Password</source>
-        <target>Sandi</target>
+        <target>Kata sandi</target>
       </segment>
     </unit>
     <unit id="login_button">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>Log masuk</target>
+        <target>Masuk</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>Log masuk dengan</target>
+        <target>Masuk dengan</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>Log masuk dengan penyedia yang dipilih</target>
+        <target>Masuk dengan penyedia yang dipilih</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>Melengkapi log masuk, silakan tunggu...</target>
+        <target>Menyelesaikan proses masuk, mohon tunggu...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>Hilang parameter callback OIDC.</target>
+        <target>Parameter callback OIDC tidak lengkap.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>Keadaan OIDC tidak valid. Silakan coba log in lagi.</target>
+        <target>State OIDC tidak valid. Silakan coba masuk lagi.</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>Log masuk gagal. Tolong coba lagi.</target>
+        <target>Gagal masuk. Silakan coba lagi.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>Token akses</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>Token akses memungkinkan klien seperti skrip atau aplikasi bertindak atas nama Anda tanpa nama pengguna dan kata sandi Anda. Token ini dapat membaca data yang tidak sensitif. Apakah token ini juga dapat mengubah dan mengambil data sensitif seperti isi dokumen ditentukan saat token dibuat dan tidak dapat diubah setelahnya. Token ini tidak dapat masuk, mengubah akun Anda, atau mengelola token akses.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Nama</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>Berlaku hingga</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Diizinkan mengubah</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Diizinkan mengambil data sensitif</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>Buat token akses</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>Salin token akses baru sekarang. Token ini tidak akan ditampilkan lagi. Catat juga ID-nya, karena daftar di bawah hanya mengidentifikasi token berdasarkan ID.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>Token akses</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>Anda belum membuat token akses.</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>Nama</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>ID</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>Kedaluwarsa</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>Tidak pernah</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>Diizinkan mengubah</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>Ya</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>Tidak</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>Diizinkan mengambil data sensitif</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>Opsi</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>Hapus token akses</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>dokumen</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>Tidak ada metadata gubahan yang didefinisikan untuk storage- lokasi dari dokumen ini.</target>
+        <target>Belum ada kolom metadata kustom yang ditentukan untuk lokasi penyimpanan dokumen ini.</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -287,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>Tak ditata</target>
+        <target>Belum diatur</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>Selama tanggal sebelumnya dokumen tidak boleh dihapus di masa depan, dokumen tidak dapat dihapus. Ketika tanggal setelah itu harus dihapus, itu dihapus secara otomatis.</target>
+        <target>Selama tanggal sebelum dokumen tidak boleh dihapus masih di masa depan, dokumen tidak dapat dihapus. Setelah tanggal wajib hapus tercapai, dokumen dihapus secara otomatis.</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>Simpan penahanan</target>
+        <target>Simpan retensi</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>Id</target>
+        <target>ID</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -404,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>Pratilik</target>
+        <target>Pratinjau</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -431,7 +623,7 @@
       </notes>
       <segment state="translated">
         <source>Last edited</source>
-        <target>Terakhir disunting</target>
+        <target>Terakhir diubah</target>
       </segment>
     </unit>
     <unit id="col_options">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>Tak ada tag yang ditugaskan pada dokumen ini.</target>
+        <target>Belum ada tag yang ditetapkan pada dokumen ini.</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>Tag yang telah ada</target>
+        <target>Tag yang ada</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>Tag assign</target>
+        <target>Tetapkan tag</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -512,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>Buat dan assign</target>
+        <target>Buat dan tetapkan</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -530,7 +722,7 @@
       </notes>
       <segment state="translated">
         <source>Latest documents</source>
-        <target>Dokumen terakhir</target>
+        <target>Dokumen terbaru</target>
       </segment>
     </unit>
     <unit id="upload_document">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>Sunting kontainer</target>
+        <target>Ubah kontainer</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -584,7 +776,7 @@
       </notes>
       <segment state="translated">
         <source>Abort</source>
-        <target>Batal</target>
+        <target>Batalkan</target>
       </segment>
     </unit>
     <unit id="save">
@@ -612,7 +804,7 @@
       </notes>
       <segment state="translated">
         <source>Edit</source>
-        <target>Sunting</target>
+        <target>Ubah</target>
       </segment>
     </unit>
     <unit id="delete">
@@ -631,7 +823,7 @@
       </notes>
       <segment state="translated">
         <source>Edit document</source>
-        <target>Sunting dokumen</target>
+        <target>Ubah dokumen</target>
       </segment>
     </unit>
     <unit id="doc_title_label">
@@ -649,7 +841,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>Tilik dokumen</target>
+        <target>Lihat dokumen</target>
       </segment>
     </unit>
     <unit id="download">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>Ruas metadata gubahan</target>
+        <target>Kolom metadata kustom</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>Tak ada ruas metadata gubahan yang didefinisikan untuk lokasi penyimpanan ini.</target>
+        <target>Belum ada kolom metadata kustom yang ditentukan untuk lokasi penyimpanan ini.</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -694,7 +886,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>Nama tugas</target>
+        <target>Nama kolom</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -721,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>Ubah nama metadata -field</target>
+        <target>Ganti nama kolom metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -730,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>Hapus metadata- field</target>
+        <target>Hapus kolom metadata</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -757,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>Ya / Tidak</target>
+        <target>Ya/Tidak</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -766,7 +958,7 @@
       </notes>
       <segment state="translated">
         <source>Number</source>
-        <target>Nomor</target>
+        <target>Angka</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_timestamp">
@@ -784,7 +976,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>Tambah ruas</target>
+        <target>Tambah kolom</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>Hanya moderator dari storage- lokasi dapat mengubah metadata- nya.</target>
+        <target>Hanya moderator lokasi penyimpanan yang dapat mengubah kolom metadata-nya.</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -802,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>Istilah pencarian</target>
+        <target>Kata kunci pencarian</target>
       </segment>
     </unit>
     <unit id="search">
@@ -830,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>Belum ada label.</target>
+        <target>Belum ada tag.</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -885,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>sendiri</target>
+        <target>milik sendiri</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -942,6 +1134,33 @@
         <target>Menu pengguna:</target>
       </segment>
     </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>Dokumen yang dapat Anda akses</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>Lokasi penyimpanan yang dapat Anda akses</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>Lokasi penyimpanan milik Anda</target>
+      </segment>
+    </unit>
     <unit id="hello_user">
       <notes>
         <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:3,4</note>
@@ -958,7 +1177,25 @@
       </notes>
       <segment state="translated">
         <source>Logout</source>
-        <target>Log Keluar</target>
+        <target>Keluar</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>belum diatur</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>Belum diatur. Default:</target>
       </segment>
     </unit>
     <unit id="user.settings.colorscheme">
@@ -968,6 +1205,15 @@
       <segment state="translated">
         <source>Color scheme</source>
         <target>Skema warna</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>Sistem</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1023,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>Folder utama bagi dokumen baru</target>
+        <target>Folder default untuk dokumen baru</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1032,7 +1278,7 @@
       </notes>
       <segment state="translated">
         <source>None</source>
-        <target>Nihil</target>
+        <target>Tidak ada</target>
       </segment>
     </unit>
     <unit id="doc_metadata_heading">
@@ -1041,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>Meta- data dokumen:</target>
+        <target>Metadata dokumen:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1068,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>ID Teknis:</target>
+        <target>ID teknis:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1077,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>Nama berkas:</target>
+        <target>Nama file:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1086,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>Nama berkas asli:</target>
+        <target>Nama file asli:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1113,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>Versi-tanggal:</target>
+        <target>Tanggal versi:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>Al- ringkasan:</target>
+        <target>Ringkasan AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>Buat ringkasan al-</target>
+        <target>Buat ringkasan AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>Menghasilkan al- ringkasan..</target>
+        <target>Membuat ringkasan AI…</target>
       </segment>
     </unit>
   </file>

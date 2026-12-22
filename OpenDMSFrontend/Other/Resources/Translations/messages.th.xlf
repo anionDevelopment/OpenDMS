@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US">
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="th">
   <file id="ngi18n" original="ng.template">
     <unit id="admin_menu_label">
       <notes>
@@ -7,7 +7,7 @@
       </notes>
       <segment state="translated">
         <source>Admin-menu:</source>
-        <target>Admin-menu:</target>
+        <target>เมนูผู้ดูแลระบบ:</target>
       </segment>
     </unit>
     <unit id="admin_dashboard">
@@ -16,7 +16,7 @@
       </notes>
       <segment state="translated">
         <source>Admin dashboard</source>
-        <target>แถบชุดลวดลายStencils</target>
+        <target>แดชบอร์ดผู้ดูแลระบบ</target>
       </segment>
     </unit>
     <unit id="setting_self_registration_is_enabled">
@@ -25,7 +25,7 @@
       </notes>
       <segment state="translated">
         <source>Self-registration is enabled</source>
-        <target>เปิดใช้งานการแสดงผลด้วยตนเอง</target>
+        <target>เปิดใช้งานการลงทะเบียนด้วยตนเอง</target>
       </segment>
     </unit>
     <unit id="setting_profile_pictures_from_gravatar_are_enabled">
@@ -34,7 +34,7 @@
       </notes>
       <segment state="translated">
         <source>Use the profile-pictures of the users from Gravatar when available</source>
-        <target>ใช้รูปแบบโพรไฟล์ของผู้ใช้จาก Gravatar เมื่อมี</target>
+        <target>ใช้รูปโปรไฟล์ของผู้ใช้จาก Gravatar เมื่อมี</target>
       </segment>
     </unit>
     <unit id="settings">
@@ -44,7 +44,7 @@
       </notes>
       <segment state="translated">
         <source>settings</source>
-        <target>ตั้งค่า</target>
+        <target>การตั้งค่า</target>
       </segment>
     </unit>
     <unit id="setting_auto_generate_ai_summary">
@@ -53,7 +53,7 @@
       </notes>
       <segment state="translated">
         <source>Automatically generate an AI-summary whenever a document is added or changed</source>
-        <target>สร้างเอกสารแบบ AI- sumary โดยอัตโนมัติ เมื่อไรก็ตามที่มีการเพิ่มหรือเปลี่ยนแปลงเอกสาร</target>
+        <target>สร้างสรุปด้วย AI โดยอัตโนมัติทุกครั้งที่เพิ่มหรือแก้ไขเอกสาร</target>
       </segment>
     </unit>
     <unit id="admin_user_placeholder">
@@ -62,7 +62,7 @@
       </notes>
       <segment state="translated">
         <source>user works!</source>
-        <target>ผู้ใช้ทํางาน!</target>
+        <target>user works!</target>
       </segment>
     </unit>
     <unit id="users">
@@ -80,7 +80,7 @@
       </notes>
       <segment state="translated">
         <source>Every user is listed. A checked box means that the user is a member of that group.</source>
-        <target>ทุกผู้ใช้มีรายชื่อ กล่องกาเลือกหมายความว่า ผู้ใช้เป็นสมาชิกของกลุ่มดังกล่าว.</target>
+        <target>แสดงผู้ใช้ทั้งหมด ช่องที่ทำเครื่องหมายหมายถึงผู้ใช้เป็นสมาชิกของกลุ่มนั้น</target>
       </segment>
     </unit>
     <unit id="users_col_name">
@@ -107,7 +107,7 @@
       </notes>
       <segment state="translated">
         <source>You must be authenticated for this action.</source>
-        <target>คุณต้องยืนยันการกระทํานี้.</target>
+        <target>คุณต้องยืนยันตัวตนก่อนจึงจะดำเนินการนี้ได้</target>
       </segment>
     </unit>
     <unit id="hint_not_authorized">
@@ -116,7 +116,7 @@
       </notes>
       <segment state="translated">
         <source>You are not authorized for this action.</source>
-        <target>คุณไม่ได้รับอนุมัติสําหรับการกระทํานี้.</target>
+        <target>คุณไม่มีสิทธิ์ดำเนินการนี้</target>
       </segment>
     </unit>
     <unit id="hint_not_found">
@@ -125,7 +125,7 @@
       </notes>
       <segment state="translated">
         <source>Site not found</source>
-        <target>ไม่พบไซต์</target>
+        <target>ไม่พบเว็บไซต์</target>
       </segment>
     </unit>
     <unit id="username">
@@ -143,7 +143,7 @@
       </notes>
       <segment state="translated">
         <source>Example: johndoe</source>
-        <target>ตัว อย่าง: จอห์น โด</target>
+        <target>ตัวอย่าง: johndoe</target>
       </segment>
     </unit>
     <unit id="password">
@@ -161,7 +161,7 @@
       </notes>
       <segment state="translated">
         <source>Login</source>
-        <target>ล็อกอิน</target>
+        <target>เข้าสู่ระบบ</target>
       </segment>
     </unit>
     <unit id="oidc_provider_label">
@@ -170,7 +170,7 @@
       </notes>
       <segment state="translated">
         <source>Login with</source>
-        <target>ล็อกอินด้วย</target>
+        <target>เข้าสู่ระบบด้วย</target>
       </segment>
     </unit>
     <unit id="oidc_login_button">
@@ -179,7 +179,7 @@
       </notes>
       <segment state="translated">
         <source>Login with selected provider</source>
-        <target>ล็อกอินด้วยผู้ให้บริการที่เลือก</target>
+        <target>เข้าสู่ระบบด้วยผู้ให้บริการที่เลือก</target>
       </segment>
     </unit>
     <unit id="oidc_callback_loading">
@@ -188,7 +188,7 @@
       </notes>
       <segment state="translated">
         <source>Completing login, please wait...</source>
-        <target>กําลังทําการล็อกอิน โปรดรอสักครู่...</target>
+        <target>กำลังดำเนินการเข้าสู่ระบบให้เสร็จสิ้น กรุณารอสักครู่...</target>
       </segment>
     </unit>
     <unit id="oidc_callback_missing_params">
@@ -197,7 +197,7 @@
       </notes>
       <segment state="translated">
         <source>Missing OIDC callback parameters.</source>
-        <target>ตัวแปรการเรียกตัว OIDC หายไป.</target>
+        <target>ไม่มีพารามิเตอร์ callback ของ OIDC</target>
       </segment>
     </unit>
     <unit id="oidc_callback_state_mismatch">
@@ -206,7 +206,7 @@
       </notes>
       <segment state="translated">
         <source>Invalid OIDC state. Please try logging in again.</source>
-        <target>สถานะ OIDC ไม่ถูกต้อง กรุณาลองเข้าไปอีกครั้ง.</target>
+        <target>สถานะ OIDC ไม่ถูกต้อง กรุณาลองเข้าสู่ระบบอีกครั้ง</target>
       </segment>
     </unit>
     <unit id="oidc_callback_exchange_failed">
@@ -215,7 +215,199 @@
       </notes>
       <segment state="translated">
         <source>Login failed. Please try again.</source>
-        <target>การล็อกอินล้มเหลว กรุณาลองอีกครั้ง.</target>
+        <target>เข้าสู่ระบบไม่สำเร็จ กรุณาลองอีกครั้ง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.title">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:1,2</note>
+      </notes>
+      <segment state="translated">
+        <source>Access tokens</source>
+        <target>โทเคนการเข้าถึง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.description">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:2,3</note>
+      </notes>
+      <segment state="translated">
+        <source>An access token lets a client like a script or an app act on your behalf without your username and your password. It can read data which is not sensitive. Whether it can also modify and retrieve sensitive data like the content of documents is chosen when it is generated and can not be changed afterwards. It can not log in, change your account or manage access tokens.</source>
+        <target>โทเคนการเข้าถึงช่วยให้ไคลเอนต์ เช่น สคริปต์หรือแอป ดำเนินการแทนคุณได้โดยไม่ต้องใช้ชื่อผู้ใช้และรหัสผ่าน โทเคนอ่านข้อมูลที่ไม่ละเอียดอ่อนได้ ส่วนการแก้ไขและการเรียกข้อมูลที่ละเอียดอ่อน เช่น เนื้อหาของเอกสาร จะเลือกตอนสร้างโทเคนและเปลี่ยนภายหลังไม่ได้ โทเคนไม่สามารถเข้าสู่ระบบ เปลี่ยนแปลงบัญชีของคุณ หรือจัดการโทเคนการเข้าถึงได้</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>ชื่อ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.validuntil">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Valid until</source>
+        <target>ใช้ได้ถึง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:12,13</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>อนุญาตให้แก้ไข</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:13,14</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>อนุญาตให้เรียกข้อมูลที่ละเอียดอ่อน</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generate">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:14,17</note>
+      </notes>
+      <segment state="translated">
+        <source>Generate access token</source>
+        <target>สร้างโทเคนการเข้าถึง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.generated">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:18,19</note>
+      </notes>
+      <segment state="translated">
+        <source>Copy the new access token now. It is not shown again. Note its id as well, the list below identifies the token only by its id.</source>
+        <target>คัดลอกโทเคนการเข้าถึงใหม่ตอนนี้ โทเคนจะไม่แสดงอีก จดรหัสของโทเคนไว้ด้วย เพราะรายการด้านล่างระบุโทเคนด้วยรหัสเท่านั้น</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:20,21</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>รหัส</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.value">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:24,25</note>
+      </notes>
+      <segment state="translated">
+        <source>Access token</source>
+        <target>โทเคนการเข้าถึง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.none">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:29,31</note>
+      </notes>
+      <segment state="translated">
+        <source>You have not generated an access token yet.</source>
+        <target>คุณยังไม่ได้สร้างโทเคนการเข้าถึง</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.name">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:33,34</note>
+      </notes>
+      <segment state="translated">
+        <source>Name</source>
+        <target>ชื่อ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.id">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:38</note>
+      </notes>
+      <segment state="translated">
+        <source>Id</source>
+        <target>รหัส</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.expiredmoment">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:41,43</note>
+      </notes>
+      <segment state="translated">
+        <source>Expires</source>
+        <target>หมดอายุ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.never">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:46,50</note>
+      </notes>
+      <segment state="translated">
+        <source>Never</source>
+        <target>ไม่มีวันหมดอายุ</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtomodify">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:51,53</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to modify</source>
+        <target>อนุญาตให้แก้ไข</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.yes">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:54,56</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:64,66</note>
+      </notes>
+      <segment state="translated">
+        <source>Yes</source>
+        <target>ใช่</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.no">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:56,60</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:66,70</note>
+      </notes>
+      <segment state="translated">
+        <source>No</source>
+        <target>ไม่</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.isallowedtoretrievesensitivedata">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:61,63</note>
+      </notes>
+      <segment state="translated">
+        <source>Allowed to retrieve sensitive data</source>
+        <target>อนุญาตให้เรียกข้อมูลที่ละเอียดอ่อน</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.header.options">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:71,73</note>
+      </notes>
+      <segment state="translated">
+        <source>Options</source>
+        <target>ตัวเลือก</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.accesstokens.delete">
+      <notes>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+        <note category="location">src/app/modules/user-area/access-tokens/access-tokens.component.html:73</note>
+      </notes>
+      <segment state="translated">
+        <source>Delete access token</source>
+        <target>ลบโทเคนการเข้าถึง</target>
       </segment>
     </unit>
     <unit id="delete_dialog_title">
@@ -233,7 +425,7 @@
       </notes>
       <segment state="translated">
         <source>Would you like to delete this item?</source>
-        <target>คุณต้องการลบรายการนี้หรือไม่?</target>
+        <target>ต้องการลบรายการนี้หรือไม่</target>
       </segment>
     </unit>
     <unit id="no">
@@ -260,7 +452,7 @@
       </notes>
       <segment state="translated">
         <source>document(s)</source>
-        <target />
+        <target>เอกสาร</target>
       </segment>
     </unit>
     <unit id="document_metadata_title">
@@ -269,7 +461,7 @@
       </notes>
       <segment state="translated">
         <source>Metadata</source>
-        <target>ข้อมูลกํากับภาพ</target>
+        <target>เมทาดาทา</target>
       </segment>
     </unit>
     <unit id="document_metadata_none">
@@ -278,7 +470,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for the storage-location of this document.</source>
-        <target>ยังไม่มีการกําหนดช่องข้อมูลกํากับสําหรับจัดเก็บเอกสารนี้.</target>
+        <target>ไม่ได้กำหนดฟิลด์เมทาดาทาแบบกำหนดเองสำหรับที่จัดเก็บของเอกสารนี้</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_not_set">
@@ -287,7 +479,7 @@
       </notes>
       <segment state="translated">
         <source>Not set</source>
-        <target>ยังไม่ได้ตั้งค่า</target>
+        <target>ไม่ได้ตั้งค่า</target>
       </segment>
     </unit>
     <unit id="document_metadata_boolean_true">
@@ -314,7 +506,7 @@
       </notes>
       <segment state="translated">
         <source>The metadata of this document could not be changed.</source>
-        <target>ไม่สามารถเปลี่ยนข้อมูลกํากับภาพของเอกสารนี้ได้.</target>
+        <target>ไม่สามารถเปลี่ยนเมทาดาทาของเอกสารนี้ได้</target>
       </segment>
     </unit>
     <unit id="preview_alt">
@@ -323,7 +515,7 @@
       </notes>
       <segment state="translated">
         <source>preview</source>
-        <target>แสดงตัวอย่าง</target>
+        <target>ตัวอย่าง</target>
       </segment>
     </unit>
     <unit id="large_preview_alt">
@@ -332,7 +524,7 @@
       </notes>
       <segment state="translated">
         <source>large preview</source>
-        <target>แสดงตัวอย่างขนาดใหญ่</target>
+        <target>ตัวอย่างขนาดใหญ่</target>
       </segment>
     </unit>
     <unit id="document_retention_title">
@@ -341,7 +533,7 @@
       </notes>
       <segment state="translated">
         <source>Retention</source>
-        <target>แก้ไขโครงการหลัก..</target>
+        <target>การเก็บรักษา</target>
       </segment>
     </unit>
     <unit id="document_retention_description">
@@ -350,7 +542,7 @@
       </notes>
       <segment state="translated">
         <source>As long as the date before which the document must not be deleted is in the future, the document can not be deleted. When the date after which it must be deleted is reached, it is deleted automatically.</source>
-        <target>ตราบใดที่ยังไม่สามารถลบเอกสารได้ในอนาคต ดังนั้นเอกสารจึงไม่สามารถถูกลบได้ เมื่อมีการลบวันที่หลังจากวันที่มันจะต้องถูกลบออกไป มันจะถูกลบออกโดยอัตโนมัติ.</target>
+        <target>ตราบใดที่วันที่ซึ่งห้ามลบเอกสารก่อนหน้านั้นยังไม่ถึง จะลบเอกสารไม่ได้ เมื่อถึงวันที่ที่ต้องลบเอกสาร ระบบจะลบเอกสารโดยอัตโนมัติ</target>
       </segment>
     </unit>
     <unit id="document_retention_delete_not_allowed_before_label">
@@ -359,7 +551,7 @@
       </notes>
       <segment state="translated">
         <source>Must not be deleted before</source>
-        <target>ต้องไม่ลบก่อน</target>
+        <target>ห้ามลบก่อน</target>
       </segment>
     </unit>
     <unit id="document_retention_must_be_deleted_after_label">
@@ -368,7 +560,7 @@
       </notes>
       <segment state="translated">
         <source>Must be deleted after</source>
-        <target>ต้องถูกลบทิ้งหลังจาก</target>
+        <target>ต้องลบหลังจาก</target>
       </segment>
     </unit>
     <unit id="document_retention_save">
@@ -377,7 +569,7 @@
       </notes>
       <segment state="translated">
         <source>Save retention</source>
-        <target>บันทึกการแนบแฟ้ม</target>
+        <target>บันทึกการเก็บรักษา</target>
       </segment>
     </unit>
     <unit id="document_retention_change_not_allowed">
@@ -386,7 +578,7 @@
       </notes>
       <segment state="translated">
         <source>The retention of this document could not be changed.</source>
-        <target>ไม่สามารถเปลี่ยนแปลงการแนบแฟ้มของเอกสารนี้ได้.</target>
+        <target>ไม่สามารถเปลี่ยนการเก็บรักษาของเอกสารนี้ได้</target>
       </segment>
     </unit>
     <unit id="col_id">
@@ -395,7 +587,7 @@
       </notes>
       <segment state="translated">
         <source>Id</source>
-        <target>หมายเลข</target>
+        <target>รหัส</target>
       </segment>
     </unit>
     <unit id="col_preview">
@@ -404,7 +596,7 @@
       </notes>
       <segment state="translated">
         <source>Preview</source>
-        <target>แสดงตัวอย่าง</target>
+        <target>ตัวอย่าง</target>
       </segment>
     </unit>
     <unit id="col_title">
@@ -413,7 +605,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>ชื่อ</target>
+        <target>ชื่อเรื่อง</target>
       </segment>
     </unit>
     <unit id="col_created_at">
@@ -449,7 +641,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>ป้ายกํากับ</target>
+        <target>แท็ก</target>
       </segment>
     </unit>
     <unit id="document_tags_none">
@@ -458,7 +650,7 @@
       </notes>
       <segment state="translated">
         <source>No tags are assigned to this document yet.</source>
-        <target>ยังไม่ได้กําหนดป้ายกํากับให้กับเอกสารนี้.</target>
+        <target>ยังไม่ได้กำหนดแท็กให้เอกสารนี้</target>
       </segment>
     </unit>
     <unit id="document_tag_unassign">
@@ -467,7 +659,7 @@
       </notes>
       <segment state="translated">
         <source>Remove tag from document</source>
-        <target>ลบป้ายกํากับออกจากเอกสาร</target>
+        <target>นำแท็กออกจากเอกสาร</target>
       </segment>
     </unit>
     <unit id="document_tag_existing_label">
@@ -476,7 +668,7 @@
       </notes>
       <segment state="translated">
         <source>Existing tag</source>
-        <target>ป้ายกํากับที่มี</target>
+        <target>แท็กที่มีอยู่</target>
       </segment>
     </unit>
     <unit id="document_tag_assign">
@@ -485,7 +677,7 @@
       </notes>
       <segment state="translated">
         <source>Assign tag</source>
-        <target>กําหนดป้ายกํากับ</target>
+        <target>กำหนดแท็ก</target>
       </segment>
     </unit>
     <unit id="document_tag_new_name_label">
@@ -494,7 +686,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>ป้ายกํากับใหม่</target>
+        <target>แท็กใหม่</target>
       </segment>
     </unit>
     <unit id="document_tag_new_color_label">
@@ -512,7 +704,7 @@
       </notes>
       <segment state="translated">
         <source>Create and assign</source>
-        <target>สร้างและมอบหมายงาน</target>
+        <target>สร้างและกำหนด</target>
       </segment>
     </unit>
     <unit id="document_tag_change_not_allowed">
@@ -521,7 +713,7 @@
       </notes>
       <segment state="translated">
         <source>The tags of this document could not be changed.</source>
-        <target>ไม่สามารถเปลี่ยนป้ายกํากับของเอกสารนี้ได้.</target>
+        <target>ไม่สามารถเปลี่ยนแท็กของเอกสารนี้ได้</target>
       </segment>
     </unit>
     <unit id="tab_latest_documents">
@@ -566,7 +758,7 @@
       </notes>
       <segment state="translated">
         <source>Edit container</source>
-        <target>แก้ไขเครื่องมือ</target>
+        <target>แก้ไขคอนเทนเนอร์</target>
       </segment>
     </unit>
     <unit id="container_title_label">
@@ -575,7 +767,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>ชื่อ</target>
+        <target>ชื่อเรื่อง</target>
       </segment>
     </unit>
     <unit id="abort">
@@ -640,7 +832,7 @@
       </notes>
       <segment state="translated">
         <source>Title</source>
-        <target>ชื่อ</target>
+        <target>ชื่อเรื่อง</target>
       </segment>
     </unit>
     <unit id="view_document">
@@ -649,7 +841,7 @@
       </notes>
       <segment state="translated">
         <source>View document</source>
-        <target>แสดงเอกสาร</target>
+        <target>ดูเอกสาร</target>
       </segment>
     </unit>
     <unit id="download">
@@ -667,7 +859,7 @@
       </notes>
       <segment state="translated">
         <source>Add storage location</source>
-        <target>เพิ่มตําแหน่งจัดเก็บ</target>
+        <target>เพิ่มที่จัดเก็บ</target>
       </segment>
     </unit>
     <unit id="metadata_fields_title">
@@ -676,7 +868,7 @@
       </notes>
       <segment state="translated">
         <source>Custom metadata-fields</source>
-        <target>ช่องข้อมูลข้อมูลกํากับภาพที่กําหนดเอง</target>
+        <target>ฟิลด์เมทาดาทาแบบกำหนดเอง</target>
       </segment>
     </unit>
     <unit id="metadata_fields_none">
@@ -685,7 +877,7 @@
       </notes>
       <segment state="translated">
         <source>No custom metadata-fields are defined for this storage-location yet.</source>
-        <target>ยังไม่มีการกําหนดช่องข้อมูลกํากับสําหรับจัดเก็บข้อมูล.</target>
+        <target>ยังไม่ได้กำหนดฟิลด์เมทาดาทาแบบกำหนดเองสำหรับที่จัดเก็บนี้</target>
       </segment>
     </unit>
     <unit id="metadata_field_name_label">
@@ -694,7 +886,7 @@
       </notes>
       <segment state="translated">
         <source>Field-name</source>
-        <target>ชื่อช่องข้อมูล</target>
+        <target>ชื่อฟิลด์</target>
       </segment>
     </unit>
     <unit id="metadata_field_rename_save">
@@ -721,7 +913,7 @@
       </notes>
       <segment state="translated">
         <source>Rename metadata-field</source>
-        <target>เปลี่ยนชื่อช่องข้อมูลกํากับ</target>
+        <target>เปลี่ยนชื่อฟิลด์เมทาดาทา</target>
       </segment>
     </unit>
     <unit id="metadata_field_remove">
@@ -730,7 +922,7 @@
       </notes>
       <segment state="translated">
         <source>Remove metadata-field</source>
-        <target>ลบช่องข้อมูลกํากับ</target>
+        <target>นำฟิลด์เมทาดาทาออก</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_label">
@@ -739,7 +931,7 @@
       </notes>
       <segment state="translated">
         <source>Type</source>
-        <target>ชนิด</target>
+        <target>ประเภท</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_string">
@@ -757,7 +949,7 @@
       </notes>
       <segment state="translated">
         <source>Yes/No</source>
-        <target>ใช่/ ไม่</target>
+        <target>ใช่/ไม่</target>
       </segment>
     </unit>
     <unit id="metadata_field_type_double">
@@ -784,7 +976,7 @@
       </notes>
       <segment state="translated">
         <source>Add field</source>
-        <target>เพิ่มช่องข้อมูล</target>
+        <target>เพิ่มฟิลด์</target>
       </segment>
     </unit>
     <unit id="metadata_field_change_not_allowed">
@@ -793,7 +985,7 @@
       </notes>
       <segment state="translated">
         <source>Only a moderator of the storage-location may change its metadata-fields.</source>
-        <target>การปรับตั้งของคลังข้อมูลเท่านั้น ที่จะเปลี่ยนข้อมูลกํากับได้.</target>
+        <target>เฉพาะผู้ดูแลของที่จัดเก็บเท่านั้นที่เปลี่ยนฟิลด์เมทาดาทาได้</target>
       </segment>
     </unit>
     <unit id="search_term">
@@ -802,7 +994,7 @@
       </notes>
       <segment state="translated">
         <source>Search term</source>
-        <target>เงื่อนไขการค้นหา</target>
+        <target>คำค้นหา</target>
       </segment>
     </unit>
     <unit id="search">
@@ -821,7 +1013,7 @@
       </notes>
       <segment state="translated">
         <source>Tags</source>
-        <target>ป้ายกํากับ</target>
+        <target>แท็ก</target>
       </segment>
     </unit>
     <unit id="tag_management_none">
@@ -830,7 +1022,7 @@
       </notes>
       <segment state="translated">
         <source>There are no tags yet.</source>
-        <target>ยังไม่ได้แท็ก.</target>
+        <target>ยังไม่มีแท็ก</target>
       </segment>
     </unit>
     <unit id="tag_management_name_label">
@@ -858,7 +1050,7 @@
       </notes>
       <segment state="translated">
         <source>Save tag</source>
-        <target>บันทึกป้ายกํากับ</target>
+        <target>บันทึกแท็ก</target>
       </segment>
     </unit>
     <unit id="tag_management_cancel">
@@ -876,7 +1068,7 @@
       </notes>
       <segment state="translated">
         <source>global</source>
-        <target>ทั่ว โลก</target>
+        <target>ส่วนกลาง</target>
       </segment>
     </unit>
     <unit id="tag_management_scope_own">
@@ -885,7 +1077,7 @@
       </notes>
       <segment state="translated">
         <source>own</source>
-        <target>ของเอง</target>
+        <target>ของตนเอง</target>
       </segment>
     </unit>
     <unit id="tag_management_change">
@@ -894,7 +1086,7 @@
       </notes>
       <segment state="translated">
         <source>Change tag</source>
-        <target>เปลี่ยนป้าย</target>
+        <target>เปลี่ยนแท็ก</target>
       </segment>
     </unit>
     <unit id="tag_management_delete">
@@ -903,7 +1095,7 @@
       </notes>
       <segment state="translated">
         <source>Delete tag</source>
-        <target>ลบป้าย</target>
+        <target>ลบแท็ก</target>
       </segment>
     </unit>
     <unit id="tag_management_new_name_label">
@@ -912,7 +1104,7 @@
       </notes>
       <segment state="translated">
         <source>New tag</source>
-        <target>ป้ายกํากับใหม่</target>
+        <target>แท็กใหม่</target>
       </segment>
     </unit>
     <unit id="tag_management_create">
@@ -921,7 +1113,7 @@
       </notes>
       <segment state="translated">
         <source>Create tag</source>
-        <target>สร้างป้ายกํากับ</target>
+        <target>สร้างแท็ก</target>
       </segment>
     </unit>
     <unit id="tag_management_change_not_allowed">
@@ -930,7 +1122,7 @@
       </notes>
       <segment state="translated">
         <source>The tag could not be changed.</source>
-        <target>ไม่สามารถเปลี่ยนแปลงป้ายกํากับได้.</target>
+        <target>ไม่สามารถเปลี่ยนแท็กได้</target>
       </segment>
     </unit>
     <unit id="user_menu_label">
@@ -939,7 +1131,34 @@
       </notes>
       <segment state="translated">
         <source>User-menu:</source>
-        <target>ผู้ใช้:</target>
+        <target>เมนูผู้ใช้:</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_documents">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:5,6</note>
+      </notes>
+      <segment state="translated">
+        <source>Documents you have access to</source>
+        <target>เอกสารที่คุณเข้าถึงได้</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_accessible_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:7,8</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you have access to</source>
+        <target>ที่จัดเก็บที่คุณเข้าถึงได้</target>
+      </segment>
+    </unit>
+    <unit id="dashboard_owned_storage_locations">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-dashboard/user-dashboard.component.html:9,10</note>
+      </notes>
+      <segment state="translated">
+        <source>Storage locations you own</source>
+        <target>ที่จัดเก็บที่คุณเป็นเจ้าของ</target>
       </segment>
     </unit>
     <unit id="hello_user">
@@ -961,6 +1180,24 @@
         <target>ออกจากระบบ</target>
       </segment>
     </unit>
+    <unit id="user.settings.unset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:5,7</note>
+      </notes>
+      <segment state="translated">
+        <source>unset</source>
+        <target>ไม่ได้ตั้งค่า</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.notset">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-setting/user-setting.component.html:8,9</note>
+      </notes>
+      <segment state="translated">
+        <source>Not set. Default:</source>
+        <target>ไม่ได้ตั้งค่า ค่าเริ่มต้น:</target>
+      </segment>
+    </unit>
     <unit id="user.settings.colorscheme">
       <notes>
         <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:5,6</note>
@@ -968,6 +1205,15 @@
       <segment state="translated">
         <source>Color scheme</source>
         <target>ชุดสี</target>
+      </segment>
+    </unit>
+    <unit id="user.settings.colorscheme.system">
+      <notes>
+        <note category="location">src/app/modules/user-area/user-settings/user-settings.component.html:4</note>
+      </notes>
+      <segment state="translated">
+        <source>System</source>
+        <target>ระบบ</target>
       </segment>
     </unit>
     <unit id="user.settings.language">
@@ -1004,7 +1250,7 @@
       </notes>
       <segment state="translated">
         <source>American</source>
-        <target>อเมริกัน</target>
+        <target>แบบอเมริกัน</target>
       </segment>
     </unit>
     <unit id="time_format_european">
@@ -1013,7 +1259,7 @@
       </notes>
       <segment state="translated">
         <source>European</source>
-        <target>ยุโรป</target>
+        <target>แบบยุโรป</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer">
@@ -1023,7 +1269,7 @@
       </notes>
       <segment state="translated">
         <source>Default folder for new documents</source>
-        <target>โฟลเดอร์ปริยายสําหรับเอกสารใหม่</target>
+        <target>โฟลเดอร์เริ่มต้นสำหรับเอกสารใหม่</target>
       </segment>
     </unit>
     <unit id="user.settings.defaultcontainer.none">
@@ -1041,7 +1287,7 @@
       </notes>
       <segment state="translated">
         <source>Document meta-data:</source>
-        <target>ข้อมูลกํากับเอกสาร:</target>
+        <target>เมทาดาทาของเอกสาร:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_title_label">
@@ -1059,7 +1305,7 @@
       </notes>
       <segment state="translated">
         <source>ID:</source>
-        <target>หมายเลข:</target>
+        <target>ID:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_technical_id_label">
@@ -1068,7 +1314,7 @@
       </notes>
       <segment state="translated">
         <source>Technical ID:</source>
-        <target>หมายเลขประจําตัว:</target>
+        <target>ID ทางเทคนิค:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_filename_label">
@@ -1077,7 +1323,7 @@
       </notes>
       <segment state="translated">
         <source>Filename:</source>
-        <target>ชื่อแฟ้ม:</target>
+        <target>ชื่อไฟล์:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_original_filename_label">
@@ -1086,7 +1332,7 @@
       </notes>
       <segment state="translated">
         <source>Original filename:</source>
-        <target>ชื่อแฟ้มดั้งเดิม:</target>
+        <target>ชื่อไฟล์ดั้งเดิม:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_import_date_label">
@@ -1095,7 +1341,7 @@
       </notes>
       <segment state="translated">
         <source>Import-date:</source>
-        <target>วันที่นําเข้า:</target>
+        <target>วันที่นำเข้า:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_label">
@@ -1104,7 +1350,7 @@
       </notes>
       <segment state="translated">
         <source>Version:</source>
-        <target>รุ่น:</target>
+        <target>เวอร์ชัน:</target>
       </segment>
     </unit>
     <unit id="doc_metadata_version_date_label">
@@ -1113,7 +1359,7 @@
       </notes>
       <segment state="translated">
         <source>Version-date:</source>
-        <target>วันที่:</target>
+        <target>วันที่ของเวอร์ชัน:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_heading">
@@ -1122,7 +1368,7 @@
       </notes>
       <segment state="translated">
         <source>AI-summary:</source>
-        <target>AI-Sumary:</target>
+        <target>สรุปด้วย AI:</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generate_button">
@@ -1131,7 +1377,7 @@
       </notes>
       <segment state="translated">
         <source>Generate AI-summary</source>
-        <target>สร้าง Amary AI</target>
+        <target>สร้างสรุปด้วย AI</target>
       </segment>
     </unit>
     <unit id="doc_ai_summary_generating_label">
@@ -1140,7 +1386,7 @@
       </notes>
       <segment state="translated">
         <source>Generating AI-summary…</source>
-        <target>กําลังสร้าง AI-Sumary..</target>
+        <target>กำลังสร้างสรุปด้วย AI…</target>
       </segment>
     </unit>
   </file>

@@ -1037,6 +1037,43 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             return storageLocationId;
         }
 
+        /// <summary>Stores a document in the given container and returns its id.</summary>
+        private static string AddTestDocument(IPersistence persistence, string userId, string containerId)
+        {
+            Document document = new Document(Guid.NewGuid().ToString(), OneLineString.From("title"), OneLineString.From("Filename.pdf"), OneLineString.From($"Originalfilename_{Guid.NewGuid()}.pdf"), new DateTimeOffset(2025, 11, 17, 20, 01, 00, TimeSpan.Zero), 1, new HashSet<Tag>(), OneLineString.From("application/pdf"), new byte[] { 1, 2, 3, 4 }, string.Empty, new byte[] { 1, 2 }, false, default, default, CodeUnitSpecificConstants.RolenameUsers, new HashSet<string>(), userId);
+            persistence.CreateDocument(document);
+            persistence.SetParentOfContainee(document, containerId);
+            return document.Id;
+        }
+
+        [TestMethod(DisplayName = nameof(StatisticsOfUserCountOnlyWhatTheUserCanAccessTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void StatisticsOfUserCountOnlyWhatTheUserCanAccessTest()
+        {
+            //arrange: the user owns two storage-locations with three documents altogether, one of which is deleted; another user owns a storage-location with one document.
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+            string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+            string otherUserId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+            UserStatisticsDTO statisticsBefore = businessLogicService.GetStatisticsOfUser(userId);
+            string firstStorageLocationId = SetupFurtherStorageLocation(persistence, userId, $"sl-{Guid.NewGuid()}");
+            string secondStorageLocationId = SetupFurtherStorageLocation(persistence, userId, $"sl-{Guid.NewGuid()}");
+            string storageLocationOfOtherUserId = SetupFurtherStorageLocation(persistence, otherUserId, $"sl-{Guid.NewGuid()}");
+            AddTestDocument(persistence, userId, firstStorageLocationId);
+            AddTestDocument(persistence, userId, secondStorageLocationId);
+            string deletedDocumentId = AddTestDocument(persistence, userId, secondStorageLocationId);
+            businessLogicService.SoftDelete(userId, deletedDocumentId, "obsolete");
+            AddTestDocument(persistence, otherUserId, storageLocationOfOtherUserId);
+
+            //act
+            UserStatisticsDTO statistics = businessLogicService.GetStatisticsOfUser(userId);
+
+            //assert: neither the deleted document nor anything of the other user is counted.
+            Assert.AreEqual(statisticsBefore.AmountOfAccessibleDocuments + 2, statistics.AmountOfAccessibleDocuments);
+            Assert.AreEqual(statisticsBefore.AmountOfAccessibleStorageLocations + 2, statistics.AmountOfAccessibleStorageLocations);
+            Assert.AreEqual(statisticsBefore.AmountOfOwnedStorageLocations + 2, statistics.AmountOfOwnedStorageLocations);
+        }
+
         [TestMethod(DisplayName = nameof(SelfRegistrationCanBeDisabledAndEnabledByAnAdministratorOnlyTest))]
         [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
         public void SelfRegistrationCanBeDisabledAndEnabledByAnAdministratorOnlyTest()
@@ -1569,6 +1606,27 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             //assert
             Assert.AreEqual(1, searchResults.Count, "A document must be findable by the data it is indexed with.");
             Assert.AreEqual(documentId, searchResults.Single().Id);
+        }
+
+        /// <remarks>
+        /// A request which is refused because of one of its values must not store the other values of the request.
+        /// </remarks>
+        [TestMethod(DisplayName = nameof(RefusedPreferencesDoNotChangeAnyPreferenceTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void RefusedPreferencesDoNotChangeAnyPreferenceTest()
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence _);
+            initializationService.Initialize(new CommandlineParameter());
+            string userId = businessLogicService.Register("someuser", "somepassword");
+            businessLogicService.SetPreferencesOfUser(userId, "European", null, "de-AT");
+
+            // act
+            Assert.ThrowsExactly<BadRequestException>(() => businessLogicService.SetPreferencesOfUser(userId, "American", null, "not a culture"));
+
+            // assert
+            Assert.AreEqual("European", businessLogicService.GetTimeFormatOfUser(userId)?.ToString(), "The time-format of a refused request must not be stored.");
+            Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
         }
 
         //TODO write more testcases for the things which are not allowed to verify the user is really not able to do certain things
