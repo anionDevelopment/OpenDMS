@@ -60,6 +60,7 @@ entity "Documents" {
 entity "Folders" {
   * Id : varchar <<PK>>
   --
+  IsSoftDeleted : tinyint <<NOT NULL>>
   Name : varchar <<NOT NULL>>
 }
 
@@ -105,6 +106,7 @@ entity "StorageLocation_UserPermission" {
 entity "StorageLocations" {
   * Id : varchar <<PK>>
   --
+  IsSoftDeleted : tinyint <<NOT NULL>>
   Name : varchar <<NOT NULL>>
 }
 

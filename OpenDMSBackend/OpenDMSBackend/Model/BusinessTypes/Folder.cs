@@ -9,14 +9,17 @@ namespace OpenDMSBackend.Core.Model.BusinessTypes
         public string Id { get; set; }
         public ISet<IContainee> Content { get; set; } = new HashSet<IContainee>();
         public string Name { get; set; }
+        public bool IsSoftDeleted { get; set; }
 
         /// <summary>Initializes a new instance of <see cref="Folder"/>.</summary>
         /// <param name="id">The unique identifier of the folder.</param>
         /// <param name="name">The name of the folder.</param>
-        public Folder(string id, string name)
+        /// <param name="isSoftDeleted">Whether the folder is soft-deleted.</param>
+        public Folder(string id, string name, bool isSoftDeleted)
         {
             this.Id = id;
             this.Name = name;
+            this.IsSoftDeleted = isSoftDeleted;
         }
 
         /// <inheritdoc />
@@ -44,10 +47,10 @@ namespace OpenDMSBackend.Core.Model.BusinessTypes
         }
 
         /// <summary>Converts this instance to its DTO representation.</summary>
-        /// <returns>A <see cref="FolderDTO"/> containing folder id, name, and child ids.</returns>
+        /// <returns>A <see cref="FolderDTO"/> containing folder id, name, and the ids of the children which are not deleted.</returns>
         public FolderDTO ToDTO()
         {
-            return new FolderDTO(this.Id, this.Name, this.Content.Where(containee => containee is Folder).Select(folder => folder.Id), this.Content.Where(containee => containee is Document).Select(document => document.Id));
+            return new FolderDTO(this.Id, this.Name, this.Content.OfType<Folder>().Where(folder => !folder.IsSoftDeleted).Select(folder => folder.Id), this.Content.OfType<Document>().Where(document => !document.IsSoftDeleted && !document.IsHardDeleted).Select(document => document.Id));
         }
     }
 }

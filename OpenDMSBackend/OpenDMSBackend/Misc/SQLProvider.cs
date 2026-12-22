@@ -40,6 +40,24 @@ namespace OpenDMSBackend.Core.Misc
         }
 
         /// <inheritdoc />
+        public string GetScriptSoftDeleteFolder()
+        {
+            return this.LoadSQLScript("SoftDeleteFolder");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptSoftDeleteStorageLocation()
+        {
+            return this.LoadSQLScript("SoftDeleteStorageLocation");
+        }
+
+        /// <inheritdoc />
+        public string GetScriptContainerIsSoftDeleted()
+        {
+            return this.LoadSQLScript("ContainerIsSoftDeleted");
+        }
+
+        /// <inheritdoc />
         public string GetScriptSetAISummary()
         {
             return this.LoadSQLScript("SetAISummary");

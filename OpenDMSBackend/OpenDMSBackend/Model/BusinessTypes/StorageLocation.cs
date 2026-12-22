@@ -8,15 +8,18 @@ namespace OpenDMSBackend.Core.Model.BusinessTypes
     {
         public string Id { get; set; }
         public string Name { get; set; }
+        public bool IsSoftDeleted { get; set; }
         public ISet<IContainee> Content { get; set; } = new HashSet<IContainee>();
 
         /// <summary>Initializes a new instance of <see cref="StorageLocation"/>.</summary>
         /// <param name="id">The unique identifier of the storage-location.</param>
         /// <param name="name">The name of the storage-location.</param>
-        public StorageLocation(string id, string name)
+        /// <param name="isSoftDeleted">Whether the storage-location is soft-deleted.</param>
+        public StorageLocation(string id, string name, bool isSoftDeleted)
         {
             this.Id = id;
             this.Name = name;
+            this.IsSoftDeleted = isSoftDeleted;
         }
 
         /// <inheritdoc />
@@ -32,10 +35,10 @@ namespace OpenDMSBackend.Core.Model.BusinessTypes
         }
 
         /// <summary>Converts this instance to its DTO representation.</summary>
-        /// <returns>A <see cref="StorageLocationDTO"/> containing storage location id, name, and child ids.</returns>
+        /// <returns>A <see cref="StorageLocationDTO"/> containing storage location id, name, and the ids of the children which are not deleted.</returns>
         public StorageLocationDTO ToDTO()
         {
-            return new StorageLocationDTO(this.Id, this.Name, this.Content.Where(containee => containee is Folder).Select(folder => folder.Id), this.Content.Where(containee => containee is Document).Select(document => document.Id));
+            return new StorageLocationDTO(this.Id, this.Name, this.Content.OfType<Folder>().Where(folder => !folder.IsSoftDeleted).Select(folder => folder.Id), this.Content.OfType<Document>().Where(document => !document.IsSoftDeleted && !document.IsHardDeleted).Select(document => document.Id));
         }
     }
 }

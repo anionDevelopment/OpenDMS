@@ -60,6 +60,7 @@ entity "Documents" {
 entity "Folders" {
   * Id : character varying <<PK>>
   --
+  IsSoftDeleted : boolean <<NOT NULL>>
   Name : character varying <<NOT NULL>>
 }
 
@@ -105,6 +106,7 @@ entity "StorageLocation_UserPermission" {
 entity "StorageLocations" {
   * Id : character varying <<PK>>
   --
+  IsSoftDeleted : boolean <<NOT NULL>>
   Name : character varying <<NOT NULL>>
 }
 

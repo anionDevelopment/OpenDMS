@@ -40,6 +40,10 @@ The document is still there.
 Every user which has write-permission for a document is allowed to soft-delete a document.
 If desired, a soft-deleted document can be marked as "not deleted" again.
 
+A folder and a storage-location can be soft-deleted as well.
+This marks the container and everything it contains as deleted.
+Deleted content is not listed anymore in the container it is located in, and a deleted storage-location is not listed at all.
+
 When hard-deleting a document it will be erased.
 The content of a document which is hard-deleted is finally deleted and can not be restored.
 However the audit-log will still contain certain meta-data as trace so you can always tell when which document was hard-deleted.
