@@ -1,0 +1,16 @@
+/*
+ * Applied to a page only while its screenshot for the visual-regression-tests is taken.
+ *
+ * The footer sticks to the bottom of the viewport. A full-page-screenshot is composed of the area which is
+ * scrolled out as well, but a sticky footer is rendered at the bottom of the viewport, i.e. in the middle of a
+ * page which is longer than the viewport. Without the sticky position the footer is located at the end of the
+ * page, where it is located after scrolling down completely.
+ *
+ * The viewport is intentionally not resized to the height of the page instead: the height would have to be
+ * measured at one moment, and a page which is not rendered completely at that moment (a table whose rows are
+ * still missing for example) results in a wrong height and therefore in a screenshot which differs from its
+ * baseline although the page itself is fine.
+ */
+.layout > .footer {
+    position: static !important;
+}

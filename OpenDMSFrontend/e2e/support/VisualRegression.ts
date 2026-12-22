@@ -1,4 +1,5 @@
-import { expect, Page } from '@playwright/test';
+import { expect, Page, test } from '@playwright/test';
+import { join } from 'path';
 import { saveLayoutOfPage } from './PageLayout';
 
 /*
@@ -19,6 +20,7 @@ export async function expectPageToLookLikeBaseline(page: Page, route: string, ba
         fullPage: true,
         caret: 'hide',
         animations: 'disabled',
+        stylePath: getStylesheetForScreenshots(),
         mask: selectorsOfVolatileElements.map((selector) => page.locator(selector))
     });
     /*
@@ -54,19 +56,13 @@ async function openPageInReproducibleState(page: Page, route: string): Promise<v
      * whole page, which would look like a regression of the user-interface.
      */
     await page.waitForFunction((font: string) => document.fonts.check(font), requiredFont);
-    await growViewportToContent(page);
 }
 
 /*
- * The footer sticks to the bottom of the viewport. A full-page-screenshot is composed of the area which is
- * scrolled out as well, but the footer is rendered at the bottom of the original viewport, i.e. in the middle of
- * a long page. Giving the viewport the height of the whole page puts the footer at the end of the page, where
- * it is located after scrolling down completely.
+ * The stylesheet which is applied to a page while its screenshot is taken (see the file itself for the reason).
+ * The path is derived from the folder of the testcases, so that it does not depend on the folder the testrun
+ * was started in.
  */
-async function growViewportToContent(page: Page): Promise<void> {
-    const contentHeight: number = await page.evaluate(() => document.documentElement.scrollHeight);
-    const viewport = page.viewportSize();
-    if (viewport !== null && contentHeight > viewport.height) {
-        await page.setViewportSize({ width: viewport.width, height: contentHeight });
-    }
+function getStylesheetForScreenshots(): string {
+    return join(test.info().config.rootDir, 'support', 'VisualRegression.css');
 }
