@@ -65,8 +65,8 @@ All business-metrics have the prefix `OpenDMSBackend_business_`. In the followin
 | `documents_not_deleted`      | Amount of documents which are neither soft-deleted nor hard-deleted. This is the amount of documents the users work with. |
 | `documents_soft_deleted`     | Amount of documents which are soft-deleted but not hard-deleted. They still use storage.                                  |
 | `documents_hard_deleted`     | Amount of documents which are hard-deleted. They do not use storage for content anymore.                                  |
-| `storage_locations`          | Amount of storage-locations which are not deleted.                                                                       |
-| `folders`                    | Amount of folders in all storage-locations which are not deleted.                                                        |
+| `storage_locations`          | Amount of storage-locations which are not deleted.                                                                        |
+| `folders`                    | Amount of folders in all storage-locations which are not deleted.                                                         |
 | `tags`                       | Amount of tags, global tags and the personal tags of the users together.                                                  |
 | `metadata_field_definitions` | Amount of metadata-fields which are defined in all storage-locations together.                                            |
 

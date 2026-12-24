@@ -224,7 +224,7 @@
       </notes>
       <segment state="initial" subState="sc:fallback">
         <source>Please wait</source>
-        <target>Please wait</target>
+        <target>Bitte warten Sie</target>
       </segment>
     </unit>
     <unit id="user.settings.accesstokens.title">

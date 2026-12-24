@@ -87,6 +87,12 @@ Contributions are always welcome.
 
 See [Contributing.md](./Contributing.md) for information about that.
 
+## Codeunits
+
+- [OpenDMSBackend](./OpenDMSBackend/ReadMe.md): the api-server.
+- [OpenDMSFrontend](./OpenDMSFrontend/ReadMe.md): the web-application.
+- [OpenDMS](./OpenDMS/ReadMe.md): the container-image which contains both of them.
+
 ## Repository-structure
 
 This product uses the [CommonProjectStructure](https://projects.aniondev.de/PublicProjects/Common/ProjectTemplates/-/blob/main/Conventions/RepositoryStructure/CommonProjectStructure/CommonProjectStructure.md) as repository-structure.

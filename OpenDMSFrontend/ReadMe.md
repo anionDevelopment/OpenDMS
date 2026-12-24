@@ -12,7 +12,7 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run `ng build` to build the project. The build artifacts will be stored in the folder `Other/Artifacts/BuildResult_WebApplication`.
 
 ## Running unit tests
 
@@ -24,6 +24,10 @@ The visual-regression-tests are located in [e2e](./e2e) and are written with [Pl
 executed by `Other/QualityCheck/RunTestcases.py` together with the unit-tests, always inside a container, because a screenshot
 depends on the operating-system it was rendered on. If the appearance of a page was changed intentionally then the
 baseline-screenshots have to be regenerated with the task `UpdateVisualRegressionBaselines` of the repository.
+
+## Reference
+
+See the [reference of this codeunit](./Other/Reference/ReferenceContent/index.md) and the [hints](./Other/Reference/ReferenceContent/Hints.md) for developers.
 
 ## Further help
 

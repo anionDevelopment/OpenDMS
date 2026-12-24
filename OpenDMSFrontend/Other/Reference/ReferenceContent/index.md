@@ -1,7 +1,5 @@
 # OpenDMSFrontend-reference
 
-TODO
+`OpenDMSFrontend` is the angular-web-application of OpenDMS. It only communicates with the api of `OpenDMSBackend`.
 
-Example picture:
-
-![Image not available](images/Example.png "Example picture")
+See the [hints](./Hints.md) for developers.
