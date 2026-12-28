@@ -11,18 +11,18 @@
               <path class="background" aria-hidden="true" d="M0,0h0v0h0Z" pointer-events="none" />
               <g>
                 <g class="mark-rule role-axis-grid" pointer-events="none">
-                  <line transform="translate(22,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(90,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(151,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(219,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(285,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(353,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(418,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(486,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(554,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(620,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(688,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
-                  <line transform="translate(754,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(21,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(88,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(149,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(215,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(280,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(347,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(412,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(479,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(545,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(610,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(677,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
+                  <line transform="translate(742,-400)" x2="0" y2="400" stroke="#ddd" stroke-width="1" opacity="1" />
                 </g>
               </g>
               <path class="foreground" aria-hidden="true" d="" pointer-events="none" display="none" />
@@ -49,37 +49,37 @@
               <path class="foreground" aria-hidden="true" d="" pointer-events="none" display="none" />
             </g>
           </g>
-          <g class="mark-group role-axis" role="graphics-symbol" aria-roledescription="axis" aria-label="X-axis titled 'Date' for a utc scale with values from 2025-12-22 01:04:47 (UTC) to 2026-12-22 02:26:36 (UTC)">
+          <g class="mark-group role-axis" role="graphics-symbol" aria-roledescription="axis" aria-label="X-axis titled 'Date' for a utc scale with values from 2025-12-22 01:04:47 (UTC) to 2026-12-28 02:54:33 (UTC)">
             <g transform="translate(0.5,400.5)">
               <path class="background" aria-hidden="true" d="M0,0h0v0h0Z" pointer-events="none" />
               <g>
                 <g class="mark-rule role-axis-tick" pointer-events="none">
-                  <line transform="translate(22,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(90,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(151,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(219,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(285,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(353,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(418,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(486,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(554,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(620,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(688,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
-                  <line transform="translate(754,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(21,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(88,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(149,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(215,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(280,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(347,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(412,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(479,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(545,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(610,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(677,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
+                  <line transform="translate(742,0)" x2="0" y2="5" stroke="#888" stroke-width="1" opacity="1" />
                 </g>
                 <g class="mark-text role-axis-label" pointer-events="none">
-                  <text text-anchor="end" transform="translate(21.815807527931426,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="1">2026-01-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(89.75043807393122,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-02-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(151.11074953483427,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-03-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(219.04538008083406,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-04-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(284.7885709318016,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="1">2026-05-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(352.7232014778014,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-06-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(418.46639232876896,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-07-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(486.4010228747688,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-08-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(554.3356534207685,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="1">2026-09-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(620.0788442717361,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-10-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(688.0134748177359,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-11-01 00:00:00 (UTC)</text>
-                  <text text-anchor="end" transform="translate(753.7566656687035,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-12-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(21.46192259963558,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="1">2026-01-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(88.29455213885188,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-02-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(148.6595078516924,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-03-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(215.49213739090868,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-04-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(280.1688756546664,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="1">2026-05-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(347.0015051938827,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-06-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(411.6782434576404,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-07-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(478.5108729968567,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-08-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(545.343502536073,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="1">2026-09-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(610.0202407998306,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-10-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(676.852870339047,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-11-01 00:00:00 (UTC)</text>
+                  <text text-anchor="end" transform="translate(741.5296086028046,7) rotate(315) translate(0,8)" font-family="sans-serif" font-size="10px" fill="#000" opacity="0">2026-12-01 00:00:00 (UTC)</text>
                 </g>
                 <g class="mark-rule role-axis-domain" pointer-events="none">
                   <line transform="translate(0,0)" x2="800" y2="0" stroke="#888" stroke-width="1" opacity="1" />
@@ -132,41 +132,44 @@
             </g>
           </g>
           <g class="mark-line role-mark layer_0_marks" role="graphics-object" aria-roledescription="line mark container">
-            <path aria-label="Date: 2025-12-22 01:04:47 (UTC); Lines of Code: 30346; Version: v2.0.3" role="graphics-symbol" aria-roledescription="line mark" d="M0,157.232L23.026,156.992L26.031,156.776L37.102,156.104L39.33,156.104L41.129,156.104L43.45,156.088L76.605,155.72L336.616,133.648L760.342,66.776L800,9.912" stroke="#4c78a8" stroke-width="2" />
+            <path aria-label="Date: 2025-12-22 01:04:47 (UTC); Lines of Code: 30346; Version: v2.0.3" role="graphics-symbol" aria-roledescription="line mark" d="M0,157.232L22.653,156.992L25.608,156.776L36.501,156.104L38.692,156.104L40.462,156.104L42.745,156.088L75.362,155.72L331.155,133.648L748.008,66.776L787.023,9.912L800,6.864" stroke="#4c78a8" stroke-width="2" />
           </g>
           <g class="mark-symbol role-mark layer_1_marks" role="graphics-object" aria-roledescription="symbol mark container">
             <path aria-label="Date: 2025-12-22 01:04:47 (UTC); Lines of Code: 30346; Version: v2.0.3" role="graphics-symbol" aria-roledescription="point" transform="translate(0,157.232)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2025-12-22 01:04:47 (UTC); Lines of Code: 30346; Version: v2.0.3</title>
             </path>
-            <path aria-label="Date: 2026-01-01 13:15:21 (UTC); Lines of Code: 30376; Version: v2.0.4" role="graphics-symbol" aria-roledescription="point" transform="translate(23.026197501156357,156.99200000000002)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-01 13:15:21 (UTC); Lines of Code: 30376; Version: v2.0.4" role="graphics-symbol" aria-roledescription="point" transform="translate(22.652678242646687,156.99200000000002)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-01 13:15:21 (UTC); Lines of Code: 30376; Version: v2.0.4</title>
             </path>
-            <path aria-label="Date: 2026-01-02 22:09:38 (UTC); Lines of Code: 30403; Version: v2.0.5" role="graphics-symbol" aria-roledescription="point" transform="translate(26.03072726914751,156.77599999999998)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-02 22:09:38 (UTC); Lines of Code: 30403; Version: v2.0.5" role="graphics-symbol" aria-roledescription="point" transform="translate(25.608470057658238,156.77599999999998)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-02 22:09:38 (UTC); Lines of Code: 30403; Version: v2.0.5</title>
             </path>
-            <path aria-label="Date: 2026-01-07 23:24:55 (UTC); Lines of Code: 30487; Version: v3.0.0" role="graphics-symbol" aria-roledescription="point" transform="translate(37.10249441447613,156.104)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-07 23:24:55 (UTC); Lines of Code: 30487; Version: v3.0.0" role="graphics-symbol" aria-roledescription="point" transform="translate(36.50063663045173,156.104)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-07 23:24:55 (UTC); Lines of Code: 30487; Version: v3.0.0</title>
             </path>
-            <path aria-label="Date: 2026-01-08 23:48:27 (UTC); Lines of Code: 30487; Version: v3.0.1" role="graphics-symbol" aria-roledescription="point" transform="translate(39.32974791563553,156.104)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-08 23:48:27 (UTC); Lines of Code: 30487; Version: v3.0.1" role="graphics-symbol" aria-roledescription="point" transform="translate(38.69176075869906,156.104)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-08 23:48:27 (UTC); Lines of Code: 30487; Version: v3.0.1</title>
             </path>
-            <path aria-label="Date: 2026-01-09 19:30:59 (UTC); Lines of Code: 30487; Version: v3.0.2" role="graphics-symbol" aria-roledescription="point" transform="translate(41.12936630963933,156.104)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-09 19:30:59 (UTC); Lines of Code: 30487; Version: v3.0.2" role="graphics-symbol" aria-roledescription="point" transform="translate(40.46218665888816,156.104)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-09 19:30:59 (UTC); Lines of Code: 30487; Version: v3.0.2</title>
             </path>
-            <path aria-label="Date: 2026-01-10 20:56:01 (UTC); Lines of Code: 30489; Version: v3.0.3" role="graphics-symbol" aria-roledescription="point" transform="translate(43.45021254777407,156.088)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-10 20:56:01 (UTC); Lines of Code: 30489; Version: v3.0.3" role="graphics-symbol" aria-roledescription="point" transform="translate(42.7453853103582,156.088)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-10 20:56:01 (UTC); Lines of Code: 30489; Version: v3.0.3</title>
             </path>
-            <path aria-label="Date: 2026-01-26 00:02:06 (UTC); Lines of Code: 30535; Version: v3.0.4" role="graphics-symbol" aria-roledescription="point" transform="translate(76.60499575329297,155.72)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-01-26 00:02:06 (UTC); Lines of Code: 30535; Version: v3.0.4" role="graphics-symbol" aria-roledescription="point" transform="translate(75.36234849421038,155.72)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-01-26 00:02:06 (UTC); Lines of Code: 30535; Version: v3.0.4</title>
             </path>
-            <path aria-label="Date: 2026-05-24 15:35:47 (UTC); Lines of Code: 33294; Version: v3.0.5" role="graphics-symbol" aria-roledescription="point" transform="translate(336.6157899888047,133.648)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-05-24 15:35:47 (UTC); Lines of Code: 33294; Version: v3.0.5" role="graphics-symbol" aria-roledescription="point" transform="translate(331.1553799374729,133.648)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-05-24 15:35:47 (UTC); Lines of Code: 33294; Version: v3.0.5</title>
             </path>
-            <path aria-label="Date: 2026-12-04 00:07:12 (UTC); Lines of Code: 41653; Version: v4.0.2" role="graphics-symbol" aria-roledescription="point" transform="translate(760.3419419522754,66.776)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-12-04 00:07:12 (UTC); Lines of Code: 41653; Version: v4.0.2" role="graphics-symbol" aria-roledescription="point" transform="translate(748.0080618855577,66.776)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-12-04 00:07:12 (UTC); Lines of Code: 41653; Version: v4.0.2</title>
             </path>
-            <path aria-label="Date: 2026-12-22 02:26:36 (UTC); Lines of Code: 48761; Version: v4.0.8" role="graphics-symbol" aria-roledescription="point" transform="translate(800,9.91200000000001)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+            <path aria-label="Date: 2026-12-22 02:26:36 (UTC); Lines of Code: 48761; Version: v4.0.8" role="graphics-symbol" aria-roledescription="point" transform="translate(787.0228070964505,9.91200000000001)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
               <title>Date: 2026-12-22 02:26:36 (UTC); Lines of Code: 48761; Version: v4.0.8</title>
+            </path>
+            <path aria-label="Date: 2026-12-28 02:54:33 (UTC); Lines of Code: 49142; Version: v4.0.9" role="graphics-symbol" aria-roledescription="point" transform="translate(800,6.863999999999981)" d="M2.739,0A2.739,2.739,0,1,1,-2.739,0A2.739,2.739,0,1,1,2.739,0" fill="#4c78a8" stroke-width="2" opacity="1">
+              <title>Date: 2026-12-28 02:54:33 (UTC); Lines of Code: 49142; Version: v4.0.9</title>
             </path>
           </g>
         </g>
