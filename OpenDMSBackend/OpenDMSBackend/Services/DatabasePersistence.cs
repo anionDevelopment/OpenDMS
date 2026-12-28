@@ -1264,7 +1264,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     while (reader.Read())
                     {
-                        result = new StorageLocation(storageLocationId, reader.GetString(0));
+                        result = new StorageLocation(storageLocationId, reader.GetString(0), reader.GetBoolean(1));
                     }
                     reader.Close();
                     if (result == null)
@@ -1290,7 +1290,7 @@ namespace OpenDMSBackend.Core.Services
                 {
                     while (reader.Read())
                     {
-                        result = new Folder(folderId, reader.GetString(0));
+                        result = new Folder(folderId, reader.GetString(0), reader.GetBoolean(1));
                     }
                     reader.Close();
                     if (result == null)
@@ -1557,9 +1557,39 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public void SoftDelete(string documentId)
+        public void SoftDelete(string containerOrContaineeId)
         {
-            this.RunTransaction(nameof(SoftDelete), true, (command) =>
+            Core.Misc.Utilities.DoForContentObject(this, containerOrContaineeId,
+                (storageLocationId) => this.SoftDeleteContainer(storageLocationId, this._SQLProvider.GetScriptSoftDeleteStorageLocation()),
+                (folderId) => this.SoftDeleteContainer(folderId, this._SQLProvider.GetScriptSoftDeleteFolder()),
+                this.SoftDeleteDocument);
+        }
+
+        private void SoftDeleteContainer(string containerId, string script)
+        {
+            this.RunTransaction(nameof(SoftDeleteContainer), true, (command) =>
+            {
+                command.CommandText = script;
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", containerId));
+                command.ExecuteNonQuery();
+            });
+        }
+
+        /// <inheritdoc />
+        public bool ContainerIsSoftDeleted(string containerId)
+        {
+            return this.RunTransaction(nameof(ContainerIsSoftDeleted), true, (command) =>
+            {
+                command.CommandText = this._SQLProvider.GetScriptContainerIsSoftDeleted();
+                command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", containerId));
+                using DbDataReader reader = command.ExecuteReader();
+                return reader.HasRows;
+            })[0];
+        }
+
+        private void SoftDeleteDocument(string documentId)
+        {
+            this.RunTransaction(nameof(SoftDeleteDocument), true, (command) =>
             {
                 command.CommandText = this._SQLProvider.GetScriptSoftDeleteDocument();
                 command.Parameters.Add(this._Database.GetGenericDatabaseInteractor().GetParameter("Id", documentId));

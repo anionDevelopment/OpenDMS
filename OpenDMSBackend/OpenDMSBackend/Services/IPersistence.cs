@@ -149,9 +149,13 @@ namespace OpenDMSBackend.Core.Services
         /// <param name="parentContainerId">The id of the new parent container.</param>
         public void SetParentOfContainee(IContainee containee, string parentContainerId);
 
-        /// <summary>Marks the specified document as soft-deleted without removing it from the store.</summary>
-        /// <param name="documentId">The id of the document to soft-delete.</param>
-        public void SoftDelete(string documentId);
+        /// <summary>Marks the specified document, folder or storage-location as soft-deleted without removing it from the store. The content of a container is not changed.</summary>
+        /// <param name="containerOrContaineeId">The id of the document, folder or storage-location to soft-delete.</param>
+        public void SoftDelete(string containerOrContaineeId);
+
+        /// <summary>Returns whether the specified folder or storage-location is soft-deleted.</summary>
+        /// <param name="containerId">The id of the folder or storage-location.</param>
+        public bool ContainerIsSoftDeleted(string containerId);
 
         /// <summary>Stores the AI-generated summaries of the specified document.</summary>
         /// <param name="documentId">The id of the document whose summaries should be stored.</param>

@@ -10,11 +10,13 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { MatCardModule } from '@angular/material/card';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
+import { MatProgressSpinnerModule } from '@angular/material/progress-spinner';
 import { LoginFormComponent } from './login-form/login-form.component';
 import { HomePageComponent } from './home-page/home-page.component';
 import { FooterComponent } from "./footer/footer.component";
 import { FrameWorkComponent } from './frame-work/frame-work.component';
 import { OidcCallbackComponent } from './oidc-callback/oidc-callback.component';
+import { RequestSpinnerComponent } from './request-spinner/request-spinner.component';
 
 
 
@@ -28,6 +30,7 @@ import { OidcCallbackComponent } from './oidc-callback/oidc-callback.component';
     HomePageComponent,
     LoginFormComponent,
     OidcCallbackComponent,
+    RequestSpinnerComponent,
   ],
   imports: [
     CommonModule,
@@ -39,10 +42,12 @@ import { OidcCallbackComponent } from './oidc-callback/oidc-callback.component';
     MatButtonModule,
     MatIconModule,
     MatSelectModule,
+    MatProgressSpinnerModule,
   ],
   exports: [
     FooterComponent,
     FrameWorkComponent,
+    RequestSpinnerComponent,
   ]
 })
 export class HomePageModule { }

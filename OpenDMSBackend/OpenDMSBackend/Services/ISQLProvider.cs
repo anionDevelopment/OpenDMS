@@ -9,6 +9,15 @@ namespace OpenDMSBackend.Core.Services
         string GetScriptAddDocument();
         string GetScriptUpdateDocument();
         string GetScriptSoftDeleteDocument();
+
+        /// <summary>Returns the SQL script that marks a folder as soft-deleted.</summary>
+        string GetScriptSoftDeleteFolder();
+
+        /// <summary>Returns the SQL script that marks a storage-location as soft-deleted.</summary>
+        string GetScriptSoftDeleteStorageLocation();
+
+        /// <summary>Returns the SQL script that returns a row if and only if the container (folder or storage-location) with a given id is soft-deleted.</summary>
+        string GetScriptContainerIsSoftDeleted();
         string GetScriptSetAISummary();
         string GetScriptGetSetting();
         string GetScriptSetSetting();

@@ -1,6 +1,7 @@
 import { Component, EventEmitter, inject, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { DocumentPreviewDTO, OpenDMSBackendService } from '../../../generated/open-dms-backend';
 import { StorageService } from '../../../services/storage.service';
+import { ContentDeletionService } from '../../../services/content-deletion.service';
 import { Router } from '@angular/router';
 import { UtilitiesService } from '../../../services/utilities.service';
 import { MatDialog } from '@angular/material/dialog';
@@ -25,14 +26,14 @@ export class EditDocumentMenuComponent {
 
   readonly dialog = inject(MatDialog);
 
-  public constructor(private storageService: StorageService, private openDMSBackendService: OpenDMSBackendService, private router: Router, private utilitiesService: UtilitiesService) {
+  public constructor(private storageService: StorageService, private openDMSBackendService: OpenDMSBackendService, private router: Router, private utilitiesService: UtilitiesService, private contentDeletionService: ContentDeletionService) {
   }
 
   removeDocument() {
     const dialogRef = this.dialog.open(ConfirmationDialogComponent);
     dialogRef.afterClosed().subscribe(userConfirmedAction => {
       if (userConfirmedAction) {
-        this.openDMSBackendService.aPIV4OpenDMSBackendSoftDeleteContainerOrContaineeIdDelete(this.documentPreview!.id!, this.storageService.getAccessToken())
+        this.contentDeletionService.softDelete(this.documentPreview!.id!)
           .subscribe(() => {
             this.documentRemoved.emit(this.documentPreview!.id!);
           });

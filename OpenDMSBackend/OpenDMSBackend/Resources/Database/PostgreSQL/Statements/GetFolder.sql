@@ -1,2 +1,2 @@
 
-select "Name" from "Folders" where "Id"=@Id;
+select "Name", "IsSoftDeleted" from "Folders" where "Id"=@Id;

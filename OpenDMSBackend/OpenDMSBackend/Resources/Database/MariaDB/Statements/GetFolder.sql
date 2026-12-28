@@ -1,4 +1,4 @@
 
-select `Name`
+select `Name`, `IsSoftDeleted`
 	from `Folders`
 	where `Id`=@Id;

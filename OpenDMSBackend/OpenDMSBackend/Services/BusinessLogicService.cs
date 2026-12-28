@@ -480,13 +480,13 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public UserStatisticsDTO GetStatisticsOfUser(string userId)
         {
-            //a deleted document (soft- or hard-deleted) and an outdated version are not counted. this is the same filter the latest-documents-list and the search apply.
+            //a deleted document (soft- or hard-deleted), an outdated version and a deleted storage-location are not counted. for the documents this is the same filter the latest-documents-list and the search apply.
             int amountOfAccessibleDocuments = this._Persistence
                 .GetAllDocumentIds()
                 .Where(documentId => this.UserIsAllowedToViewContent(userId, documentId))
                 .Select(documentId => this.GetDocumentPreview(userId, documentId))
                 .Count(document => document.IsLatestVersion && !document.IsHardDeleted && !document.IsSoftDeleted);
-            List<string> storageLocationIds = this._Persistence.GetAllStorageLocationIds().ToList();
+            List<string> storageLocationIds = this.GetIdsOfNotDeletedStorageLocations().ToList();
             int amountOfAccessibleStorageLocations = storageLocationIds.Count(storageLocationId => this.UserIsAllowedToViewStorageLocation(userId, storageLocationId));
             int amountOfOwnedStorageLocations = storageLocationIds.Count(storageLocationId => this._Persistence.UserIsOwnerOfStorageLocation(userId, storageLocationId));
             return new UserStatisticsDTO(amountOfAccessibleDocuments, amountOfAccessibleStorageLocations, amountOfOwnedStorageLocations);
@@ -772,10 +772,10 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public string? GetDefaultContainerOfUser(string userId)
         {
-            // A default-container which does not exist anymore or which the user is not allowed to change anymore can not
+            // A default-container which does not exist anymore, which was deleted or which the user is not allowed to change anymore can not
             // take a new document, so it is treated like a default-container which was never chosen.
             string? containerId = this._Persistence.GetDefaultContainerOfUser(userId);
-            if (containerId == null || !this.IsContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
+            if (containerId == null || !this.IsUsableContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
             {
                 return null;
             }
@@ -797,7 +797,7 @@ namespace OpenDMSBackend.Core.Services
         private void EnsureIsUsableAsDefaultContainer(string userId, string containerId)
         {
             //a container which the user is not allowed to change is answered exactly like a container which does not exist, so that the existence of a container can not be found out this way.
-            if (!this.IsContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
+            if (!this.IsUsableContainer(containerId) || !this.UserIsAllowedToEditContent(userId, containerId))
             {
                 throw new NotAuthorizedException($"No permission to add documents to '{containerId}'.");
             }
@@ -824,9 +824,10 @@ namespace OpenDMSBackend.Core.Services
             this.SetCultureOfUser(userId, culture);
         }
 
-        private bool IsContainer(string contentId)
+        /// <summary>Returns whether the given id belongs to a container (storage-location or folder) which is not deleted.</summary>
+        private bool IsUsableContainer(string contentId)
         {
-            return this._Persistence.IsStorageLocation(contentId) || this._Persistence.IsFolder(contentId);
+            return (this._Persistence.IsStorageLocation(contentId) || this._Persistence.IsFolder(contentId)) && !this._Persistence.ContainerIsSoftDeleted(contentId);
         }
 
         private void AnalyseDocument(Document document)
@@ -1086,11 +1087,12 @@ namespace OpenDMSBackend.Core.Services
                 this.EnsureUserIsAllowedToEditContent(requesterUserId, containerOrContaineeId);
             }
 
-            //mark content as soft-deleted (documents are only marked, containers are handled recursively)
+            //everything is only marked as deleted. the content of a container is marked before the container itself, so that a container is never shown as deleted while the deletion of its content failed.
             Core.Misc.Utilities.DoForContentObject(this._Persistence, containerOrContaineeId,
                 (storageLocationId) => this.SoftDeleteEntireContent(requesterUserId, storageLocationId, reason),
                 (folderId) => this.SoftDeleteEntireContent(requesterUserId, folderId, reason),
-                (documentId) => this._Persistence.SoftDelete(documentId));
+                null);
+            this._Persistence.SoftDelete(containerOrContaineeId);
 
             this._AuditLog.Logger.Log($"Soft-deleted '{containerOrContaineeId}' by {DescribeRequester(requesterUserId)}. Reason: {reason}");
         }
@@ -1265,8 +1267,13 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public IEnumerable<StorageLocation> GetAllViewableStorageLocations(string requesterUserId)
         {
-            List<StorageLocation> result = this._Persistence.GetAllStorageLocationIds().Where(storageLocationId => this.UserIsAllowedToViewStorageLocation(requesterUserId, storageLocationId)).Select(this._Persistence.GetStorageLocation).ToList();
+            List<StorageLocation> result = this.GetIdsOfNotDeletedStorageLocations().Where(storageLocationId => this.UserIsAllowedToViewStorageLocation(requesterUserId, storageLocationId)).Select(this._Persistence.GetStorageLocation).ToList();
             return result;
+        }
+
+        private IEnumerable<string> GetIdsOfNotDeletedStorageLocations()
+        {
+            return this._Persistence.GetAllStorageLocationIds().Where(storageLocationId => !this._Persistence.ContainerIsSoftDeleted(storageLocationId));
         }
 
         /// <inheritdoc />

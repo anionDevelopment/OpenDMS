@@ -1,6 +1,7 @@
 import { Component, EventEmitter, inject, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { DocumentDTO, FolderDTO, OpenDMSBackendService } from '../../../generated/open-dms-backend';
 import { StorageService } from '../../../services/storage.service';
+import { ContentDeletionService } from '../../../services/content-deletion.service';
 import { MatDialog } from '@angular/material/dialog';
 import { EditContainerDialogComponent } from '../edit-container-dialog/edit-container-dialog.component';
 import { ConfirmationDialogComponent } from '../confirmation-dialog/confirmation-dialog.component';
@@ -39,7 +40,7 @@ export class EditContainerMenuComponent {
   containerTitleChanged: EventEmitter<string> = new EventEmitter<string>();
 
   readonly dialog = inject(MatDialog);
-  constructor(private storageService: StorageService, private openDMSBackendService: OpenDMSBackendService, private documentUploadService: DocumentUploadService) {
+  constructor(private storageService: StorageService, private openDMSBackendService: OpenDMSBackendService, private documentUploadService: DocumentUploadService, private contentDeletionService: ContentDeletionService) {
   }
 
   addDocument(event: Event): void {
@@ -76,7 +77,7 @@ export class EditContainerMenuComponent {
     const dialogRef = this.dialog.open(ConfirmationDialogComponent);
     dialogRef.afterClosed().subscribe(userConfirmedAction => {
       if (userConfirmedAction) {
-        this.openDMSBackendService.aPIV4OpenDMSBackendSoftDeleteContainerOrContaineeIdDelete(this.containerId!, this.storageService.getAccessToken())
+        this.contentDeletionService.softDelete(this.containerId!)
           .subscribe(() => {
             this.containerRemoved.emit();
           });

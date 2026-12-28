@@ -759,6 +759,65 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
             }
         }
 
+        public abstract void SoftDeletedContentIsNotListedTest();
+        public void SoftDeletedContentIsNotListed()
+        {
+            lock (OpenDMSBackend.Tests.TestUtilities.Utilities.LockForTests)
+            {
+                //arrange
+                TimeService timeService = new TimeService();
+                using PersistenceDisposable persistenceD = this.GetPersistence(timeService);
+                IPersistence persistence = persistenceD.Persistence;
+                IBusinessLogicService businessLogicService = InitializeBusinessLogic(persistence, timeService);
+                string userId = businessLogicService.Register($"user-{Guid.NewGuid()}", "password");
+                string storageLocationId = persistence.AddStoragLocation($"sl-{Guid.NewGuid()}");
+                persistence.SetOwnerOfStorageLocation(storageLocationId, userId);
+                string deletedFolderId = persistence.AddFolder("deleted folder");
+                persistence.SetParentOfContainee(persistence.GetFolder(deletedFolderId), storageLocationId);
+                string remainingFolderId = persistence.AddFolder("remaining folder");
+                persistence.SetParentOfContainee(persistence.GetFolder(remainingFolderId), storageLocationId);
+                string subfolderId = persistence.AddFolder("subfolder");
+                persistence.SetParentOfContainee(persistence.GetFolder(subfolderId), deletedFolderId);
+                Document documentInSubfolder = CreateTestDocument("text");
+                persistence.CreateDocument(documentInSubfolder);
+                persistence.SetParentOfContainee(documentInSubfolder, subfolderId);
+                Document deletedDocument = CreateTestDocument("text");
+                persistence.CreateDocument(deletedDocument);
+                persistence.SetParentOfContainee(deletedDocument, storageLocationId);
+                Document remainingDocument = CreateTestDocument("text");
+                persistence.CreateDocument(remainingDocument);
+                persistence.SetParentOfContainee(remainingDocument, storageLocationId);
+                InventoryStatistics statisticsBefore = persistence.GetInventoryStatistics();
+
+                //act
+                businessLogicService.SoftDelete(userId, deletedFolderId, "obsolete");
+                businessLogicService.SoftDelete(userId, deletedDocument.Id, "obsolete");
+
+                //assert
+                StorageLocationDTO storageLocation = businessLogicService.GetStorageLocation(userId, storageLocationId).ToDTO();
+                CollectionAssert.AreEqual(new[] { remainingFolderId }, storageLocation.ContainedFolderIds.ToList());
+                CollectionAssert.AreEqual(new[] { remainingDocument.Id }, storageLocation.ContainedDocumentIds.ToList());
+                Assert.IsTrue(persistence.ContainerIsSoftDeleted(deletedFolderId));
+                Assert.IsTrue(persistence.ContainerIsSoftDeleted(subfolderId), "The deletion must include the folders inside of the deleted folder.");
+                Assert.IsTrue(persistence.GetDocument(documentInSubfolder.Id).IsSoftDeleted);
+                Assert.IsFalse(persistence.ContainerIsSoftDeleted(remainingFolderId));
+                Assert.IsFalse(persistence.GetDocument(remainingDocument.Id).IsSoftDeleted);
+                Assert.IsTrue(persistence.IsFolder(deletedFolderId), "A soft-deleted folder must not be removed physically.");
+                Assert.AreEqual(2, statisticsBefore.AmountOfFolders - persistence.GetInventoryStatistics().AmountOfFolders);
+                CollectionAssert.AreEqual(new[] { storageLocationId }, businessLogicService.GetAllViewableStorageLocations(userId).Select(viewableStorageLocation => viewableStorageLocation.Id).ToList());
+
+                //act
+                businessLogicService.SetDefaultContainerOfUser(userId, storageLocationId);
+                businessLogicService.SoftDelete(userId, storageLocationId, "obsolete");
+
+                //assert
+                Assert.IsEmpty(businessLogicService.GetAllViewableStorageLocations(userId));
+                Assert.AreEqual(0, businessLogicService.GetStatisticsOfUser(userId).AmountOfOwnedStorageLocations);
+                Assert.IsNull(businessLogicService.GetDefaultContainerOfUser(userId), "A deleted container can not take new documents.");
+                Assert.AreEqual(1, statisticsBefore.AmountOfStorageLocations - persistence.GetInventoryStatistics().AmountOfStorageLocations);
+            }
+        }
+
         private static Document CreateTestDocument(string ocrContent)
         {
             return new Document(Guid.NewGuid().ToString(), OneLineString.From("title"), OneLineString.From("Filename.pdf"), OneLineString.From($"Originalfilename_{Guid.NewGuid()}.pdf"), new DateTimeOffset(2025, 08, 06, 20, 00, 07, TimeSpan.Zero), 1, new HashSet<Tag>(), OneLineString.From("application/pdf"), new byte[] { 1, 2, 3, 4, 5 }, ocrContent, new byte[] { 1, 2 }, false, default, default, CodeUnitSpecificConstants.RolenameUsers, new HashSet<string>(), "added-by-user-id");

@@ -128,8 +128,8 @@ namespace OpenDMSBackend.Core.Services
                     AmountOfSoftDeletedDocuments = latestVersions.Count(document => !document.IsHardDeleted && document.IsSoftDeleted),
                     AmountOfHardDeletedDocuments = latestVersions.Count(document => document.IsHardDeleted),
                     AmountOfDocumentsWithoutExtractedText = notDeletedDocuments.Count(document => string.IsNullOrEmpty(document.OCRContent)),
-                    AmountOfStorageLocations = this._StorageLocations.Count,
-                    AmountOfFolders = this._Folders.Count,
+                    AmountOfStorageLocations = this._StorageLocations.Values.Count(storageLocation => !storageLocation.IsSoftDeleted),
+                    AmountOfFolders = this._Folders.Values.Count(folder => !folder.IsSoftDeleted),
                     AmountOfTags = this._Tags.Count,
                     AmountOfMetadataFieldDefinitions = this._MetadataFieldDefinitions.Count,
                 };
@@ -331,7 +331,7 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public string AddStoragLocation(string name)
         {
-            StorageLocation sl = new StorageLocation(Guid.NewGuid().ToString(), name);
+            StorageLocation sl = new StorageLocation(Guid.NewGuid().ToString(), name, false);
             this._StorageLocations[sl.Id] = sl;
             return sl.Id;
         }
@@ -346,7 +346,7 @@ namespace OpenDMSBackend.Core.Services
         /// <inheritdoc />
         public string AddFolder(string name)
         {
-            Folder folder = new Folder(Guid.NewGuid().ToString(), name);
+            Folder folder = new Folder(Guid.NewGuid().ToString(), name, false);
             this._Folders[folder.Id] = folder;
             return folder.Id;
         }
@@ -727,10 +727,19 @@ namespace OpenDMSBackend.Core.Services
         }
 
         /// <inheritdoc />
-        public void SoftDelete(string documentId)
+        public void SoftDelete(string containerOrContaineeId)
         {
-            Document document = this.GetDocument(documentId);
-            document.IsSoftDeleted = true;
+            Core.Misc.Utilities.DoForContentObject(this, containerOrContaineeId,
+                (storageLocationId) => this.GetStorageLocation(storageLocationId).IsSoftDeleted = true,
+                (folderId) => this.GetFolder(folderId).IsSoftDeleted = true,
+                (documentId) => this.GetDocument(documentId).IsSoftDeleted = true);
+        }
+
+        /// <inheritdoc />
+        public bool ContainerIsSoftDeleted(string containerId)
+        {
+            return (this._StorageLocations.TryGetValue(containerId, out StorageLocation? storageLocation) && storageLocation.IsSoftDeleted)
+                || (this._Folders.TryGetValue(containerId, out Folder? folder) && folder.IsSoftDeleted);
         }
 
         /// <inheritdoc />

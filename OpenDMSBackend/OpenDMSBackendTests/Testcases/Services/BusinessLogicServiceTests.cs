@@ -1629,6 +1629,28 @@ namespace OpenDMSBackend.Tests.Testcases.Services
             Assert.AreEqual("de-AT", businessLogicService.GetCultureOfUser(userId));
         }
 
+        /// <remarks>
+        /// A document which is added to a deleted container would not be visible anywhere.
+        /// </remarks>
+        [TestMethod(DisplayName = nameof(DeletedContainerIsRefusedAsDefaultContainerTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public void DeletedContainerIsRefusedAsDefaultContainerTest()
+        {
+            // arrange
+            this.InitializeServices(true, out IBusinessLogicService businessLogicService, out IInitializationService<CommandlineParameter> initializationService, out IPersistence persistence);
+            initializationService.Initialize(new CommandlineParameter());
+            string userId = businessLogicService.Register("someuser", "somepassword");
+            string storageLocationId = persistence.AddStoragLocation("storageLocation1");
+            persistence.SetOwnerOfStorageLocation(storageLocationId, userId);
+            businessLogicService.SoftDelete(userId, storageLocationId, "obsolete");
+
+            // act
+            Assert.ThrowsExactly<NotAuthorizedException>(() => businessLogicService.SetDefaultContainerOfUser(userId, storageLocationId));
+
+            // assert
+            Assert.IsNull(persistence.GetDefaultContainerOfUser(userId), "A refused default-container must not be stored.");
+        }
+
         //TODO write more testcases for the things which are not allowed to verify the user is really not able to do certain things
     }
 }

@@ -213,5 +213,12 @@ namespace OpenDMSBackend.Tests.Testcases.Services.PersistenceTests
         {
             this.GetDocumentStatisticsEntries();
         }
+
+        [TestMethod(DisplayName = nameof(SoftDeletedContentIsNotListedTest))]
+        [TestProperty(nameof(GRYLibrary.Core.Misc.TestKind), nameof(GRYLibrary.Core.Misc.TestKind.IntegrationTest))]
+        public override void SoftDeletedContentIsNotListedTest()
+        {
+            this.SoftDeletedContentIsNotListed();
+        }
     }
 }
